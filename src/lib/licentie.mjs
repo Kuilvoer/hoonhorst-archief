@@ -76,6 +76,11 @@ export function rechtenFouten(item) {
   if (item.route !== 'hosten' && (item.bestand || item.thumbnail)) {
     f.push(`route ${item.route} mag geen lokaal bestand of thumbnail hebben`);
   }
+  // Voorbeeldbeeld: alleen bij afspeelbare items van de rechthebbende zelf (eigen kopie, zodat
+  // bezoekers geen verbinding met YouTube/Spotify maken voor ze op afspelen drukken).
+  if (item.poster && !(item.route === 'embedden' && item.uploader_is_rechthebbende === true)) {
+    f.push('poster alleen bij een embed van de rechthebbende');
+  }
   if (item.route === 'embedden') {
     if (!item.embed) f.push('embedden zonder embed-gegevens');
     if (item.uploader_is_rechthebbende !== true) f.push('embed alleen als uploader de rechthebbende is');

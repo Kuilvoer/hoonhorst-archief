@@ -11,6 +11,8 @@ export function vensterData(items: Item[]) {
     route: i.route,
     embed: i.embed,
     beeld: i.bestand ? url(i.bestand) : null,
+    poster: i.poster ? url(i.poster) : null,
+    poster_bron: i.poster_bron,
     maker: i.maker,
     bron: i.bron,
     bron_url: i.bron_url,

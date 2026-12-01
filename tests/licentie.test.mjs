@@ -58,3 +58,16 @@ describe('toestemming van de rechthebbende', () => {
     expect(LICENTIE_LABEL.toestemming).toMatch(/toestemming/i);
   });
 });
+
+describe('poster (voorbeeldbeeld) bij afspeelbare items', () => {
+  const embed = { bron_url: 'https://www.youtube.com/watch?v=abc', licentie: 'alle-rechten', route: 'embedden', embed: { type: 'youtube', id: 'MUTSFCCAV9s' }, uploader_is_rechthebbende: true };
+  it('mag bij een embed van de rechthebbende', () => {
+    expect(rechtenFouten({ ...embed, poster: 'media/posters/yt-x.jpg' })).toEqual([]);
+  });
+  it('niet als de uploader niet de rechthebbende is', () => {
+    expect(rechtenFouten({ ...embed, uploader_is_rechthebbende: false, poster: 'media/posters/yt-x.jpg' })).not.toEqual([]);
+  });
+  it('niet bij een link', () => {
+    expect(rechtenFouten({ bron_url: 'https://x.nl', licentie: 'alle-rechten', route: 'linken', poster: 'media/posters/x.jpg' })).not.toEqual([]);
+  });
+});

@@ -62,3 +62,13 @@ describe('veilige links en embeds', () => {
     expect(fout.map((i) => i.id)).toEqual([]);
   });
 });
+
+describe('voorbeeldbeelden', () => {
+  const posters = JSON.parse(readFileSync('src/data/posters.json', 'utf8'));
+  it.each(Object.entries(posters))('%s mag een voorbeeldbeeld hebben en het bestand bestaat', (id, p) => {
+    const item = alle.find((i) => i.id === id || i.id === `${id}.json`);
+    expect(item).toBeDefined();
+    expect(rechtenFouten({ ...item, poster: p.poster })).toEqual([]);
+    expect(existsSync(`public/${p.poster}`)).toBe(true);
+  });
+});

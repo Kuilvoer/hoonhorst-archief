@@ -54,6 +54,12 @@ const golf = Array.from({ length: 28 }, (_, i) => 20 + Math.round(Math.abs(Math.
           />
           <span class="tegel__bijschrift" aria-hidden="true">{item.titel}</span>
         </>
+      ) : item.poster ? (
+        <>
+          <img src={url(item.poster)} width={500} height={Math.round(500 / Number(r))} alt="" loading={index < 12 ? 'eager' : 'lazy'} decoding="async" />
+          <span class="speel speel--op-beeld" aria-hidden="true"><Icoon naam={item.mediatype === 'audio' ? 'geluid' : 'speel'} maat={26} /></span>
+          <span class="tegel__bijschrift tegel__bijschrift--altijd" aria-hidden="true">{item.titel}<small>{item.kanaal ?? item.bron}, {jaarTekst(item).toLowerCase()}</small></span>
+        </>
       ) : item.mediatype === 'audio' ? (
         <div class="kaartje">
           <p class="kaartje__soort"><Icoon naam="geluid" /> Geluid, speelt hier af</p>

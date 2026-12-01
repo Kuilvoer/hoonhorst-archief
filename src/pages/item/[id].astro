@@ -19,7 +19,7 @@ const licentie = item.licentie_tekst || LICENTIE_LABEL[item.licentie];
       {item.route === 'hosten' && item.bestand ? (
         <img src={url(item.bestand)} alt={item.titel + (item.beschrijving ? `. ${item.beschrijving}` : '')} width={item.breedte} height={item.hoogte} />
       ) : item.embed ? (
-        <Fragment set:html={toestemmingHtml({ embed: item.embed, titel: item.titel, bron: item.bron })} />
+        <Fragment set:html={toestemmingHtml({ embed: item.embed, titel: item.titel, bron: item.bron, poster: item.poster ? url(item.poster) : null, poster_bron: item.poster_bron })} />
       ) : null}
     </div>
     <div>

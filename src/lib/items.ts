@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content';
 import { classificeer } from './classificeer.mjs';
 import { rechtenFouten } from './licentie.mjs';
 import geocache from '../data/geocache.json';
+import posters from '../data/posters.json';
 
 export type Item = Awaited<ReturnType<typeof alleItems>>[number];
 
@@ -14,7 +15,9 @@ export async function alleItems() {
   const items = ruw.map((e) => {
     const i = classificeer(e.data);
     const viaStraat = !i.coordinaten && i.straat ? cache[i.straat]?.punt : undefined;
-    return { id: e.id, ...i, coordinaten: i.coordinaten ?? viaStraat, locatie_bij_benadering: Boolean(viaStraat) };
+    const p = (posters as Record<string, { poster: string; poster_bron: string; breedte?: number; hoogte?: number }>)[e.id];
+    return { id: e.id, ...i, ...(p && { poster: p.poster, poster_bron: p.poster_bron, poster_ratio: p.breedte && p.hoogte ? p.breedte / p.hoogte : undefined }),
+      coordinaten: i.coordinaten ?? viaStraat, locatie_bij_benadering: Boolean(viaStraat) };
   });
   const fouten = items.flatMap((i) => rechtenFouten(i).map((f) => `${i.id}: ${f}`));
   if (fouten.length) throw new Error(`Rechtenregels geschonden:\n${fouten.join('\n')}`);

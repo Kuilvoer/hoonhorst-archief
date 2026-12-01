@@ -31,6 +31,8 @@ const item = z.object({
   uploader_is_rechthebbende: z.boolean().optional(),
   bestand: z.string().optional(),
   thumbnail: z.string().optional(),
+  poster: z.string().optional(),
+  poster_bron: z.string().optional(),
   breedte: z.number().optional(),
   hoogte: z.number().optional(),
   coordinaten: z.tuple([z.number(), z.number()]).optional(),

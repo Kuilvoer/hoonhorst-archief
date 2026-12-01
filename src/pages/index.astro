@@ -16,7 +16,7 @@ if (jaren.some((j) => j < 1900)) decennia.push('voor-1900');
 for (let d = 1900; d <= Math.max(...jaren); d += 10) decennia.push(String(d));
 const perDecennium = new Map(decennia.map((d) => [d, items.filter((i) => i.decennium === d).length]));
 const onbekend = items.filter((i) => i.decennium === 'onbekend').length;
-const hoogste = Math.max(...perDecennium.values());
+const hoogste = Math.max(onbekend, ...perDecennium.values());
 const plaatsen = PLAATSEN.filter((p) => items.some((i) => i.plaats.includes(p)));
 
 // Muur: een gevarieerde greep uit de foto's, per thema om de beurt
@@ -64,6 +64,14 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       <legend>Periode <span class="tijdbalk__uitleg">(kies een decennium)</span></legend>
       <div class="tijdbalk__staven">
         <label class="decennium decennium--alles"><input type="radio" name="decennium" value="" checked /><span class="decennium__tekst">Alle jaren</span></label>
+        {onbekend > 0 && (
+          <label class="decennium decennium--onbekend" style={`--h:${Math.max(6, Math.sqrt(onbekend / hoogste) * 100)}%`}>
+            <input type="radio" name="decennium" value="onbekend" />
+            <span class="decennium__staaf" aria-hidden="true"></span>
+            <span class="decennium__tekst">Datum<b>onbekend</b></span>
+            <small data-tel="decennium:onbekend">{onbekend}</small>
+          </label>
+        )}
         {decennia.map((d) => (
           <label class="decennium" style={`--h:${perDecennium.get(d)! ? Math.max(6, Math.sqrt(perDecennium.get(d)! / hoogste) * 100) : 0}%`}>
             <input type="radio" name="decennium" value={d} />
@@ -74,9 +82,6 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
             <small data-tel={`decennium:${d}`}>{perDecennium.get(d)}</small>
           </label>
         ))}
-        {onbekend > 0 && (
-          <label class="decennium decennium--onbekend"><input type="radio" name="decennium" value="onbekend" /><span class="decennium__tekst">Onbekend</span><small data-tel="decennium:onbekend">{onbekend}</small></label>
-        )}
       </div>
     </fieldset>
 

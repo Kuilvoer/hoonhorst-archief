@@ -162,7 +162,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .tijdbalk__staven { display: flex; align-items: stretch; gap: 3px; overflow-x: auto; padding-bottom: 0.2rem; scrollbar-width: thin; }
 .decennium {
   flex: 1 0 3rem; display: grid; grid-template-rows: 1fr auto auto; justify-items: center; gap: 0.15rem;
-  min-height: 92px; padding: 0.3rem 0.15rem 0.25rem; border-radius: 6px; cursor: pointer;
+  min-height: 112px; padding: 0.3rem 0.15rem 0.25rem; border-radius: 6px; cursor: pointer;
   font-family: var(--font-kop); color: var(--tekst-2); position: relative;
 }
 .decennium:hover { background: var(--nacht-3); }
@@ -174,8 +174,14 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .decennium:has(input:checked) { background: var(--nacht-3); box-shadow: inset 0 -3px 0 var(--vlag); color: var(--tekst); }
 .decennium:has(input:focus-visible) { outline: 3px solid var(--vlag-zacht); outline-offset: 1px; }
 .decennium.is-leeg { opacity: 0.4; }
-.decennium--alles, .decennium--onbekend { grid-template-rows: 1fr auto; align-content: end; flex: 0 0 auto; padding-inline: 0.6rem; border: 1px solid var(--lijn); }
-.decennium--alles .decennium__tekst, .decennium--onbekend .decennium__tekst { font-size: 0.85rem; font-weight: 700; color: var(--tekst); }
+.decennium--alles { grid-template-rows: 1fr auto; align-content: end; flex: 0 0 auto; padding-inline: 0.6rem; border: 1px solid var(--lijn); }
+.decennium--alles .decennium__tekst { font-size: 0.85rem; font-weight: 700; color: var(--tekst); }
+/* Datum onbekend: een volwaardige staaf (vaak de grootste groep), gearceerd en apart gezet */
+.decennium--onbekend { flex: 0 0 5.2rem; margin-right: 0.6rem; border-right: 1px dashed var(--lijn); border-radius: 6px 0 0 6px; }
+.decennium--onbekend .decennium__staaf { width: 80%; background: repeating-linear-gradient(135deg, #2f6f9a 0 6px, #24577b 6px 10px); }
+.decennium--onbekend input:checked ~ .decennium__staaf { background: repeating-linear-gradient(135deg, var(--vlag) 0 6px, #0a77b5 6px 10px); }
+.decennium--onbekend .decennium__tekst { text-align: center; }
+.decennium--onbekend .decennium__tekst b { display: block; font-size: 0.85rem; }
 
 .keuzes { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; }
 .keuzes label { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); display: grid; gap: 0.15rem; }
@@ -303,7 +309,7 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .knop--rustig:hover { background: var(--nacht-3); color: var(--tekst); }
 .venster__sluit, .venster__nav {
   position: absolute; z-index: 2; min-width: 48px; min-height: 48px; border-radius: 50%; border: 0; cursor: pointer;
-  background: rgb(17 24 19 / 0.85); color: var(--tekst); display: grid; place-items: center;
+  background: rgb(11 22 34 / 0.85); color: var(--tekst); display: grid; place-items: center;
 }
 .venster__sluit { top: 0.6rem; right: 0.6rem; }
 .venster__nav--vorige { left: 0.6rem; top: 50%; }
@@ -433,3 +439,13 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
   .filters { gap: 0.75rem; }
   .keuzes__zoek { flex-basis: 100%; }
 }
+
+/* Video's en podcast met voorbeeldbeeld */
+.speel--op-beeld { position: absolute; left: 0.9rem; top: 0.9rem; box-shadow: 0 2px 12px rgb(0 0 0 / 0.45); }
+.tegel:hover .speel--op-beeld { transform: scale(1.08); }
+.tegel__bijschrift--altijd { opacity: 1; padding-top: 3rem; font-size: 1.05rem; font-weight: 800; }
+.tegel__bijschrift--altijd small { display: block; font-family: var(--font-tekst); font-weight: 400; font-size: 0.82rem; opacity: 0.9; margin-top: 0.2rem; }
+.toestemming--beeld { position: relative; max-width: none; width: 100%; min-height: min(60vh, 32rem); align-content: center; overflow: hidden; isolation: isolate; }
+.toestemming__beeld, .venster__media .toestemming__beeld { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; z-index: -2; }
+.toestemming--beeld::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(11 22 34 / 0.35), rgb(11 22 34 / 0.85)); }
+.toestemming--beeld p { color: var(--tekst); max-width: 32rem; text-shadow: 0 1px 3px rgb(0 0 0 / 0.6); }
