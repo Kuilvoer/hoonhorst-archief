@@ -64,10 +64,10 @@ export function youtubeIds(html) {
 }
 
 /** Licentie en route voor een Beeldbank-foto. Alleen een expliciete CC BY-NC-SA mag hier zelf staan. */
-export function licentieVanBbd(gebruikslicentie) {
-  return /BY-NC-SA/i.test(gebruikslicentie ?? '')
-    ? { licentie: 'cc-by-nc-sa', route: 'hosten' }
-    : { licentie: 'onbekend', route: 'linken' };
+export function licentieVanBbd(gebruikslicentie, toestemming) {
+  if (/BY-NC-SA/i.test(gebruikslicentie ?? '')) return { licentie: 'cc-by-nc-sa', route: 'hosten' };
+  if (toestemming?.van && toestemming?.datum) return { licentie: 'toestemming', route: 'hosten', toestemming };
+  return { licentie: 'onbekend', route: 'linken' };
 }
 
 /** JSON veilig binnen een <script type="application/json">-blok. */

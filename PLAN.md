@@ -33,6 +33,7 @@ beheerder zonder server is dat zwaar. Voorstel:
 | Publiek domein, CC BY / CC BY-SA, eigen materiaal met toestemming | hosten (met naamsvermelding) | Wikimedia Commons, RCE (CC BY 4.0) |
 | Rechtmatig online video/audio van derden | embedden via officiële speler, klik-om-te-laden | RTV Oost, RTV Vechtdal, podcasts |
 | CC BY-NC(-SA), zolang de site niet-commercieel is (`SITE_NIET_COMMERCIEEL`) | hosten (met naamsvermelding + licentie) | beeldbankdalfsen.nl (CC BY-NC-SA) – besluit 2026-12-01 |
+| Uitdrukkelijke toestemming van de rechthebbende(n), vastgelegd (`toestemming: {van, datum}`) | hosten (met naamsvermelding) | Beeldbank-foto's zonder licentieveld, o.a. collectie Wim van Lenthe: toestemming HKD + fotograaf, 2026-12-01 (`src/data/toestemming-beeldbank.json`; bewijs buiten de repo) |
 | Beschermd / alle rechten, archieven | linken: metadatakaart + deeplink, geen kopie/thumbnail | Delpher (koppen op /kranten), Collectie Overijssel, DalfsenNet |
 
 - Geen thumbnails van beschermd materiaal (citaatrecht is te riskant volgens Flow.md).

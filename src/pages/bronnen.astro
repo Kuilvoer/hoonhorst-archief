@@ -31,7 +31,7 @@ const verkennen = [
       {[...perBron].sort((a, b) => b[1] - a[1]).map(([bron, n]) => (
         <li><strong>{bron}</strong><span>{n} {n === 1 ? 'item' : 'items'}</span><span class="route">{
           bron === 'Wikimedia Commons' ? 'Vrije licentie, staat hier zelf' :
-          bron === 'Beeldbank Dalfsen' ? "CC BY-NC-SA: foto's staan hier zelf, films spelen af" :
+          bron === 'Beeldbank Dalfsen' ? "Foto's staan hier zelf (CC BY-NC-SA of met toestemming), films spelen af" :
           bron.startsWith('YouTube') || ['Vechtdal TV', 'RTV Oost', 'Provincie Overijssel', 'DNA van Dalfsen'].includes(bron) ? 'Speelt af via officiële speler' : 'Link naar het origineel'
         }</span></li>
       ))}

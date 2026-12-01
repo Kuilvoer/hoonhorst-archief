@@ -21,6 +21,7 @@ const item = z.object({
   licentie: z.enum(LICENTIES as [string, ...string[]]),
   licentie_tekst: z.string().optional(),
   licentie_url: webUrl.optional(),
+  toestemming: z.object({ van: z.string().min(1), datum: z.string() }).optional(),
   route: z.enum(['hosten', 'embedden', 'linken']),
   embed: z.discriminatedUnion('type', [
     z.object({ type: z.literal('youtube'), id: z.string().regex(/^[A-Za-z0-9_-]{11}$/) }),

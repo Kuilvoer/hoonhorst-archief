@@ -4,6 +4,8 @@
 // Gebruik: node scripts/harvest-beeldbank.mjs [fotos|films|alles]
 import { mkdir, writeFile, readFile, access } from 'node:fs/promises';
 import { unlink } from 'node:fs/promises';
+const { van, datum } = JSON.parse(await readFile(new URL('../src/data/toestemming-beeldbank.json', import.meta.url), 'utf8'));
+const TOESTEMMING = { van, datum };
 import { parseBbdVelden, jaarUitDatering, jpegMaat, youtubeIds, licentieVanBbd } from '../src/lib/beeldbank.mjs';
 
 const BASIS = 'https://www.beeldbankdalfsen.nl';
@@ -62,14 +64,15 @@ async function fotos() {
     const groot = new URL(`bbd-${id}-groot.jpg`, MEDIA);
     if (await bestaat(json)) {
       const oud = JSON.parse(await readFile(json, 'utf8'));
-      if (oud.route !== 'hosten' || (await bestaat(klein) && await bestaat(groot))) continue;
+      const vast = oud.route === 'hosten' || oud.licentie === 'onbekend' && !TOESTEMMING;
+      if (vast && (oud.route !== 'hosten' || (await bestaat(klein) && await bestaat(groot)))) continue;
     }
 
     const html = await haal(`${BASIS}/cgi-bin/fotos.pl?ident=${id}`);
     if (!html) continue;
     const v = parseBbdVelden(html);
     // Licentie eerst: alleen bij een expliciete CC BY-NC-SA halen we het beeld binnen.
-    const { licentie, route } = licentieVanBbd(v['Gebruikslicentie']);
+    const { licentie, route, toestemming } = licentieVanBbd(v['Gebruikslicentie'], TOESTEMMING);
     let maat = { breedte: 4, hoogte: 3 };
     if (route === 'hosten') {
       for (const [m, pad] of [['small', klein], ['large', groot]]) {
@@ -99,8 +102,11 @@ async function fotos() {
       maker: v['Fotograaf'] || v['Maker'] || 'Historische Kring Dalfsen',
       collectie: v['Collectie'] || undefined,
       licentie,
-      licentie_tekst: route === 'hosten' ? 'CC BY-NC-SA 4.0 (Historische Kring Dalfsen)' : `Geen licentie vermeld${v['Collectie'] ? ` (collectie ${v['Collectie']})` : ''}`,
-      licentie_url: route === 'hosten' ? 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl' : undefined,
+      licentie_tekst: licentie === 'cc-by-nc-sa' ? 'CC BY-NC-SA 4.0 (Historische Kring Dalfsen)'
+        : licentie === 'toestemming' ? `Met toestemming van de ${toestemming.van}`
+        : `Geen licentie vermeld${v['Collectie'] ? ` (collectie ${v['Collectie']})` : ''}`,
+      licentie_url: licentie === 'cc-by-nc-sa' ? 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl' : undefined,
+      toestemming,
       route,
       bestand: `media/beeldbank/bbd-${id}-groot.jpg`,
       thumbnail: `media/beeldbank/bbd-${id}-klein.jpg`,

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { licentieUitCommons, rechtenFouten, SITE_NIET_COMMERCIEEL } from '../src/lib/licentie.mjs';
+import { licentieUitCommons, rechtenFouten, SITE_NIET_COMMERCIEEL, LICENTIE_LABEL } from '../src/lib/licentie.mjs';
 
 describe('licentieUitCommons', () => {
   it.each([
@@ -43,5 +43,18 @@ describe('rechtenFouten', () => {
   });
   it('eist een bron-url', () => {
     expect(rechtenFouten({ licentie: 'cc0', route: 'linken' })).toContain('bron_url ontbreekt');
+  });
+});
+
+describe('toestemming van de rechthebbende', () => {
+  const basis = { bron_url: 'https://www.beeldbankdalfsen.nl/x', route: 'hosten', bestand: 'media/a.jpg', thumbnail: 'media/a-k.jpg', maker: 'Wim van Lenthe' };
+  it('mag gehost worden als vastligt wie toestemming gaf en wanneer', () => {
+    expect(rechtenFouten({ ...basis, licentie: 'toestemming', toestemming: { van: 'Historische Kring Dalfsen', datum: '2026-12-01' } })).toEqual([]);
+  });
+  it('weigert toestemming zonder vastlegging', () => {
+    expect(rechtenFouten({ ...basis, licentie: 'toestemming' })).not.toEqual([]);
+  });
+  it('heeft een leesbaar label', () => {
+    expect(LICENTIE_LABEL.toestemming).toMatch(/toestemming/i);
   });
 });

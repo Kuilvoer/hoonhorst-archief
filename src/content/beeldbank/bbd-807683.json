@@ -12,9 +12,15 @@
   "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?ident=807683",
   "maker": "Frank Uijlenbroek",
   "collectie": "Wim van Lenthe",
-  "licentie": "onbekend",
-  "licentie_tekst": "Geen licentie vermeld (collectie Wim van Lenthe)",
-  "route": "linken",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van de Historische Kring Dalfsen en de fotograaf",
+  "toestemming": {
+    "van": "Historische Kring Dalfsen en de fotograaf",
+    "datum": "2026-12-01"
+  },
+  "route": "hosten",
+  "bestand": "media/beeldbank/bbd-807683-groot.jpg",
+  "thumbnail": "media/beeldbank/bbd-807683-klein.jpg",
   "breedte": 695,
   "hoogte": 500,
   "fotonummer": "NL-DsHKD_807683",

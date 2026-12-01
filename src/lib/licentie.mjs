@@ -3,7 +3,7 @@
 export const LICENTIES = [
   'publiek-domein', 'cc0', 'cc-by', 'cc-by-sa',
   'cc-by-nc', 'cc-by-nc-sa', 'cc-by-nd', 'cc-by-nc-nd',
-  'alle-rechten', 'onbekend',
+  'alle-rechten', 'onbekend', 'toestemming',
 ];
 
 /**
@@ -17,6 +17,8 @@ export const SITE_NIET_COMMERCIEEL = true;
 export const HOSTBAAR = new Set([
   'publiek-domein', 'cc0', 'cc-by', 'cc-by-sa',
   ...(SITE_NIET_COMMERCIEEL ? ['cc-by-nc', 'cc-by-nc-sa'] : []),
+  // Uitdrukkelijke toestemming van de rechthebbende(n); vastgelegd in het veld `toestemming`.
+  'toestemming',
 ]);
 
 export const LICENTIE_LABEL = {
@@ -30,6 +32,7 @@ export const LICENTIE_LABEL = {
   'cc-by-nc-nd': 'CC BY-NC-ND',
   'alle-rechten': 'Alle rechten voorbehouden',
   onbekend: 'Licentie onbekend',
+  toestemming: 'Met toestemming van de rechthebbende',
 };
 
 /** Vertaal Commons' LicenseShortName/LicenseUrl naar onze keuzelijst. */
@@ -66,6 +69,9 @@ export function rechtenFouten(item) {
     if (!HOSTBAAR.has(item.licentie)) f.push(`hosten niet toegestaan bij licentie ${item.licentie}`);
     if (!item.bestand) f.push('hosten zonder bestand');
     if (!item.maker) f.push('maker ontbreekt (naamsvermelding verplicht)');
+    if (item.licentie === 'toestemming' && !(item.toestemming?.van && item.toestemming?.datum)) {
+      f.push('toestemming zonder vastlegging (van wie en wanneer)');
+    }
   }
   if (item.route !== 'hosten' && (item.bestand || item.thumbnail)) {
     f.push(`route ${item.route} mag geen lokaal bestand of thumbnail hebben`);

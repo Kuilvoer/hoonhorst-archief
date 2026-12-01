@@ -60,3 +60,13 @@ describe('jsonVoorScript', () => {
     expect(JSON.parse(s).titel).toBe('x</script><script>alert(1)</script>');
   });
 });
+
+describe('licentieVanBbd met toestemming', () => {
+  const t = { van: 'Historische Kring Dalfsen en de fotograaf', datum: '2026-12-01' };
+  it('zonder licentieveld maar met toestemming wordt het gehost', () => {
+    expect(licentieVanBbd(undefined, t)).toEqual({ licentie: 'toestemming', route: 'hosten', toestemming: t });
+  });
+  it('een CC-licentie blijft voorgaan', () => {
+    expect(licentieVanBbd('CC:BY-NC-SA', t)).toEqual({ licentie: 'cc-by-nc-sa', route: 'hosten' });
+  });
+});
