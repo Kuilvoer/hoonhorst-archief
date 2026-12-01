@@ -9,14 +9,13 @@ const items = await alleItems();
 const telling = Object.fromEntries(Object.keys(MEDIATYPE_LABEL).map((s) => [s, items.filter((i) => i.mediatype === s).length]));
 const soorten = Object.entries(MEDIATYPE_LABEL).filter(([s]) => telling[s] > 0);
 const themas = Object.entries(THEMAS).filter(([t]) => items.some((i) => i.thema.includes(t)));
-// Tijdbalk: alle decennia van het oudste tot het nieuwste item, zonder gaten
+// Periodes: alle decennia van het oudste tot het nieuwste item, zonder gaten
 const jaren = items.map((i) => i.jaar).filter((j): j is number => j != null);
 const decennia: string[] = [];
 if (jaren.some((j) => j < 1900)) decennia.push('voor-1900');
 for (let d = 1900; d <= Math.max(...jaren); d += 10) decennia.push(String(d));
 const perDecennium = new Map(decennia.map((d) => [d, items.filter((i) => i.decennium === d).length]));
 const onbekend = items.filter((i) => i.decennium === 'onbekend').length;
-const hoogste = Math.max(onbekend, ...perDecennium.values());
 const plaatsen = PLAATSEN.filter((p) => items.some((i) => i.plaats.includes(p)));
 
 // Muur: een gevarieerde greep uit de foto's, per thema om de beurt
@@ -60,28 +59,16 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       Meer filters <span id="filteraantal"></span>
     </button>
     <div class="filterpaneel" id="filterpaneel">
-    <fieldset class="tijdbalk">
-      <legend>Periode <span class="tijdbalk__uitleg">(kies een decennium)</span></legend>
-      <div class="tijdbalk__staven">
-        <label class="decennium decennium--alles"><input type="radio" name="decennium" value="" checked /><span class="decennium__tekst">Alle jaren</span></label>
-        {onbekend > 0 && (
-          <label class="decennium decennium--onbekend" style={`--h:${Math.max(6, Math.sqrt(onbekend / hoogste) * 100)}%`}>
-            <input type="radio" name="decennium" value="onbekend" />
-            <span class="decennium__staaf" aria-hidden="true"></span>
-            <span class="decennium__tekst">Datum<b>onbekend</b></span>
-            <small data-tel="decennium:onbekend">{onbekend}</small>
-          </label>
-        )}
+    <fieldset class="perioden">
+      <legend>Periode</legend>
+      <div class="perioden__rij">
+        <label class="soort"><input type="radio" name="decennium" value="" checked /><span>Alle jaren</span></label>
         {decennia.map((d) => (
-          <label class="decennium" style={`--h:${perDecennium.get(d)! ? Math.max(6, Math.sqrt(perDecennium.get(d)! / hoogste) * 100) : 0}%`}>
-            <input type="radio" name="decennium" value={d} />
-            <span class="decennium__staaf" aria-hidden="true"></span>
-            {d === 'voor-1900'
-              ? <span class="decennium__tekst">vóór<b>1900</b></span>
-              : <span class="decennium__tekst">{d.slice(0, 2)}<b>{d.slice(2)}</b><span class="sr">{`: jaren ${d}`}</span></span>}
-            <small data-tel={`decennium:${d}`}>{perDecennium.get(d)}</small>
-          </label>
+          <label class="soort"><input type="radio" name="decennium" value={d} /><span>{d === 'voor-1900' ? 'vóór 1900' : d} <small data-tel={`decennium:${d}`}>{perDecennium.get(d)}</small></span></label>
         ))}
+        {onbekend > 0 && (
+          <label class="soort soort--onbekend"><input type="radio" name="decennium" value="onbekend" /><span>Datum onbekend <small data-tel="decennium:onbekend">{onbekend}</small></span></label>
+        )}
       </div>
     </fieldset>
 
@@ -230,19 +217,12 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
         if (zichtbaar) n++;
       }
 
-      // Aantallen bijwerken: knoppen, tijdbalk en keuzelijsten
+      // Aantallen bijwerken: knoppen en keuzelijsten
       form.querySelectorAll<HTMLElement>('[data-tel]').forEach((el) => {
         const aantal = tellers[el.dataset.tel!] ?? 0;
         el.textContent = String(aantal);
         el.closest('label')!.classList.toggle('is-leeg', aantal === 0);
       });
-      // Staafhoogte volgt de huidige aantallen (wortelschaal, zodat kleine aantallen zichtbaar blijven)
-      const staven = [...form.querySelectorAll<HTMLElement>('.decennium[style] [data-tel]')];
-      const hoogste = Math.max(1, ...staven.map((el) => tellers[el.dataset.tel!] ?? 0));
-      for (const el of staven) {
-        const a = tellers[el.dataset.tel!] ?? 0;
-        el.closest<HTMLElement>('label')!.style.setProperty('--h', a ? `${Math.max(6, Math.sqrt(a / hoogste) * 100)}%` : '0%');
-      }
       for (const d of ['thema', 'plaats', 'straat'] as const) {
         form.querySelectorAll<HTMLOptionElement>(`select[name="${d}"] option[data-label]`).forEach((o) => {
           const aantal = tellers[`${d}:${o.value}`] ?? 0;
@@ -265,7 +245,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
     }
     chip.querySelector('button')!.addEventListener('click', () => { persoonVeld.value = ''; filter(); });
 
-    // Op smalle schermen tijdbalk en keuzelijsten achter een knop; zoeken blijft altijd zichtbaar.
+    // Op smalle schermen periodes en keuzelijsten achter een knop; zoeken blijft altijd zichtbaar.
     const filterKnop = document.getElementById('filterknop') as HTMLButtonElement;
     const filterAantal = document.getElementById('filteraantal')!;
     const smalScherm = matchMedia('(max-width: 720px)');

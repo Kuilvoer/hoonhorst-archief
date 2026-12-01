@@ -11,6 +11,8 @@ Jaap Jacob Jacques Jan Janneke Jannie Jannes Jans Jeroen Joke Jolanda Joop Joost
 Koos Lambert Leo Leonie Lies Lisa Lucas Lucie Ludo Maarten Marco Marga Margriet Maria Marian Marianne Marie Marieke Marijke Marinus Marjan Marjo Marjolein
 Mark Martin Martijn Mathijs Mien Miep Mieke Monique Nel Nelly Niek Nico Nienke Paul Peter Petra Piet Pieter Riek Rik Rina Rita Rob Robert Roel Ron Ronald
 Rudi Ruud Sander Sandra Sanne Sjaak Sjef Stefan Stijn Suze Theo Thea Tiny Tom Ton Toon Truus Trees Tonnie Wendy Wil Wilma Willem Wim Wout Yvonne
+Mariette Mariet Hendrika Hendrikus René Renée Ingrid Majo Louise Janna Jan-Willem Gerritje Geertruida Gradus Hermanus Antonius Bernardus Johanna Wilhelmina Theodorus
+Antonia Bernadine Dinie Fenna Gerdie Hennie Herma Jet Jetty Lida Lineke Marlies Mirjam Nicole Rianne Rieks Riet Ronnie Sonja Thijs Tineke Wilco Wilfried Wiebe
 `.trim().split(/\s+/));
 
 const AANSPREEK = /^(mej|mevr|mevrouw|dhr|heer|de heer|pastoor|kapelaan|pater|broeder|zuster|meester|juffrouw|juf|burgemeester|wethouder|dokter|notaris|onderwijzer|onderwijzeres|hoofdmeester)\.?$/i;
@@ -27,10 +29,10 @@ Hoonhorster Weg Steeg Straat Allee Es Dijk Vecht Vechtsteeg Beeld Foto Film
 
 const VOORLETTERS = new RegExp(`(?<![A-Za-z.])((?:[A-Z]\\.\\s?){1,5})\\s?(${TUSSEN}*)(${ACHTER})`, 'g');
 const VOORNAAM = new RegExp(`(?<![A-Za-z.])([A-Z][a-zà-ÿ]+)\\s(${TUSSEN}*)(${ACHTER})`, 'g');
-const TITELS = ['mej', 'mevr', 'mevrouw', 'mw', 'dhr', 'heer', 'pastoor', 'kapelaan', 'pater', 'broeder', 'zuster', 'meester', 'juffrouw', 'burgemeester', 'wethouder', 'dokter', 'notaris', 'hoofdmeester'];
+const TITELS = ['familie', 'fam', 'gezusters', 'gebroeders', 'mej', 'mevr', 'mevrouw', 'mw', 'dhr', 'heer', 'pastoor', 'kapelaan', 'pater', 'broeder', 'zuster', 'meester', 'juffrouw', 'burgemeester', 'wethouder', 'dokter', 'notaris', 'hoofdmeester'];
 // Hoofdletter alleen aan het begin van de titel toegestaan; de achternaam moet echt met een hoofdletter beginnen.
 // Alleen afkortingen mogen een punt hebben; "meester. Bij hem" is een zinseinde, geen naam.
-const AFKORTING = ['mej', 'mevr', 'mw', 'dhr'];
+const AFKORTING = ['mej', 'mevr', 'mw', 'dhr', 'fam'];
 const titelPatroon = (t) => `[${t[0]}${t[0].toUpperCase()}]${t.slice(1)}${AFKORTING.includes(t) ? '\\.?' : ''}`;
 const MET_AANSPREEK = new RegExp(`(?<![A-Za-z])(${TITELS.map(titelPatroon).join('|')})\\s(${TUSSEN}*)(${ACHTER})`, 'g');
 
@@ -68,7 +70,7 @@ export function namenUit(tekst = '') {
     const [heel, titel, tussen, achter] = m;
     if (GEEN_ACHTERNAAM.has(achter)) continue;
     // "mej. A.J. Nijentap" is al via de voorletters gevonden (overlap wordt overgeslagen).
-    const t = titel.toLowerCase().replace(/\.$/, '');
+    const t = titel.toLowerCase().replace(/\.$/, '').replace(/^fam$/, 'familie');
     // "mevr. Jansen" zonder tussenvoegsel is te vaag om op te nemen; "mevr. van der Ham" wel.
     if (/^(mej|mevr|mevrouw|mw|dhr|heer)$/.test(t) && !tussen) continue;
     voegToe(m.index, m.index + heel.length, `${t}${/^(mej|mevr|mw|dhr)$/.test(t) ? '.' : ''} ${tussen}${achter}`);

@@ -15,6 +15,11 @@ describe('namenUit: herkent personen', () => {
     ['Hermien de Ruiter, Karin Cobben en Ans Niens', ['Hermien de Ruiter', 'Karin Cobben', 'Ans Niens']],
     ['zweefvliegtuig van vlieger dhr. W. Ten Napel', ['W. Ten Napel']],
     ['aan wethouder sportzaken Jan van Lenteren', ['Jan van Lenteren']],
+    ['Kampioenen: Mariette Broekhart en Mariet de Ruiter', ['Mariette Broekhart', 'Mariet de Ruiter']],
+    ['Hendrika Sterenbosch, René Eijkelkamp en Ingrid Diepman', ['Hendrika Sterenbosch', 'René Eijkelkamp', 'Ingrid Diepman']],
+    ['boerderij Oude Vechtsteeg 2: Janna Jolink. Louise Lokman', ['Janna Jolink', 'Louise Lokman']],
+    ['Familie Melenhorst voor de boerderij', ['familie Melenhorst']],
+    ['Gezusters de Ruiter', ['gezusters de Ruiter']],
     ['De pastoor in Hoonhorst speldt het op bij heer van der Ham, in het midden Mevr. van der Ham.', ['heer van der Ham', 'mevr. van der Ham']],
   ])('%s', (tekst, verwacht) => {
     expect(namenUit(tekst)).toEqual(verwacht);

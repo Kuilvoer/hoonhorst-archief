@@ -142,7 +142,7 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .sr, .soorten legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .soorten { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.soort input, .decennium input { position: absolute; opacity: 0; pointer-events: none; }
+.soort input { position: absolute; opacity: 0; pointer-events: none; }
 .soort span {
   display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0.45rem 0.9rem;
   border: 1px solid var(--lijn); border-radius: 999px; cursor: pointer;
@@ -156,32 +156,17 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .soort span:hover { border-color: var(--tekst-2); }
 .soort.is-leeg span { opacity: 0.45; }
 
-/* Tijdbalk: een staafje per decennium */
-.tijdbalk legend { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); margin-bottom: 0.35rem; padding: 0; }
-.tijdbalk__uitleg { font-weight: 400; opacity: 0.8; }
-.tijdbalk__staven { display: flex; align-items: stretch; gap: 3px; overflow-x: auto; padding-bottom: 0.2rem; scrollbar-width: thin; }
-.decennium {
-  flex: 1 0 3rem; display: grid; grid-template-rows: 1fr auto auto; justify-items: center; gap: 0.15rem;
-  min-height: 112px; padding: 0.3rem 0.15rem 0.25rem; border-radius: 6px; cursor: pointer;
-  font-family: var(--font-kop); color: var(--tekst-2); position: relative;
+
+.perioden legend { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); margin-bottom: 0.4rem; padding: 0; }
+.perioden__rij { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.perioden .soort span { font-variant-numeric: tabular-nums; }
+/* Datum onbekend: de grootste groep, dus apart en goed zichtbaar */
+.soort--onbekend span { border-style: dashed; border-color: var(--vlag-zacht); }
+@media (max-width: 600px) {
+  .perioden__rij { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .perioden .soort span { justify-content: center; width: 100%; box-sizing: border-box; white-space: nowrap; padding-inline: 0.4rem; gap: 0.3rem; font-size: 0.92rem; }
+  .perioden .soort:first-child, .soort--onbekend { grid-column: span 3; }
 }
-.decennium:hover { background: var(--nacht-3); }
-.decennium__staaf { align-self: end; width: 70%; height: var(--h); min-height: 0; background: #2f6f9a; border-radius: 3px 3px 0 0; transition: background-color 0.15s; }
-.decennium__tekst { font-size: 0.78rem; line-height: 1; }
-.decennium__tekst b { font-weight: 800; color: var(--tekst); font-size: 0.95rem; }
-.decennium small { font-size: 0.72rem; line-height: 1; }
-.decennium input:checked ~ .decennium__staaf { background: var(--vlag); }
-.decennium:has(input:checked) { background: var(--nacht-3); box-shadow: inset 0 -3px 0 var(--vlag); color: var(--tekst); }
-.decennium:has(input:focus-visible) { outline: 3px solid var(--vlag-zacht); outline-offset: 1px; }
-.decennium.is-leeg { opacity: 0.4; }
-.decennium--alles { grid-template-rows: 1fr auto; align-content: end; flex: 0 0 auto; padding-inline: 0.6rem; border: 1px solid var(--lijn); }
-.decennium--alles .decennium__tekst { font-size: 0.85rem; font-weight: 700; color: var(--tekst); }
-/* Datum onbekend: een volwaardige staaf (vaak de grootste groep), gearceerd en apart gezet */
-.decennium--onbekend { flex: 0 0 5.2rem; margin-right: 0.6rem; border-right: 1px dashed var(--lijn); border-radius: 6px 0 0 6px; }
-.decennium--onbekend .decennium__staaf { width: 80%; background: repeating-linear-gradient(135deg, #2f6f9a 0 6px, #24577b 6px 10px); }
-.decennium--onbekend input:checked ~ .decennium__staaf { background: repeating-linear-gradient(135deg, var(--vlag) 0 6px, #0a77b5 6px 10px); }
-.decennium--onbekend .decennium__tekst { text-align: center; }
-.decennium--onbekend .decennium__tekst b { display: block; font-size: 0.85rem; }
 
 .keuzes { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; }
 .keuzes label { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); display: grid; gap: 0.15rem; }
@@ -434,7 +419,7 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .filterknop[hidden] { display: none; }
 .filterknop span { color: var(--vlag-zacht); font-weight: 500; }
 @media (max-width: 720px) {
-  .filters[data-filters='dicht'] .tijdbalk,
+  .filters[data-filters='dicht'] .perioden,
   .filters[data-filters='dicht'] .keuzes > label:not(.keuzes__zoek) { display: none; }
   .filters { gap: 0.75rem; }
   .keuzes__zoek { flex-basis: 100%; }
