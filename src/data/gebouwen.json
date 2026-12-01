@@ -1,0 +1,257 @@
+{
+  "opgehaald": "2026-12-01",
+  "gebouwen": [
+    {
+      "id": "0010",
+      "naam": "Den Berg",
+      "adres": "Heinoseweg 4",
+      "straat": "Heinoseweg",
+      "soort": "Buitenplaats",
+      "bouwjaar": 1705,
+      "punt": [
+        52.49612873,
+        6.25198215
+      ],
+      "afstand_km": 2,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0010"
+    },
+    {
+      "id": "0012",
+      "naam": "Erve Bloemers",
+      "adres": "Heinoseweg 9",
+      "straat": "Heinoseweg",
+      "soort": null,
+      "bouwjaar": 1722,
+      "punt": [
+        52.48808637,
+        6.25534839
+      ],
+      "afstand_km": 1.9,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0012"
+    },
+    {
+      "id": "0006",
+      "naam": "De Stikke",
+      "adres": "Bosrandweg 9",
+      "straat": "Bosrandweg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1731,
+      "punt": [
+        52.46986383,
+        6.25837545
+      ],
+      "afstand_km": 2.7,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0006"
+    },
+    {
+      "id": "0013",
+      "naam": "Streijhof ook: Strohof en Grij(s)hof",
+      "adres": "Heinoseweg 14",
+      "straat": "Heinoseweg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1731,
+      "punt": [
+        52.48275861,
+        6.25752555
+      ],
+      "afstand_km": 2.1,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0013"
+    },
+    {
+      "id": "0029",
+      "naam": "Het Maatje",
+      "adres": "Rietmansweg 8",
+      "straat": "Rietmansweg",
+      "soort": "Boerderij",
+      "bouwjaar": 1759,
+      "punt": [
+        52.48589556,
+        6.26734677
+      ],
+      "afstand_km": 2.7,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0029"
+    },
+    {
+      "id": "0004",
+      "naam": "Spieker Slennebroek, ook: Olde Spieker",
+      "adres": "Blauwedijk 4",
+      "straat": "Blauwedijk",
+      "soort": null,
+      "bouwjaar": 1765,
+      "punt": [
+        52.47738339,
+        6.24028596
+      ],
+      "afstand_km": 1.3,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0004"
+    },
+    {
+      "id": "0030",
+      "naam": "De Katerstede Noordman",
+      "adres": "Slennebroekerweg 14",
+      "straat": "Slennebroekerweg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1765,
+      "punt": [
+        52.46907674,
+        6.22543817
+      ],
+      "afstand_km": 1.8,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0030"
+    },
+    {
+      "id": "0028",
+      "naam": "Franshuis",
+      "adres": "Poppenallee 9",
+      "straat": "Poppenallee",
+      "soort": "Boerderij",
+      "bouwjaar": 1780,
+      "punt": [
+        52.49871424,
+        6.23613263
+      ],
+      "afstand_km": 1.6,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0028"
+    },
+    {
+      "id": "0009",
+      "naam": "Het Hofbree",
+      "adres": "Emmerweg 1",
+      "straat": "Emmerweg",
+      "soort": null,
+      "bouwjaar": 1811,
+      "punt": [
+        52.49757792,
+        6.23290043
+      ],
+      "afstand_km": 1.4,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0009"
+    },
+    {
+      "id": "0014",
+      "naam": "Zandwijk",
+      "adres": "Heinoseweg 43",
+      "straat": "Heinoseweg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1832,
+      "punt": [
+        52.47248243,
+        6.25063825
+      ],
+      "afstand_km": 2.2,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0014"
+    },
+    {
+      "id": "0020",
+      "naam": "Selhorst",
+      "adres": "Marshoekersteeg 7",
+      "straat": "Marshoekersteeg",
+      "soort": "Boerderij",
+      "bouwjaar": 1832,
+      "punt": [
+        52.5012368,
+        6.20780243
+      ],
+      "afstand_km": 2.2,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0020"
+    },
+    {
+      "id": "0024",
+      "naam": "Veldhoen",
+      "adres": "Oude Vechtsteeg 2",
+      "straat": "Oude Vechtsteeg",
+      "soort": "Boerderij",
+      "bouwjaar": 1832,
+      "punt": [
+        52.49191766,
+        6.25131553
+      ],
+      "afstand_km": 1.8,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0024"
+    },
+    {
+      "id": "0025",
+      "naam": "Stripert",
+      "adres": "Oude Vechtsteeg 3",
+      "straat": "Oude Vechtsteeg",
+      "soort": null,
+      "bouwjaar": 1832,
+      "punt": [
+        52.48722576,
+        6.23642718
+      ],
+      "afstand_km": 0.7,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0025"
+    },
+    {
+      "id": "0026",
+      "naam": "Bisschop",
+      "adres": "Oude Vechtsteeg 4",
+      "straat": "Oude Vechtsteeg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1832,
+      "punt": [
+        52.49023689,
+        6.25009001
+      ],
+      "afstand_km": 1.6,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0026"
+    },
+    {
+      "id": "0033",
+      "naam": "Kievitsnest",
+      "adres": "Zandwijkerallee 4",
+      "straat": "Zandwijkerallee",
+      "soort": "Boerderij",
+      "bouwjaar": 1832,
+      "punt": [
+        52.47602284,
+        6.26224684
+      ],
+      "afstand_km": 2.6,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0033"
+    },
+    {
+      "id": "0011",
+      "naam": "Groot Rekkelaar",
+      "adres": "Heinoseweg 7",
+      "straat": "Heinoseweg",
+      "soort": "Huis en erf",
+      "bouwjaar": 1850,
+      "punt": [
+        52.48991973,
+        6.25363669
+      ],
+      "afstand_km": 1.9,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0011"
+    },
+    {
+      "id": "0021",
+      "naam": "Lenthe",
+      "adres": "Moezenbeltweg 1",
+      "straat": "Moezenbeltweg",
+      "soort": "Boerderij",
+      "bouwjaar": 1928,
+      "punt": [
+        52.46942936,
+        6.24402452
+      ],
+      "afstand_km": 2.1,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0021"
+    },
+    {
+      "id": "0023",
+      "naam": "Oude Vechtsteeg 1",
+      "adres": "Oude Vechtsteeg 1",
+      "straat": "Oude Vechtsteeg",
+      "soort": null,
+      "bouwjaar": null,
+      "punt": [
+        52.49023689,
+        6.25009001
+      ],
+      "afstand_km": 1.6,
+      "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl?ident=0023"
+    }
+  ]
+}

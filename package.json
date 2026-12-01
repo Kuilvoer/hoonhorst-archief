@@ -11,6 +11,8 @@
     "harvest:commons": "node scripts/harvest-commons.mjs",
     "harvest:beeldbank": "node scripts/harvest-beeldbank.mjs",
     "harvest:delpher": "node scripts/harvest-delpher.mjs",
+    "harvest:gebouwen": "node scripts/harvest-gebouwen.mjs",
+    "harvest:dalfser-courant": "node scripts/harvest-dalfser-courant.mjs",
     "geocode": "node scripts/geocode.mjs"
   },
   "dependencies": {

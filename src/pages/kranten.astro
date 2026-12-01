@@ -1,9 +1,12 @@
 ---
 import Basis from '../layouts/Basis.astro';
 import kranten from '../data/kranten.json';
+import { alleKoppen, dalfserPerDecennium, DALFSER_ZOEK, type Kop } from '../lib/koppen';
 
-type Artikel = { kop: string; datum: string; krant: string; url: string };
-const artikelen = (kranten.artikelen as Artikel[]).filter((a) => /^\d{4}/.test(a.datum) && /^https:\/\//i.test(a.url));
+type Artikel = Kop;
+const artikelen = alleKoppen();
+const dalfser = dalfserPerDecennium();
+const uitDalfser = [...dalfser.values()].reduce((a, b) => a + b, 0);
 const perDecennium = new Map<string, Artikel[]>();
 for (const a of artikelen) {
   const d = `${a.datum.slice(0, 3)}0`;
@@ -14,18 +17,20 @@ const max = Math.max(...[...perDecennium.values()].map((l) => l.length));
 const decennia = [...perDecennium.keys()].map(Number);
 const alleDecennia: [string, number][] = [];
 for (let d = Math.min(...decennia); d <= Math.max(...decennia); d += 10) alleDecennia.push([String(d), perDecennium.get(String(d))?.length ?? 0]);
-const datumTekst = (d: string) => new Date(d).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' });
+const datumTekst = (d: string) => (d.length === 4 ? d : new Date(d).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }));
 ---
-<Basis titel="In de krant" beschrijving={`${artikelen.length} krantenartikelen met Hoonhorst in de kop, van ${artikelen[0]?.datum.slice(0, 4)} tot ${artikelen.at(-1)?.datum.slice(0, 4)}.`}>
+<Basis titel="In de krant" beschrijving={`${artikelen.length} krantenberichten over Hoonhorst, van ${artikelen[0]?.datum.slice(0, 4)} tot ${artikelen.at(-1)?.datum.slice(0, 4)}.`}>
   <div class="pagina">
     <h1>Hoonhorst in de krant</h1>
     <p class="inleiding">
-      {artikelen.length} artikelen uit oude kranten met Hoonhorst in de kop. Van voetbaluitslagen en verlotingen tot
-      dorpsnieuws. Klik op een kop om het artikel te lezen bij Delpher, de krantenbank van de Koninklijke Bibliotheek.
+      {artikelen.length} berichten uit oude kranten over Hoonhorst. Van voetbaluitslagen en verlotingen tot
+      dorpsnieuws. Klik op een kop om het artikel te lezen: bij Delpher, de krantenbank van de Koninklijke Bibliotheek,
+      of in de Beeldbank Dalfsen. Daarnaast komt Hoonhorst voor in {uitDalfser} edities van de Dalfser Courant (1891–1945);
+      die staan per decennium aangegeven.
     </p>
 
     <figure class="grafiek">
-      <figcaption>Artikelen met Hoonhorst in de kop, per decennium. Lege jaren betekenen meestal dat Delpher die kranten (nog) niet heeft gedigitaliseerd, niet dat er niets gebeurde. De lijst hieronder geeft dezelfde aantallen.</figcaption>
+      <figcaption>Krantenberichten over Hoonhorst, per decennium. Lege jaren betekenen meestal dat Delpher die kranten (nog) niet heeft gedigitaliseerd, niet dat er niets gebeurde. De lijst hieronder geeft dezelfde aantallen.</figcaption>
       <div class="staven">
         {alleDecennia.map(([d, n]) => (
           n > 0 ? (
@@ -52,8 +57,12 @@ const datumTekst = (d: string) => new Date(d).toLocaleDateString('nl-NL', { day:
     <p class="teller" id="krantteller" aria-live="polite"></p>
 
     {[...perDecennium].map(([d, lijst]) => (
-      <section id={`jaren-${d}`} class="decennium">
+      <section id={`jaren-${d}`} class="krantvak">
         <h2>{d}–{Number(d) + 9} <small>{lijst.length} {lijst.length === 1 ? 'artikel' : 'artikelen'}</small></h2>
+        {dalfser.get(d) && (
+          <p class="dalfser">Dalfser Courant: Hoonhorst genoemd in {dalfser.get(d)} edities uit deze jaren.
+            <a href={DALFSER_ZOEK} target="_blank" rel="noopener">Doorzoek ze in de Beeldbank</a></p>
+        )}
         <ol class="krantenlijst">
           {lijst.map((a) => (
             <li data-kop={`${a.kop} ${a.krant}`.toLowerCase()}>
@@ -64,7 +73,7 @@ const datumTekst = (d: string) => new Date(d).toLocaleDateString('nl-NL', { day:
         </ol>
       </section>
     ))}
-    <p class="bronregel">Gegevens: Delpher, Koninklijke Bibliotheek. Opgehaald op {kranten.opgehaald}. De artikelen zelf staan bij Delpher.</p>
+    <p class="bronregel">Gegevens: Delpher (Koninklijke Bibliotheek), opgehaald op {kranten.opgehaald}, en de Dalfser Courant in de Beeldbank Dalfsen (Historische Kring Dalfsen). De artikelen zelf staan bij die bronnen.</p>
   </div>
   <script>
     const veld = document.getElementById('krantzoek') as HTMLInputElement;
@@ -74,7 +83,7 @@ const datumTekst = (d: string) => new Date(d).toLocaleDateString('nl-NL', { day:
       const q = veld.value.trim().toLowerCase();
       let n = 0;
       for (const r of regels) { const ok = !q || r.dataset.kop!.includes(q); r.hidden = !ok; if (ok) n++; }
-      document.querySelectorAll<HTMLElement>('.decennium').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
+      document.querySelectorAll<HTMLElement>('.krantvak').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
       teller.textContent = q ? `${n} artikelen gevonden` : '';
     });
   </script>

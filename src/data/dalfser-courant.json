@@ -1,0 +1,4423 @@
+{
+ "opgehaald": "2026-12-01",
+ "edities": [
+  {
+   "ident": "00003",
+   "datum": "1891-06-26",
+   "editie": "Editie 00 slotpagina -- Editie 01 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00003"
+  },
+  {
+   "ident": "00047",
+   "datum": "1891-11-27",
+   "editie": "Editie 22 slotpagina -- Editie 23 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00047"
+  },
+  {
+   "ident": "00065",
+   "datum": "1892-01-29",
+   "editie": "Editie 31 slotpagina -- Editie 32 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00065"
+  },
+  {
+   "ident": "00074",
+   "datum": "1892-03-04",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00074"
+  },
+  {
+   "ident": "00075",
+   "datum": "1892-03-11",
+   "editie": "Editie 37 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00075"
+  },
+  {
+   "ident": "00084",
+   "datum": "1892-04-08",
+   "editie": "Editie 41 slotpagina -- Editie 42 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00084"
+  },
+  {
+   "ident": "00120",
+   "datum": "1892-08-12",
+   "editie": "Editie 07 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00120"
+  },
+  {
+   "ident": "00122",
+   "datum": "1892-08-19",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00122"
+  },
+  {
+   "ident": "00148",
+   "datum": "1892-11-18",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00148"
+  },
+  {
+   "ident": "00208",
+   "datum": "1893-06-16",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00208"
+  },
+  {
+   "ident": "00212",
+   "datum": "1893-06-30",
+   "editie": "Editie 53 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00212"
+  },
+  {
+   "ident": "00215",
+   "datum": "1893-07-07",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00215"
+  },
+  {
+   "ident": "00225",
+   "datum": "1893-08-11",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00225"
+  },
+  {
+   "ident": "00229",
+   "datum": "1893-08-25",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00229"
+  },
+  {
+   "ident": "00231",
+   "datum": "1893-09-01",
+   "editie": "Editie 09 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00231"
+  },
+  {
+   "ident": "00233",
+   "datum": "1893-09-08",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00233"
+  },
+  {
+   "ident": "00235",
+   "datum": "1893-09-15",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00235"
+  },
+  {
+   "ident": "00251",
+   "datum": "1893-11-10",
+   "editie": "Editie 19 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00251"
+  },
+  {
+   "ident": "00253",
+   "datum": "1893-11-17",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00253"
+  },
+  {
+   "ident": "00257",
+   "datum": "1893-12-01",
+   "editie": "Editie 22 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00257"
+  },
+  {
+   "ident": "00259",
+   "datum": "1893-12-08",
+   "editie": "Editie 23 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00259"
+  },
+  {
+   "ident": "00275",
+   "datum": "1894-02-02",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00275"
+  },
+  {
+   "ident": "00294",
+   "datum": "1894-04-06",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00294"
+  },
+  {
+   "ident": "00303",
+   "datum": "1894-05-11",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00303"
+  },
+  {
+   "ident": "00307",
+   "datum": "1894-05-25",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00307"
+  },
+  {
+   "ident": "00315",
+   "datum": "1894-06-22",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00315"
+  },
+  {
+   "ident": "00317",
+   "datum": "1894-06-29",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00317"
+  },
+  {
+   "ident": "00336",
+   "datum": "1894-08-24",
+   "editie": "Editie 08 slotpagina -- Editie 09 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00336"
+  },
+  {
+   "ident": "00355",
+   "datum": "1894-11-02",
+   "editie": "Editie 18 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00355"
+  },
+  {
+   "ident": "00359",
+   "datum": "1894-11-16",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00359"
+  },
+  {
+   "ident": "00361",
+   "datum": "1894-11-23",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00361"
+  },
+  {
+   "ident": "00363",
+   "datum": "1894-11-30",
+   "editie": "Editie 22 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00363"
+  },
+  {
+   "ident": "00365",
+   "datum": "1894-12-07",
+   "editie": "Editie 23 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00365"
+  },
+  {
+   "ident": "00380",
+   "datum": "1895-02-01",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00380"
+  },
+  {
+   "ident": "00384",
+   "datum": "1895-02-15",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00384"
+  },
+  {
+   "ident": "00388",
+   "datum": "1895-03-01",
+   "editie": "Editie 35 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00388"
+  },
+  {
+   "ident": "00400",
+   "datum": "1895-04-19",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00400"
+  },
+  {
+   "ident": "00412",
+   "datum": "1895-06-07",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00412"
+  },
+  {
+   "ident": "00415",
+   "datum": "1895-06-21",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00415"
+  },
+  {
+   "ident": "00417",
+   "datum": "1895-06-28",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00417"
+  },
+  {
+   "ident": "00423",
+   "datum": "1895-07-05",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00423"
+  },
+  {
+   "ident": "00425",
+   "datum": "1895-07-12",
+   "editie": "Editie 02 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00425"
+  },
+  {
+   "ident": "00427",
+   "datum": "1895-07-19",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00427"
+  },
+  {
+   "ident": "00429",
+   "datum": "1895-07-26",
+   "editie": "Editie 04 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00429"
+  },
+  {
+   "ident": "00475",
+   "datum": "1896-01-03",
+   "editie": "Editie 27 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00475"
+  },
+  {
+   "ident": "00483",
+   "datum": "1896-01-31",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00483"
+  },
+  {
+   "ident": "00485",
+   "datum": "1896-02-07",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00485"
+  },
+  {
+   "ident": "00487",
+   "datum": "1896-02-14",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00487"
+  },
+  {
+   "ident": "00488",
+   "datum": "1896-02-21",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00488"
+  },
+  {
+   "ident": "00492",
+   "datum": "1896-03-06",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00492"
+  },
+  {
+   "ident": "00504",
+   "datum": "1896-04-17",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00504"
+  },
+  {
+   "ident": "00508",
+   "datum": "1896-05-01",
+   "editie": "Editie 44 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00508"
+  },
+  {
+   "ident": "00510",
+   "datum": "1896-05-08",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00510"
+  },
+  {
+   "ident": "00513",
+   "datum": "1896-05-15",
+   "editie": "Editie 46 slotpagina -- Editie 47 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00513"
+  },
+  {
+   "ident": "00520",
+   "datum": "1896-06-12",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00520"
+  },
+  {
+   "ident": "00524",
+   "datum": "1896-06-26",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00524"
+  },
+  {
+   "ident": "00532",
+   "datum": "1896-07-10",
+   "editie": "Editie 02 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00532"
+  },
+  {
+   "ident": "00534",
+   "datum": "1896-07-17",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00534"
+  },
+  {
+   "ident": "00536",
+   "datum": "1896-07-24",
+   "editie": "Editie 04 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00536"
+  },
+  {
+   "ident": "00540",
+   "datum": "1896-08-07",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00540"
+  },
+  {
+   "ident": "00586",
+   "datum": "1897-01-15",
+   "editie": "Editie 29 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00586"
+  },
+  {
+   "ident": "00588",
+   "datum": "1897-01-22",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00588"
+  },
+  {
+   "ident": "00590",
+   "datum": "1897-01-29",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00590"
+  },
+  {
+   "ident": "00592",
+   "datum": "1897-02-05",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00592"
+  },
+  {
+   "ident": "00604",
+   "datum": "1897-03-19",
+   "editie": "Editie 38 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00604"
+  },
+  {
+   "ident": "00618",
+   "datum": "1897-05-07",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00618"
+  },
+  {
+   "ident": "00622",
+   "datum": "1897-05-21",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00622"
+  },
+  {
+   "ident": "00624",
+   "datum": "1897-05-28",
+   "editie": "Editie 48 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00624"
+  },
+  {
+   "ident": "00628",
+   "datum": "1897-06-11",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00628"
+  },
+  {
+   "ident": "00632",
+   "datum": "1897-06-25",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00632"
+  },
+  {
+   "ident": "00639",
+   "datum": "1897-07-16",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00639"
+  },
+  {
+   "ident": "00643",
+   "datum": "1897-07-30",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00643"
+  },
+  {
+   "ident": "00651",
+   "datum": "1897-08-27",
+   "editie": "Editie 09 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00651"
+  },
+  {
+   "ident": "00655",
+   "datum": "1897-09-10",
+   "editie": "Editie 11 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00655"
+  },
+  {
+   "ident": "00658",
+   "datum": "1897-09-17",
+   "editie": "Editie 12 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00658"
+  },
+  {
+   "ident": "00668",
+   "datum": "1897-10-22",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00668"
+  },
+  {
+   "ident": "00670",
+   "datum": "1897-10-29",
+   "editie": "Editie 18 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00670"
+  },
+  {
+   "ident": "00672",
+   "datum": "1897-11-05",
+   "editie": "Editie 19 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00672"
+  },
+  {
+   "ident": "00958",
+   "datum": "1898",
+   "editie": "Editie 29 Middenpagina's Advertentie-carrousel",
+   "regels": [
+    "Veiling landgoed ‘De Hoonhorst’"
+   ],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00958"
+  },
+  {
+   "ident": "00696",
+   "datum": "1898-01-28",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00696"
+  },
+  {
+   "ident": "00698",
+   "datum": "1898-02-04",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00698"
+  },
+  {
+   "ident": "00710",
+   "datum": "1898-03-18",
+   "editie": "Editie 38 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00710"
+  },
+  {
+   "ident": "00712",
+   "datum": "1898-03-25",
+   "editie": "Editie 39 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00712"
+  },
+  {
+   "ident": "00714",
+   "datum": "1898-04-01",
+   "editie": "Editie 40 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00714"
+  },
+  {
+   "ident": "00716",
+   "datum": "1898-04-08",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00716"
+  },
+  {
+   "ident": "00718",
+   "datum": "1898-04-15",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00718"
+  },
+  {
+   "ident": "00724",
+   "datum": "1898-05-06",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00724"
+  },
+  {
+   "ident": "00726",
+   "datum": "1898-05-13",
+   "editie": "Editie 46 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00726"
+  },
+  {
+   "ident": "00729",
+   "datum": "1898-05-20",
+   "editie": "Editie 47 slotpagina -- Editie 48 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00729"
+  },
+  {
+   "ident": "00732",
+   "datum": "1898-06-03",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00732"
+  },
+  {
+   "ident": "00737",
+   "datum": "1898-06-24",
+   "editie": "Editie 52 middenpagina II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00737"
+  },
+  {
+   "ident": "00742",
+   "datum": "1898-07-01",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00742"
+  },
+  {
+   "ident": "00746",
+   "datum": "1898-07-15",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00746"
+  },
+  {
+   "ident": "00750",
+   "datum": "1898-07-29",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00750"
+  },
+  {
+   "ident": "00806",
+   "datum": "1899-02-03",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00806"
+  },
+  {
+   "ident": "00814",
+   "datum": "1899-03-03",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00814"
+  },
+  {
+   "ident": "00822",
+   "datum": "1899-03-31",
+   "editie": "Editie 40 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00822"
+  },
+  {
+   "ident": "00843",
+   "datum": "1899-06-09",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00843"
+  },
+  {
+   "ident": "00845",
+   "datum": "1899-06-16",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00845"
+  },
+  {
+   "ident": "00849",
+   "datum": "1899-06-30",
+   "editie": "Editie 53 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00849"
+  },
+  {
+   "ident": "00852",
+   "datum": "1899-07-07",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00852"
+  },
+  {
+   "ident": "00858",
+   "datum": "1899-07-28",
+   "editie": "Editie 04 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00858"
+  },
+  {
+   "ident": "00860",
+   "datum": "1899-08-04",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00860"
+  },
+  {
+   "ident": "00862",
+   "datum": "1899-08-11",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00862"
+  },
+  {
+   "ident": "00868",
+   "datum": "1899-09-01",
+   "editie": "Editie 09 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00868"
+  },
+  {
+   "ident": "00884",
+   "datum": "1899-10-27",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00884"
+  },
+  {
+   "ident": "00909",
+   "datum": "1900-01-19",
+   "editie": "Editie 29 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00909"
+  },
+  {
+   "ident": "00911",
+   "datum": "1900-01-26",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00911"
+  },
+  {
+   "ident": "00939",
+   "datum": "1900-05-04",
+   "editie": "Editie 44 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00939"
+  },
+  {
+   "ident": "00947",
+   "datum": "1900-06-01",
+   "editie": "Editie 48 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00947"
+  },
+  {
+   "ident": "00949",
+   "datum": "1900-06-08",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00949"
+  },
+  {
+   "ident": "00951",
+   "datum": "1900-06-15",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00951"
+  },
+  {
+   "ident": "00953",
+   "datum": "1900-06-22",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00953"
+  },
+  {
+   "ident": "00955",
+   "datum": "1900-06-29",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00955"
+  },
+  {
+   "ident": "00960",
+   "datum": "1900-07-06",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00960"
+  },
+  {
+   "ident": "00974",
+   "datum": "1900-08-24",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00974"
+  },
+  {
+   "ident": "00979",
+   "datum": "1900-09-07",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00979"
+  },
+  {
+   "ident": "00996",
+   "datum": "1900-11-02",
+   "editie": "Editie 18 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=00996"
+  },
+  {
+   "ident": "01000",
+   "datum": "1900-11-16",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01000"
+  },
+  {
+   "ident": "01002",
+   "datum": "1900-11-23",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01002"
+  },
+  {
+   "ident": "01004",
+   "datum": "1900-11-30",
+   "editie": "Editie 22 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01004"
+  },
+  {
+   "ident": "01022",
+   "datum": "1901-02-01",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01022"
+  },
+  {
+   "ident": "01024",
+   "datum": "1901-02-08",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01024"
+  },
+  {
+   "ident": "02940",
+   "datum": "1901-11-15",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02940"
+  },
+  {
+   "ident": "02958",
+   "datum": "1902-01-17",
+   "editie": "Editie 29 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02958"
+  },
+  {
+   "ident": "02960",
+   "datum": "1902-01-24",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02960"
+  },
+  {
+   "ident": "03000",
+   "datum": "1902-06-13",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03000"
+  },
+  {
+   "ident": "03004",
+   "datum": "1902-06-27",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03004"
+  },
+  {
+   "ident": "03015",
+   "datum": "1904-07-29",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03015"
+  },
+  {
+   "ident": "03017",
+   "datum": "1904-08-05",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03017"
+  },
+  {
+   "ident": "03019",
+   "datum": "1904-08-12",
+   "editie": "Editie 07 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03019"
+  },
+  {
+   "ident": "03021",
+   "datum": "1904-08-19",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03021"
+  },
+  {
+   "ident": "03029",
+   "datum": "1904-09-16",
+   "editie": "Editie 12 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03029"
+  },
+  {
+   "ident": "03037",
+   "datum": "1904-10-14",
+   "editie": "Editie 16 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03037"
+  },
+  {
+   "ident": "03043",
+   "datum": "1904-11-04",
+   "editie": "Editie 19 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03043"
+  },
+  {
+   "ident": "03047",
+   "datum": "1904-11-27",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03047"
+  },
+  {
+   "ident": "03049",
+   "datum": "1904-12-02",
+   "editie": "Editie 22 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03049"
+  },
+  {
+   "ident": "03051",
+   "datum": "1904-12-09",
+   "editie": "Editie 23 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03051"
+  },
+  {
+   "ident": "03053",
+   "datum": "1904-12-16",
+   "editie": "Editie 24 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03053"
+  },
+  {
+   "ident": "03065",
+   "datum": "1905-01-27",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03065"
+  },
+  {
+   "ident": "03068",
+   "datum": "1905-02-03",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03068"
+  },
+  {
+   "ident": "03070",
+   "datum": "1905-02-10",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03070"
+  },
+  {
+   "ident": "03074",
+   "datum": "1905-02-24",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03074"
+  },
+  {
+   "ident": "03084",
+   "datum": "1905-03-31",
+   "editie": "Editie 39 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03084"
+  },
+  {
+   "ident": "03106",
+   "datum": "1905-06-16",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03106"
+  },
+  {
+   "ident": "03113",
+   "datum": "1905-06-30",
+   "editie": "Editie 52 slotpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03113"
+  },
+  {
+   "ident": "03133",
+   "datum": "1905-09-08",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03133"
+  },
+  {
+   "ident": "03147",
+   "datum": "1905-10-27",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03147"
+  },
+  {
+   "ident": "03151",
+   "datum": "1905-11-10",
+   "editie": "Editie 19 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03151"
+  },
+  {
+   "ident": "03171",
+   "datum": "1906-01-26",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03171"
+  },
+  {
+   "ident": "03173",
+   "datum": "1906-02-02",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03173"
+  },
+  {
+   "ident": "03175",
+   "datum": "1906-02-16",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03175"
+  },
+  {
+   "ident": "03191",
+   "datum": "1906-05-04",
+   "editie": "Editie 44 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03191"
+  },
+  {
+   "ident": "03194",
+   "datum": "1906-05-11",
+   "editie": "Editie 45 slotpagina -- Editie 46 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03194"
+  },
+  {
+   "ident": "03197",
+   "datum": "1906-05-25",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03197"
+  },
+  {
+   "ident": "03199",
+   "datum": "1906-06-01",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03199"
+  },
+  {
+   "ident": "03201",
+   "datum": "1906-06-08",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03201"
+  },
+  {
+   "ident": "03203",
+   "datum": "1906-06-15",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03203"
+  },
+  {
+   "ident": "03204",
+   "datum": "1906-06-15",
+   "editie": "Editie 50 slotpagina -- Editie 51 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03204"
+  },
+  {
+   "ident": "03216",
+   "datum": "1906-07-27",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03216"
+  },
+  {
+   "ident": "03233",
+   "datum": "1906-09-21",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03233"
+  },
+  {
+   "ident": "03263",
+   "datum": "1907-02-15",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03263"
+  },
+  {
+   "ident": "03285",
+   "datum": "1907-05-03",
+   "editie": "Editie 43 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03285"
+  },
+  {
+   "ident": "03301",
+   "datum": "1907-07-05",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03301"
+  },
+  {
+   "ident": "03303",
+   "datum": "1907-07-12",
+   "editie": "Editie 02 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03303"
+  },
+  {
+   "ident": "03328",
+   "datum": "1907-10-04",
+   "editie": "Editie 14 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03328"
+  },
+  {
+   "ident": "03334",
+   "datum": "1907-10-25",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03334"
+  },
+  {
+   "ident": "03335",
+   "datum": "1907-10-25",
+   "editie": "Editie 17 slotpagina -- Editie 18 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03335"
+  },
+  {
+   "ident": "03348",
+   "datum": "1907-12-13",
+   "editie": "Editie 24 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03348"
+  },
+  {
+   "ident": "03362",
+   "datum": "1908-01-31",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03362"
+  },
+  {
+   "ident": "03364",
+   "datum": "1908-02-07",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03364"
+  },
+  {
+   "ident": "03383",
+   "datum": "1908-04-10",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03383"
+  },
+  {
+   "ident": "03426",
+   "datum": "1908-08-21",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03426"
+  },
+  {
+   "ident": "03436",
+   "datum": "1908-09-25",
+   "editie": "Editie 13 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03436"
+  },
+  {
+   "ident": "03470",
+   "datum": "1909-01-22",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03470"
+  },
+  {
+   "ident": "03472",
+   "datum": "1909-01-29",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03472"
+  },
+  {
+   "ident": "03482",
+   "datum": "1909-03-05",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03482"
+  },
+  {
+   "ident": "03506",
+   "datum": "1909-05-28",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03506"
+  },
+  {
+   "ident": "03508",
+   "datum": "1909-06-04",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03508"
+  },
+  {
+   "ident": "03510",
+   "datum": "1909-06-11",
+   "editie": "Editie 50 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03510"
+  },
+  {
+   "ident": "03511",
+   "datum": "1909-06-11",
+   "editie": "Editie 50 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03511"
+  },
+  {
+   "ident": "03541",
+   "datum": "1909-09-03",
+   "editie": "Editie 10 slotpagina -- Editie 11 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03541"
+  },
+  {
+   "ident": "03542",
+   "datum": "1909-09-10",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03542"
+  },
+  {
+   "ident": "03548",
+   "datum": "1909-10-01",
+   "editie": "Editie 14 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03548"
+  },
+  {
+   "ident": "03563",
+   "datum": "1910-01-21",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03563"
+  },
+  {
+   "ident": "03565",
+   "datum": "1910-01-28",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03565"
+  },
+  {
+   "ident": "03571",
+   "datum": "1910-02-18",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03571"
+  },
+  {
+   "ident": "03573",
+   "datum": "1910-02-25",
+   "editie": "Editie 35 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03573"
+  },
+  {
+   "ident": "03575",
+   "datum": "1910-03-04",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03575"
+  },
+  {
+   "ident": "03608",
+   "datum": "1910-06-24",
+   "editie": "Editie 52 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03608"
+  },
+  {
+   "ident": "03613",
+   "datum": "1910-07-08",
+   "editie": "Editie 02 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03613"
+  },
+  {
+   "ident": "03616",
+   "datum": "1910-07-15",
+   "editie": "Editie 03 slotpagina -- Editie 04 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03616"
+  },
+  {
+   "ident": "03631",
+   "datum": "1910-09-09",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03631"
+  },
+  {
+   "ident": "03712",
+   "datum": "1910-11-11",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03712"
+  },
+  {
+   "ident": "03661",
+   "datum": "1911-01-27",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03661"
+  },
+  {
+   "ident": "03663",
+   "datum": "1911-02-03",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03663"
+  },
+  {
+   "ident": "03669",
+   "datum": "1911-02-24",
+   "editie": "Editie 35 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03669"
+  },
+  {
+   "ident": "03679",
+   "datum": "1911-03-31",
+   "editie": "Editie 40 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03679"
+  },
+  {
+   "ident": "03691",
+   "datum": "1911-05-12",
+   "editie": "Editie 46 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03691"
+  },
+  {
+   "ident": "03729",
+   "datum": "1911-08-11",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03729"
+  },
+  {
+   "ident": "03740",
+   "datum": "1911-09-15",
+   "editie": "Editie 11 slotpagina -- Editie 12 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03740"
+  },
+  {
+   "ident": "03742",
+   "datum": "1911-09-22",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03742"
+  },
+  {
+   "ident": "03771",
+   "datum": "1912-01-05",
+   "editie": "Editie 27 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03771"
+  },
+  {
+   "ident": "03783",
+   "datum": "1912-02-16",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03783"
+  },
+  {
+   "ident": "03787",
+   "datum": "1912-03-01",
+   "editie": "Editie 35 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03787"
+  },
+  {
+   "ident": "03799",
+   "datum": "1912-04-12",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03799"
+  },
+  {
+   "ident": "03811",
+   "datum": "1912-05-24",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03811"
+  },
+  {
+   "ident": "03845",
+   "datum": "1912-09-06",
+   "editie": "Editie 10 slotpagina -- Editie 11 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03845"
+  },
+  {
+   "ident": "03886",
+   "datum": "1913-01-31",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03886"
+  },
+  {
+   "ident": "03888",
+   "datum": "1913-02-07",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03888"
+  },
+  {
+   "ident": "03899",
+   "datum": "1913-03-14",
+   "editie": "Editie 37 slotpagina -- Editie 38 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03899"
+  },
+  {
+   "ident": "03915",
+   "datum": "1913-05-09",
+   "editie": "Editie 45 slotpagina -- Editie 46 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03915"
+  },
+  {
+   "ident": "03917",
+   "datum": "1913-05-16",
+   "editie": "Editie 46 slotpagina -- Editie 47 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03917"
+  },
+  {
+   "ident": "03943",
+   "datum": "1913-08-01",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03943"
+  },
+  {
+   "ident": "03945",
+   "datum": "1913-08-08",
+   "editie": "Editie 06 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03945"
+  },
+  {
+   "ident": "03955",
+   "datum": "1913-09-12",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03955"
+  },
+  {
+   "ident": "03975",
+   "datum": "1913-11-21",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03975"
+  },
+  {
+   "ident": "03995",
+   "datum": "1914-01-30",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03995"
+  },
+  {
+   "ident": "03997",
+   "datum": "1914-02-06",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=03997"
+  },
+  {
+   "ident": "04006",
+   "datum": "1914-03-06",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04006"
+  },
+  {
+   "ident": "04014",
+   "datum": "1914-04-03",
+   "editie": "Editie 40 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04014"
+  },
+  {
+   "ident": "04018",
+   "datum": "1914-04-17",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04018"
+  },
+  {
+   "ident": "04021",
+   "datum": "1914-04-24",
+   "editie": "Editie 43 slotpagina -- Editie 44 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04021"
+  },
+  {
+   "ident": "04023",
+   "datum": "1914-05-01",
+   "editie": "Editie 44 slotpagina -- Editie 45 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04023"
+  },
+  {
+   "ident": "01095",
+   "datum": "1914-09-25",
+   "editie": "Editie 13 slotpagina -- Editie 14 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01095"
+  },
+  {
+   "ident": "01097",
+   "datum": "1914-10-02",
+   "editie": "Editie 14 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01097"
+  },
+  {
+   "ident": "01099",
+   "datum": "1914-10-09",
+   "editie": "Editie 15 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01099"
+  },
+  {
+   "ident": "01103",
+   "datum": "1914-10-23",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01103"
+  },
+  {
+   "ident": "01133",
+   "datum": "1915-01-29",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01133"
+  },
+  {
+   "ident": "01135",
+   "datum": "1915-02-05",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01135"
+  },
+  {
+   "ident": "01136",
+   "datum": "1915-02-05",
+   "editie": "Editie 32 slotpagina -- Editie 33 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01136"
+  },
+  {
+   "ident": "01137",
+   "datum": "1915-02-12",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01137"
+  },
+  {
+   "ident": "01144",
+   "datum": "1915-03-05",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01144"
+  },
+  {
+   "ident": "01149",
+   "datum": "1915-03-26",
+   "editie": "Editie 39 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01149"
+  },
+  {
+   "ident": "01175",
+   "datum": "1915-06-18",
+   "editie": "Editie 51 slotpagina -- Editie 52 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01175"
+  },
+  {
+   "ident": "01197",
+   "datum": "1915-09-03",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01197"
+  },
+  {
+   "ident": "01200",
+   "datum": "1915-09-10",
+   "editie": "Editie 11 slotpagina -- Editie 12 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01200"
+  },
+  {
+   "ident": "01202",
+   "datum": "1915-09-17",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01202"
+  },
+  {
+   "ident": "01222",
+   "datum": "1915-11-26",
+   "editie": "Editie 22 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01222"
+  },
+  {
+   "ident": "01228",
+   "datum": "1915-12-24",
+   "editie": "Editie 26 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01228"
+  },
+  {
+   "ident": "01241",
+   "datum": "1916-02-04",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01241"
+  },
+  {
+   "ident": "01243",
+   "datum": "1916-02-11",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01243"
+  },
+  {
+   "ident": "01256",
+   "datum": "1916-03-17",
+   "editie": "Editie 38 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01256"
+  },
+  {
+   "ident": "01258",
+   "datum": "1916-03-24",
+   "editie": "Editie 39 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01258"
+  },
+  {
+   "ident": "01261",
+   "datum": "1916-03-31",
+   "editie": "Editie 40 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01261"
+  },
+  {
+   "ident": "01263",
+   "datum": "1916-04-07",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01263"
+  },
+  {
+   "ident": "01265",
+   "datum": "1916-04-14",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01265"
+  },
+  {
+   "ident": "01267",
+   "datum": "1916-04-21",
+   "editie": "Editie 43 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01267"
+  },
+  {
+   "ident": "01269",
+   "datum": "1916-04-28",
+   "editie": "Editie 44 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01269"
+  },
+  {
+   "ident": "01281",
+   "datum": "1916-06-02",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01281"
+  },
+  {
+   "ident": "01283",
+   "datum": "1916-06-09",
+   "editie": "Editie 50 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01283"
+  },
+  {
+   "ident": "01286",
+   "datum": "1916-06-16",
+   "editie": "Editie 51 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01286"
+  },
+  {
+   "ident": "01287",
+   "datum": "1916-06-16",
+   "editie": "Editie 51 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01287"
+  },
+  {
+   "ident": "01290",
+   "datum": "1916-06-23",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01290"
+  },
+  {
+   "ident": "01292",
+   "datum": "1916-06-30",
+   "editie": "Editie 53 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01292"
+  },
+  {
+   "ident": "01313",
+   "datum": "1916-08-25",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01313"
+  },
+  {
+   "ident": "01318",
+   "datum": "1916-09-08",
+   "editie": "Editie 10 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01318"
+  },
+  {
+   "ident": "01328",
+   "datum": "1916-10-06",
+   "editie": "Editie 14 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01328"
+  },
+  {
+   "ident": "01342",
+   "datum": "1916-11-24",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01342"
+  },
+  {
+   "ident": "01354",
+   "datum": "1916-12-29",
+   "editie": "Editie 26 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01354"
+  },
+  {
+   "ident": "01358",
+   "datum": "1917-01-12",
+   "editie": "Editie 28 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01358"
+  },
+  {
+   "ident": "01360",
+   "datum": "1917-01-19",
+   "editie": "Editie 29 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01360"
+  },
+  {
+   "ident": "01364",
+   "datum": "1917-01-26",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01364"
+  },
+  {
+   "ident": "01367",
+   "datum": "1917-02-02",
+   "editie": "Editie 31 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01367"
+  },
+  {
+   "ident": "01370",
+   "datum": "1917-02-09",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01370"
+  },
+  {
+   "ident": "01375",
+   "datum": "1917-02-23",
+   "editie": "Editie 34 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01375"
+  },
+  {
+   "ident": "01409",
+   "datum": "1917-06-15",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01409"
+  },
+  {
+   "ident": "01411",
+   "datum": "1917-06-22",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01411"
+  },
+  {
+   "ident": "01412",
+   "datum": "1917-06-22",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01412"
+  },
+  {
+   "ident": "01445",
+   "datum": "1917-09-28",
+   "editie": "Editie 13 slotpagina -- Editie 14 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01445"
+  },
+  {
+   "ident": "01448",
+   "datum": "1917-10-12",
+   "editie": "Editie 15 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01448"
+  },
+  {
+   "ident": "01454",
+   "datum": "1917-11-02",
+   "editie": "Editie 18 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01454"
+  },
+  {
+   "ident": "01457",
+   "datum": "1917-11-09",
+   "editie": "Editie 19 slotpagina -- Editie 20 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01457"
+  },
+  {
+   "ident": "01466",
+   "datum": "1917-12-14",
+   "editie": "Editie 24 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01466"
+  },
+  {
+   "ident": "01468",
+   "datum": "1917-12-21",
+   "editie": "Editie 25 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01468"
+  },
+  {
+   "ident": "01489",
+   "datum": "1918-02-22",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01489"
+  },
+  {
+   "ident": "01491",
+   "datum": "1918-03-01",
+   "editie": "Editie 35 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01491"
+  },
+  {
+   "ident": "01492",
+   "datum": "1918-03-01",
+   "editie": "Editie 35 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01492"
+  },
+  {
+   "ident": "01494",
+   "datum": "1918-03-08",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01494"
+  },
+  {
+   "ident": "01495",
+   "datum": "1918-03-08",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01495"
+  },
+  {
+   "ident": "01504",
+   "datum": "1918-04-12",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01504"
+  },
+  {
+   "ident": "01520",
+   "datum": "1918-06-07",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01520"
+  },
+  {
+   "ident": "01522",
+   "datum": "1918-06-14",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01522"
+  },
+  {
+   "ident": "01528",
+   "datum": "1918-06-28",
+   "editie": "Editie 52 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01528"
+  },
+  {
+   "ident": "01532",
+   "datum": "1918-07-05",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01532"
+  },
+  {
+   "ident": "01537",
+   "datum": "1918-07-19",
+   "editie": "Editie 03 slotpagina -- Editie 04 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01537"
+  },
+  {
+   "ident": "01563",
+   "datum": "1918-10-18",
+   "editie": "Editie 16 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01563"
+  },
+  {
+   "ident": "01566",
+   "datum": "1918-10-25",
+   "editie": "Editie 17 slotpagina -- Editie 18 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01566"
+  },
+  {
+   "ident": "01582",
+   "datum": "1918-12-27",
+   "editie": "Editie 26 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01582"
+  },
+  {
+   "ident": "01418",
+   "datum": "1919",
+   "editie": "Editie 47 middenpagina's Advertentiecarrousel",
+   "regels": [
+    "Banden te koop bij H.J. Rientjes - Hoonhorst"
+   ],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01418"
+  },
+  {
+   "ident": "01584",
+   "datum": "1919-01-03",
+   "editie": "Editie 27 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01584"
+  },
+  {
+   "ident": "01596",
+   "datum": "1919-02-14",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01596"
+  },
+  {
+   "ident": "01598",
+   "datum": "1919-02-21",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01598"
+  },
+  {
+   "ident": "01614",
+   "datum": "1919-04-04",
+   "editie": "Editie 40 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01614"
+  },
+  {
+   "ident": "01615",
+   "datum": "1919-04-04",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01615"
+  },
+  {
+   "ident": "01620",
+   "datum": "1919-04-18",
+   "editie": "Editie 42 slotpagina -- Editie 43 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01620"
+  },
+  {
+   "ident": "01623",
+   "datum": "1919-04-25",
+   "editie": "Editie 43 slotpagina -- Editie 44 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01623"
+  },
+  {
+   "ident": "01631",
+   "datum": "1919-05-23",
+   "editie": "Editie 47 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01631"
+  },
+  {
+   "ident": "01634",
+   "datum": "1919-05-30",
+   "editie": "Editie 48 slotpagina -- Editie 49 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01634"
+  },
+  {
+   "ident": "01636",
+   "datum": "1919-06-06",
+   "editie": "Editie 49 slotpagina -- Editie 50 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01636"
+  },
+  {
+   "ident": "01637",
+   "datum": "1919-06-13",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01637"
+  },
+  {
+   "ident": "01639",
+   "datum": "1919-06-20",
+   "editie": "Editie 51 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01639"
+  },
+  {
+   "ident": "01782",
+   "datum": "1919-07-25",
+   "editie": "Editie 04 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01782"
+  },
+  {
+   "ident": "01792",
+   "datum": "1919-08-29",
+   "editie": "Editie 09 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01792"
+  },
+  {
+   "ident": "01793",
+   "datum": "1919-08-29",
+   "editie": "Editie 09 slotpagina -- Editie 10 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01793"
+  },
+  {
+   "ident": "01798",
+   "datum": "1919-09-19",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01798"
+  },
+  {
+   "ident": "01803",
+   "datum": "1919-10-10",
+   "editie": "Editie 15 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01803"
+  },
+  {
+   "ident": "01815",
+   "datum": "1919-11-21",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01815"
+  },
+  {
+   "ident": "01816",
+   "datum": "1919-11-21",
+   "editie": "Editie 21 slotpagina -- Editie 22 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01816"
+  },
+  {
+   "ident": "01818",
+   "datum": "1919-11-28",
+   "editie": "Editie 22 slotpagina -- Editie 23 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01818"
+  },
+  {
+   "ident": "01819",
+   "datum": "1919-12-05",
+   "editie": "Editie 23 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01819"
+  },
+  {
+   "ident": "01821",
+   "datum": "1919-12-12",
+   "editie": "Editie 24 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01821"
+  },
+  {
+   "ident": "01824",
+   "datum": "1919-12-19",
+   "editie": "Editie 25 slotpagina -- Editie 26 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01824"
+  },
+  {
+   "ident": "01825",
+   "datum": "1919-12-26",
+   "editie": "Editie 26 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01825"
+  },
+  {
+   "ident": "01828",
+   "datum": "1920-01-09",
+   "editie": "Editie 28 slotpagina -- Editie 29 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01828"
+  },
+  {
+   "ident": "01830",
+   "datum": "1920-01-23",
+   "editie": "Editie 30 slotpagina -- Editie 31 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01830"
+  },
+  {
+   "ident": "01831",
+   "datum": "1920-01-30",
+   "editie": "Editie 31 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01831"
+  },
+  {
+   "ident": "01833",
+   "datum": "1920-02-06",
+   "editie": "Editie 32 slotpagina -- Editie 33 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01833"
+  },
+  {
+   "ident": "01835",
+   "datum": "1920-02-20",
+   "editie": "Editie 34 slotpagina -- Editie 35 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01835"
+  },
+  {
+   "ident": "01837",
+   "datum": "1920-02-27",
+   "editie": "Editie 35 slotpagina -- Editie 36 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01837"
+  },
+  {
+   "ident": "01846",
+   "datum": "1920-04-16",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01846"
+  },
+  {
+   "ident": "01848",
+   "datum": "1920-04-23",
+   "editie": "Editie 43 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01848"
+  },
+  {
+   "ident": "01857",
+   "datum": "1920-05-28",
+   "editie": "Editie 48 slotpagina -- Editie 49 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01857"
+  },
+  {
+   "ident": "01858",
+   "datum": "1920-06-04",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01858"
+  },
+  {
+   "ident": "01860",
+   "datum": "1920-06-11",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01860"
+  },
+  {
+   "ident": "01862",
+   "datum": "1920-06-18",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01862"
+  },
+  {
+   "ident": "04044",
+   "datum": "1920-07-09",
+   "editie": "Editie 02 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04044"
+  },
+  {
+   "ident": "04046",
+   "datum": "1920-07-16",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04046"
+  },
+  {
+   "ident": "04058",
+   "datum": "1920-09-03",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04058"
+  },
+  {
+   "ident": "04064",
+   "datum": "1920-09-24",
+   "editie": "Editie 13 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04064"
+  },
+  {
+   "ident": "04068",
+   "datum": "1920-10-08",
+   "editie": "Editie 15 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04068"
+  },
+  {
+   "ident": "04078",
+   "datum": "1920-11-12",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04078"
+  },
+  {
+   "ident": "04080",
+   "datum": "1920-11-19",
+   "editie": "Editie 21 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04080"
+  },
+  {
+   "ident": "04082",
+   "datum": "1920-11-26",
+   "editie": "Editie 22 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04082"
+  },
+  {
+   "ident": "04083",
+   "datum": "1920-11-26",
+   "editie": "Editie 22 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04083"
+  },
+  {
+   "ident": "04084",
+   "datum": "1920-11-26",
+   "editie": "Editie 22 slotpagina -- Editie 23 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04084"
+  },
+  {
+   "ident": "04107",
+   "datum": "1921-02-18",
+   "editie": "Editie 34 slotpagina -- Editie 35 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04107"
+  },
+  {
+   "ident": "04114",
+   "datum": "1921-03-11",
+   "editie": "Editie 37 slotpagina -- Editie 38 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04114"
+  },
+  {
+   "ident": "04115",
+   "datum": "1921-03-18",
+   "editie": "Editie 38 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04115"
+  },
+  {
+   "ident": "04120",
+   "datum": "1921-04-01",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04120"
+  },
+  {
+   "ident": "04126",
+   "datum": "1921-04-22",
+   "editie": "Editie 43 slotpagina -- Editie 44 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04126"
+  },
+  {
+   "ident": "04129",
+   "datum": "1921-05-06",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04129"
+  },
+  {
+   "ident": "04131",
+   "datum": "1921-05-13",
+   "editie": "Editie 46 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04131"
+  },
+  {
+   "ident": "04133",
+   "datum": "1921-05-27",
+   "editie": "Editie 48 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04133"
+  },
+  {
+   "ident": "04134",
+   "datum": "1921-05-27",
+   "editie": "Editie 48 slotpagina -- Editie 49 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04134"
+  },
+  {
+   "ident": "04139",
+   "datum": "1921-06-17",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04139"
+  },
+  {
+   "ident": "04141",
+   "datum": "1921-06-24",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04141"
+  },
+  {
+   "ident": "04150",
+   "datum": "1921-07-15",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04150"
+  },
+  {
+   "ident": "04160",
+   "datum": "1921-08-12",
+   "editie": "Editie 07 slotpagina -- Editie 08 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04160"
+  },
+  {
+   "ident": "04169",
+   "datum": "1921-09-09",
+   "editie": "Editie 11 slotpagina -- Editie 12 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04169"
+  },
+  {
+   "ident": "04171",
+   "datum": "1921-09-16",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04171"
+  },
+  {
+   "ident": "04174",
+   "datum": "1921-09-30",
+   "editie": "Editie 14 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04174"
+  },
+  {
+   "ident": "04183",
+   "datum": "1921-10-28",
+   "editie": "Editie 18 slotpagina -- Editie 19 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04183"
+  },
+  {
+   "ident": "04186",
+   "datum": "1921-11-11",
+   "editie": "Editie 20 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04186"
+  },
+  {
+   "ident": "04209",
+   "datum": "1922-02-03",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04209"
+  },
+  {
+   "ident": "04211",
+   "datum": "1922-02-10",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04211"
+  },
+  {
+   "ident": "04240",
+   "datum": "1922-05-26",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04240"
+  },
+  {
+   "ident": "04244",
+   "datum": "1922-06-09",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04244"
+  },
+  {
+   "ident": "04246",
+   "datum": "1922-06-16",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04246"
+  },
+  {
+   "ident": "04247",
+   "datum": "1922-06-16",
+   "editie": "Editie 51 slotpagina -- Editie 52 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04247"
+  },
+  {
+   "ident": "04248",
+   "datum": "1922-06-23",
+   "editie": "Editie 52 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04248"
+  },
+  {
+   "ident": "04254",
+   "datum": "1922-07-07",
+   "editie": "Editie 01 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04254"
+  },
+  {
+   "ident": "04255",
+   "datum": "1922-07-07",
+   "editie": "Editie 01 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04255"
+  },
+  {
+   "ident": "04256",
+   "datum": "1922-07-07",
+   "editie": "Editie 01 slotpagina -- Editie 02 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04256"
+  },
+  {
+   "ident": "04269",
+   "datum": "1922-08-25",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04269"
+  },
+  {
+   "ident": "04280",
+   "datum": "1922-09-29",
+   "editie": "Editie 13 slotpagina -- Editie 14 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04280"
+  },
+  {
+   "ident": "04283",
+   "datum": "1922-10-13",
+   "editie": "Editie 15 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04283"
+  },
+  {
+   "ident": "04289",
+   "datum": "1922-11-03",
+   "editie": "Editie 18 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04289"
+  },
+  {
+   "ident": "04297",
+   "datum": "1922-11-24",
+   "editie": "Editie 21 slotpagina -- Editie 22 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04297"
+  },
+  {
+   "ident": "04321",
+   "datum": "1923-02-09",
+   "editie": "Editie 32 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04321"
+  },
+  {
+   "ident": "04322",
+   "datum": "1923-02-09",
+   "editie": "Editie 32 slotpagina -- Editie 33 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04322"
+  },
+  {
+   "ident": "04323",
+   "datum": "1923-02-16",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04323"
+  },
+  {
+   "ident": "04325",
+   "datum": "1923-02-23",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04325"
+  },
+  {
+   "ident": "04330",
+   "datum": "1923-03-09",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04330"
+  },
+  {
+   "ident": "04338",
+   "datum": "1923-04-06",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04338"
+  },
+  {
+   "ident": "04340",
+   "datum": "1923-04-13",
+   "editie": "Editie 41 slotpagina -- Editie 42 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04340"
+  },
+  {
+   "ident": "04346",
+   "datum": "1923-05-04",
+   "editie": "Editie 44 slotpagina -- Editie 45 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04346"
+  },
+  {
+   "ident": "04349",
+   "datum": "1923-05-18",
+   "editie": "Editie 27 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04349"
+  },
+  {
+   "ident": "04351",
+   "datum": "1923-05-25",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04351"
+  },
+  {
+   "ident": "04353",
+   "datum": "1923-06-01",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04353"
+  },
+  {
+   "ident": "04354",
+   "datum": "1923-06-01",
+   "editie": "Editie 48 slotpagina -- Editie 49 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04354"
+  },
+  {
+   "ident": "04365",
+   "datum": "1923-07-06",
+   "editie": "Editie 01 slotpagina -- Editie 02 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04365"
+  },
+  {
+   "ident": "04371",
+   "datum": "1923-07-27",
+   "editie": "Editie 04 slotpagina -- Editie 05 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04371"
+  },
+  {
+   "ident": "04372",
+   "datum": "1923-08-03",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04372"
+  },
+  {
+   "ident": "04375",
+   "datum": "1923-08-10",
+   "editie": "Editie 06 slotpagina -- Editie 07 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04375"
+  },
+  {
+   "ident": "04376",
+   "datum": "1923-08-17",
+   "editie": "Editie 07 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04376"
+  },
+  {
+   "ident": "04377",
+   "datum": "1923-08-17",
+   "editie": "Editie 07 slotpagina -- Editie 08 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04377"
+  },
+  {
+   "ident": "04382",
+   "datum": "1923-09-07",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04382"
+  },
+  {
+   "ident": "04388",
+   "datum": "1923-09-28",
+   "editie": "Editie 13 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04388"
+  },
+  {
+   "ident": "04399",
+   "datum": "1923-11-02",
+   "editie": "Editie 18 slotpagina -- Editie 19 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04399"
+  },
+  {
+   "ident": "04400",
+   "datum": "1923-11-09",
+   "editie": "Editie 19 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04400"
+  },
+  {
+   "ident": "04406",
+   "datum": "1923-11-30",
+   "editie": "Editie 22 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04406"
+  },
+  {
+   "ident": "04410",
+   "datum": "1923-12-14",
+   "editie": "Editie 24 slotpagina -- Editie 25 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04410"
+  },
+  {
+   "ident": "04429",
+   "datum": "1924-02-15",
+   "editie": "Editie 33 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04429"
+  },
+  {
+   "ident": "04431",
+   "datum": "1924-02-22",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04431"
+  },
+  {
+   "ident": "04445",
+   "datum": "1924-04-11",
+   "editie": "Editie 41 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04445"
+  },
+  {
+   "ident": "04453",
+   "datum": "1924-05-09",
+   "editie": "Editie 45 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04453"
+  },
+  {
+   "ident": "04455",
+   "datum": "1924-05-16",
+   "editie": "Editie 27 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04455"
+  },
+  {
+   "ident": "04457",
+   "datum": "1924-05-23",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04457"
+  },
+  {
+   "ident": "04459",
+   "datum": "1924-05-30",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04459"
+  },
+  {
+   "ident": "04461",
+   "datum": "1924-06-06",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04461"
+  },
+  {
+   "ident": "04463",
+   "datum": "1924-06-13",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04463"
+  },
+  {
+   "ident": "04465",
+   "datum": "1924-06-20",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04465"
+  },
+  {
+   "ident": "04472",
+   "datum": "1925-07-03",
+   "editie": "Editie 01 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04472"
+  },
+  {
+   "ident": "04490",
+   "datum": "1925-08-07",
+   "editie": "Editie 06 slotpagina -- Editie 07 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04490"
+  },
+  {
+   "ident": "04496",
+   "datum": "1925-08-14",
+   "editie": "Editie 07 slotpagina -- Editie 08 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04496"
+  },
+  {
+   "ident": "04498",
+   "datum": "1925-08-21",
+   "editie": "Editie 08 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04498"
+  },
+  {
+   "ident": "04500",
+   "datum": "1925-08-21",
+   "editie": "Editie 08 slotpagina -- Editie 09 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04500"
+  },
+  {
+   "ident": "04509",
+   "datum": "1925-09-11",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04509"
+  },
+  {
+   "ident": "04518",
+   "datum": "1925-09-18",
+   "editie": "Editie 12 middenpagina's V",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04518"
+  },
+  {
+   "ident": "04524",
+   "datum": "1925-10-02",
+   "editie": "Editie 14 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04524"
+  },
+  {
+   "ident": "04550",
+   "datum": "1925-11-06",
+   "editie": "Editie 19 middenpagina's IV",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04550"
+  },
+  {
+   "ident": "04557",
+   "datum": "1925-11-20",
+   "editie": "Editie 21 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04557"
+  },
+  {
+   "ident": "04604",
+   "datum": "1926-01-29",
+   "editie": "Editie 31 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04604"
+  },
+  {
+   "ident": "04609",
+   "datum": "1926-02-05",
+   "editie": "Editie 31 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04609"
+  },
+  {
+   "ident": "04614",
+   "datum": "1926-02-12",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04614"
+  },
+  {
+   "ident": "04619",
+   "datum": "1926-02-19",
+   "editie": "Editie 34 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04619"
+  },
+  {
+   "ident": "04622",
+   "datum": "1926-02-19",
+   "editie": "Editie 34 middenpagina's IV",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04622"
+  },
+  {
+   "ident": "04634",
+   "datum": "1926-03-05",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04634"
+  },
+  {
+   "ident": "04643",
+   "datum": "1926-03-19",
+   "editie": "Editie 38 middenpagina's V",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04643"
+  },
+  {
+   "ident": "04654",
+   "datum": "1926-04-02",
+   "editie": "Editie 40 middenpagina's IV",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04654"
+  },
+  {
+   "ident": "04659",
+   "datum": "1926-04-09",
+   "editie": "Editie 41 slotpagina -- Editie 42 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04659"
+  },
+  {
+   "ident": "04674",
+   "datum": "1926-04-30",
+   "editie": "Editie 44 middenpagina's IV",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04674"
+  },
+  {
+   "ident": "04686",
+   "datum": "1926-05-21",
+   "editie": "Editie 47 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04686"
+  },
+  {
+   "ident": "04704",
+   "datum": "1926-06-11",
+   "editie": "Editie 50 middenpagina's IV",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04704"
+  },
+  {
+   "ident": "04710",
+   "datum": "1926-06-18",
+   "editie": "Editie 51 slotpagina -- Editie 52 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=04710"
+  },
+  {
+   "ident": "02369",
+   "datum": "1928-07-27",
+   "editie": "Editie 04 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02369"
+  },
+  {
+   "ident": "02370",
+   "datum": "1928-07-27",
+   "editie": "Editie 04 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02370"
+  },
+  {
+   "ident": "02379",
+   "datum": "1928-08-17",
+   "editie": "Editie 07 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02379"
+  },
+  {
+   "ident": "02386",
+   "datum": "1928-08-31",
+   "editie": "Editie 09 slotpagina -- Editie 10 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02386"
+  },
+  {
+   "ident": "02387",
+   "datum": "1928-09-07",
+   "editie": "Editie 10 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02387"
+  },
+  {
+   "ident": "02391",
+   "datum": "1928-09-14",
+   "editie": "Editie 11 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02391"
+  },
+  {
+   "ident": "02394",
+   "datum": "1928-09-21",
+   "editie": "Editie 12 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02394"
+  },
+  {
+   "ident": "02405",
+   "datum": "1928-10-19",
+   "editie": "Editie 16 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02405"
+  },
+  {
+   "ident": "02406",
+   "datum": "1928-10-19",
+   "editie": "Editie 16 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02406"
+  },
+  {
+   "ident": "02412",
+   "datum": "1928-11-02",
+   "editie": "Editie 18 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02412"
+  },
+  {
+   "ident": "02413",
+   "datum": "1928-11-02",
+   "editie": "Editie 18 slotpagina -- Editie 19 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02413"
+  },
+  {
+   "ident": "02432",
+   "datum": "1928-12-14",
+   "editie": "Editie 24 slotpagina -- Editie 25 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02432"
+  },
+  {
+   "ident": "02440",
+   "datum": "1929-01-04",
+   "editie": "Editie 27 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02440"
+  },
+  {
+   "ident": "02449",
+   "datum": "1929-01-18",
+   "editie": "Editie 29 slotpagina -- Editie 30 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02449"
+  },
+  {
+   "ident": "02453",
+   "datum": "1929-02-08",
+   "editie": "Editie 32 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02453"
+  },
+  {
+   "ident": "02456",
+   "datum": "1929-02-15",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02456"
+  },
+  {
+   "ident": "02459",
+   "datum": "1929-02-22",
+   "editie": "Editie 34 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02459"
+  },
+  {
+   "ident": "02480",
+   "datum": "1929-04-05",
+   "editie": "Editie 40 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02480"
+  },
+  {
+   "ident": "02483",
+   "datum": "1929-04-12",
+   "editie": "Editie 41 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02483"
+  },
+  {
+   "ident": "02501",
+   "datum": "1929-05-24",
+   "editie": "Editie 47 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02501"
+  },
+  {
+   "ident": "02502",
+   "datum": "1929-05-24",
+   "editie": "Editie 47 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02502"
+  },
+  {
+   "ident": "01096",
+   "datum": "1929-07-05",
+   "editie": "Editie 01 slotpagina -- Editie 02 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01096"
+  },
+  {
+   "ident": "01646",
+   "datum": "1929-08-30",
+   "editie": "Editie 09 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01646"
+  },
+  {
+   "ident": "01649",
+   "datum": "1929-09-06",
+   "editie": "Editie 10 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01649"
+  },
+  {
+   "ident": "01650",
+   "datum": "1929-09-06",
+   "editie": "Editie 10 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01650"
+  },
+  {
+   "ident": "01652",
+   "datum": "1929-09-13",
+   "editie": "Editie 11 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01652"
+  },
+  {
+   "ident": "01655",
+   "datum": "1929-09-20",
+   "editie": "Editie 12 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01655"
+  },
+  {
+   "ident": "01656",
+   "datum": "1929-09-20",
+   "editie": "Editie 12 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01656"
+  },
+  {
+   "ident": "01657",
+   "datum": "1929-09-20",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01657"
+  },
+  {
+   "ident": "01658",
+   "datum": "1929-09-27",
+   "editie": "Editie 13 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01658"
+  },
+  {
+   "ident": "01661",
+   "datum": "1929-10-04",
+   "editie": "Editie 14 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01661"
+  },
+  {
+   "ident": "01662",
+   "datum": "1929-10-04",
+   "editie": "Editie 14 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01662"
+  },
+  {
+   "ident": "01664",
+   "datum": "1929-10-11",
+   "editie": "Editie 15 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01664"
+  },
+  {
+   "ident": "01665",
+   "datum": "1929-10-11",
+   "editie": "Editie 15 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01665"
+  },
+  {
+   "ident": "01666",
+   "datum": "1929-10-11",
+   "editie": "Editie 15 slotpagina -- Editie 16 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01666"
+  },
+  {
+   "ident": "01670",
+   "datum": "1929-10-25",
+   "editie": "Editie 17 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01670"
+  },
+  {
+   "ident": "01678",
+   "datum": "1929-11-15",
+   "editie": "Editie 20 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01678"
+  },
+  {
+   "ident": "01688",
+   "datum": "1929-12-06",
+   "editie": "Editie 23 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01688"
+  },
+  {
+   "ident": "02620",
+   "datum": "1930",
+   "editie": "Editie 20 Advertentiecarrousel",
+   "regels": [
+    "Timmerman en m etselaar gevestigd – Gebr. Dissel, Hoonhorst"
+   ],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02620"
+  },
+  {
+   "ident": "01702",
+   "datum": "1930-01-17",
+   "editie": "Editie 29 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01702"
+  },
+  {
+   "ident": "01712",
+   "datum": "1930-02-14",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01712"
+  },
+  {
+   "ident": "01715",
+   "datum": "1930-02-21",
+   "editie": "Editie 34 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01715"
+  },
+  {
+   "ident": "01724",
+   "datum": "1930-03-14",
+   "editie": "Editie 37 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01724"
+  },
+  {
+   "ident": "01725",
+   "datum": "1930-03-14",
+   "editie": "Editie 37 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01725"
+  },
+  {
+   "ident": "01732",
+   "datum": "1930-03-28",
+   "editie": "Editie 39 slotpagina -- Editie 40 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01732"
+  },
+  {
+   "ident": "01737",
+   "datum": "1930-04-11",
+   "editie": "Editie 41 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01737"
+  },
+  {
+   "ident": "01754",
+   "datum": "1930-05-23",
+   "editie": "Editie 47 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01754"
+  },
+  {
+   "ident": "01757",
+   "datum": "1930-05-23",
+   "editie": "Editie 47 slotpagina -- Editie 48 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01757"
+  },
+  {
+   "ident": "01758",
+   "datum": "1930-05-30",
+   "editie": "Editie 48 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01758"
+  },
+  {
+   "ident": "01760",
+   "datum": "1930-05-30",
+   "editie": "Editie 49 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01760"
+  },
+  {
+   "ident": "01764",
+   "datum": "1930-06-13",
+   "editie": "Editie 50 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01764"
+  },
+  {
+   "ident": "01768",
+   "datum": "1930-06-20",
+   "editie": "Editie 51 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01768"
+  },
+  {
+   "ident": "02216",
+   "datum": "1930-08-08",
+   "editie": "Editie 06 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02216"
+  },
+  {
+   "ident": "02219",
+   "datum": "1930-08-15",
+   "editie": "Editie 07 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02219"
+  },
+  {
+   "ident": "02222",
+   "datum": "1930-08-22",
+   "editie": "Editie 08 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02222"
+  },
+  {
+   "ident": "02225",
+   "datum": "1930-08-29",
+   "editie": "Editie 09 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02225"
+  },
+  {
+   "ident": "02231",
+   "datum": "1930-09-12",
+   "editie": "Editie 11 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02231"
+  },
+  {
+   "ident": "02238",
+   "datum": "1930-09-26",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02238"
+  },
+  {
+   "ident": "02246",
+   "datum": "1930-10-03",
+   "editie": "Editie 15 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02246"
+  },
+  {
+   "ident": "02248",
+   "datum": "1930-10-10",
+   "editie": "Editie 16 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02248"
+  },
+  {
+   "ident": "02250",
+   "datum": "1930-10-24",
+   "editie": "Editie 17 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02250"
+  },
+  {
+   "ident": "02252",
+   "datum": "1930-10-24",
+   "editie": "Editie 17 slotpagina -- Editie 18 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02252"
+  },
+  {
+   "ident": "02253",
+   "datum": "1930-10-31",
+   "editie": "Editie 18 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02253"
+  },
+  {
+   "ident": "02255",
+   "datum": "1930-11-07",
+   "editie": "Editie 19 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02255"
+  },
+  {
+   "ident": "02256",
+   "datum": "1930-11-07",
+   "editie": "Editie 19 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02256"
+  },
+  {
+   "ident": "02258",
+   "datum": "1930-11-14",
+   "editie": "Editie 20 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02258"
+  },
+  {
+   "ident": "02259",
+   "datum": "1930-11-14",
+   "editie": "Editie 20 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02259"
+  },
+  {
+   "ident": "02262",
+   "datum": "1930-11-21",
+   "editie": "Editie 21 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02262"
+  },
+  {
+   "ident": "02266",
+   "datum": "1930-11-28",
+   "editie": "Editie 22 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02266"
+  },
+  {
+   "ident": "02278",
+   "datum": "1930-12-26",
+   "editie": "Editie 26 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02278"
+  },
+  {
+   "ident": "02279",
+   "datum": "1931-01-02",
+   "editie": "Editie 26 slotpagina -- Editie 27 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02279"
+  },
+  {
+   "ident": "02282",
+   "datum": "1931-01-02",
+   "editie": "Editie 27 slotpagina -- Editie 28 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02282"
+  },
+  {
+   "ident": "02287",
+   "datum": "1931-01-16",
+   "editie": "Editie 29 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02287"
+  },
+  {
+   "ident": "02300",
+   "datum": "1931-02-13",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02300"
+  },
+  {
+   "ident": "02303",
+   "datum": "1931-02-20",
+   "editie": "Editie 34 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02303"
+  },
+  {
+   "ident": "02310",
+   "datum": "1931-03-06",
+   "editie": "Editie 36 slotpagina -- Editie 37 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02310"
+  },
+  {
+   "ident": "02315",
+   "datum": "1931-03-20",
+   "editie": "Editie 38 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02315"
+  },
+  {
+   "ident": "02316",
+   "datum": "1931-03-20",
+   "editie": "Editie 38 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02316"
+  },
+  {
+   "ident": "02319",
+   "datum": "1931-03-27",
+   "editie": "Editie 39 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02319"
+  },
+  {
+   "ident": "02322",
+   "datum": "1931-04-03",
+   "editie": "Editie 40 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02322"
+  },
+  {
+   "ident": "02329",
+   "datum": "1931-04-17",
+   "editie": "Editie 42 slotpagina -- Editie 43 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02329"
+  },
+  {
+   "ident": "02333",
+   "datum": "1931-05-01",
+   "editie": "Editie 44 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02333"
+  },
+  {
+   "ident": "02335",
+   "datum": "1931-05-08",
+   "editie": "Editie 45 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02335"
+  },
+  {
+   "ident": "02342",
+   "datum": "1931-05-22",
+   "editie": "Editie 47 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02342"
+  },
+  {
+   "ident": "02348",
+   "datum": "1931-06-05",
+   "editie": "Editie 49 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02348"
+  },
+  {
+   "ident": "02352",
+   "datum": "1931-06-12",
+   "editie": "Editie 50 slotpagina -- Editie 51 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02352"
+  },
+  {
+   "ident": "02722",
+   "datum": "1938-07-15",
+   "editie": "Editie 03 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02722"
+  },
+  {
+   "ident": "02734",
+   "datum": "1938-08-12",
+   "editie": "Editie 07 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02734"
+  },
+  {
+   "ident": "02737",
+   "datum": "1938-08-19",
+   "editie": "Editie 08 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02737"
+  },
+  {
+   "ident": "02744",
+   "datum": "1938-09-02",
+   "editie": "Editie 10 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02744"
+  },
+  {
+   "ident": "02748",
+   "datum": "1938-09-09",
+   "editie": "Editie 11 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02748"
+  },
+  {
+   "ident": "02749",
+   "datum": "1938-09-09",
+   "editie": "Editie 11 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02749"
+  },
+  {
+   "ident": "02750",
+   "datum": "1938-09-09",
+   "editie": "Editie 11 slotpagina -- Editie 12 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02750"
+  },
+  {
+   "ident": "02752",
+   "datum": "1938-09-16",
+   "editie": "Editie 12 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02752"
+  },
+  {
+   "ident": "02754",
+   "datum": "1938-09-16",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02754"
+  },
+  {
+   "ident": "02761",
+   "datum": "1938-10-21",
+   "editie": "Editie 17 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02761"
+  },
+  {
+   "ident": "02765",
+   "datum": "1938-10-28",
+   "editie": "Editie 18 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02765"
+  },
+  {
+   "ident": "02781",
+   "datum": "1938-11-18",
+   "editie": "Editie 21 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02781"
+  },
+  {
+   "ident": "02798",
+   "datum": "1938-12-09",
+   "editie": "Editie 24 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02798"
+  },
+  {
+   "ident": "02821",
+   "datum": "1939-01-27",
+   "editie": "Editie 31 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02821"
+  },
+  {
+   "ident": "02828",
+   "datum": "1939-02-10",
+   "editie": "Editie 33 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02828"
+  },
+  {
+   "ident": "02833",
+   "datum": "1939-02-17",
+   "editie": "Editie 34 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02833"
+  },
+  {
+   "ident": "02834",
+   "datum": "1939-02-24",
+   "editie": "Editie 35 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02834"
+  },
+  {
+   "ident": "02847",
+   "datum": "1939-03-10",
+   "editie": "Editie 37 slotpagina -- Editie 38 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02847"
+  },
+  {
+   "ident": "02854",
+   "datum": "1939-03-24",
+   "editie": "Editie 39 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02854"
+  },
+  {
+   "ident": "02855",
+   "datum": "1939-03-24",
+   "editie": "Editie 39 slotpagina -- Editie 40 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02855"
+  },
+  {
+   "ident": "02859",
+   "datum": "1939-03-31",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02859"
+  },
+  {
+   "ident": "02869",
+   "datum": "1939-04-28",
+   "editie": "Editie 44 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02869"
+  },
+  {
+   "ident": "02881",
+   "datum": "1939-05-19",
+   "editie": "Editie 46 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02881"
+  },
+  {
+   "ident": "02895",
+   "datum": "1939-06-30",
+   "editie": "Editie 49 slotpagina -- Editie 52 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02895"
+  },
+  {
+   "ident": "01867",
+   "datum": "1939-07-07",
+   "editie": "Editie 01 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01867"
+  },
+  {
+   "ident": "01873",
+   "datum": "1939-07-21",
+   "editie": "Editie 03 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01873"
+  },
+  {
+   "ident": "01877",
+   "datum": "1939-07-28",
+   "editie": "Editie 04 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01877"
+  },
+  {
+   "ident": "01883",
+   "datum": "1939-08-11",
+   "editie": "Editie 06 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01883"
+  },
+  {
+   "ident": "01885",
+   "datum": "1939-08-11",
+   "editie": "Editie 06 slotpagina -- Editie 07 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01885"
+  },
+  {
+   "ident": "01886",
+   "datum": "1939-08-18",
+   "editie": "Editie 07 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01886"
+  },
+  {
+   "ident": "01890",
+   "datum": "1939-08-25",
+   "editie": "Editie 08 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01890"
+  },
+  {
+   "ident": "01894",
+   "datum": "1939-09-08",
+   "editie": "Editie 10 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01894"
+  },
+  {
+   "ident": "01895",
+   "datum": "1939-09-08",
+   "editie": "Editie 10 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01895"
+  },
+  {
+   "ident": "01899",
+   "datum": "1939-09-15",
+   "editie": "Editie 11 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01899"
+  },
+  {
+   "ident": "01916",
+   "datum": "1939-10-20",
+   "editie": "Editie 16 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01916"
+  },
+  {
+   "ident": "01922",
+   "datum": "1939-11-03",
+   "editie": "Editie 18 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01922"
+  },
+  {
+   "ident": "01931",
+   "datum": "1939-11-24",
+   "editie": "Editie 21 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01931"
+  },
+  {
+   "ident": "01961",
+   "datum": "1940-01-19",
+   "editie": "Editie 29 slotpagina -- Editie 30 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01961"
+  },
+  {
+   "ident": "01963",
+   "datum": "1940-01-26",
+   "editie": "Editie 30 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01963"
+  },
+  {
+   "ident": "01969",
+   "datum": "1940-02-09",
+   "editie": "Editie 32 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01969"
+  },
+  {
+   "ident": "01989",
+   "datum": "1940-03-22",
+   "editie": "Editie 38 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01989"
+  },
+  {
+   "ident": "01991",
+   "datum": "1940-03-22",
+   "editie": "Editie 38 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01991"
+  },
+  {
+   "ident": "01993",
+   "datum": "1940-03-29",
+   "editie": "Editie 39 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01993"
+  },
+  {
+   "ident": "01996",
+   "datum": "1940-04-05",
+   "editie": "Editie 40 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01996"
+  },
+  {
+   "ident": "01998",
+   "datum": "1940-04-05",
+   "editie": "Editie 40 slotpagina -- Editie 41 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=01998"
+  },
+  {
+   "ident": "02002",
+   "datum": "1940-04-19",
+   "editie": "Editie 42 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02002"
+  },
+  {
+   "ident": "02003",
+   "datum": "1940-04-19",
+   "editie": "Editie 42 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02003"
+  },
+  {
+   "ident": "02010",
+   "datum": "1940-05-03",
+   "editie": "Editie 44 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02010"
+  },
+  {
+   "ident": "02011",
+   "datum": "1940-05-03",
+   "editie": "Editie 44 slotpagina -- Editie 45 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02011"
+  },
+  {
+   "ident": "02017",
+   "datum": "1940-05-31",
+   "editie": "Editie 48 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02017"
+  },
+  {
+   "ident": "02059",
+   "datum": "1940-08-23",
+   "editie": "Editie 08 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02059"
+  },
+  {
+   "ident": "02065",
+   "datum": "1940-09-06",
+   "editie": "Editie 10 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02065"
+  },
+  {
+   "ident": "02073",
+   "datum": "1940-09-20",
+   "editie": "Editie 12 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02073"
+  },
+  {
+   "ident": "02074",
+   "datum": "1940-09-20",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02074"
+  },
+  {
+   "ident": "02077",
+   "datum": "1940-09-27",
+   "editie": "Editie 13 slotpagina -- Editie 14 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02077"
+  },
+  {
+   "ident": "02081",
+   "datum": "1940-10-04",
+   "editie": "Editie 14 slotpagina -- Editie 15 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02081"
+  },
+  {
+   "ident": "02082",
+   "datum": "1940-10-11",
+   "editie": "Editie 15 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02082"
+  },
+  {
+   "ident": "02088",
+   "datum": "1940-10-18",
+   "editie": "Editie 16 slotpagina -- Editie 17 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02088"
+  },
+  {
+   "ident": "02102",
+   "datum": "1940-11-22",
+   "editie": "Editie 21 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02102"
+  },
+  {
+   "ident": "02103",
+   "datum": "1940-11-22",
+   "editie": "Editie 21 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02103"
+  },
+  {
+   "ident": "02105",
+   "datum": "1940-11-22",
+   "editie": "Editie 21 slotpagina -- Editie 22 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02105"
+  },
+  {
+   "ident": "02106",
+   "datum": "1940-11-29",
+   "editie": "Editie 22 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02106"
+  },
+  {
+   "ident": "02110",
+   "datum": "1940-12-06",
+   "editie": "Editie 23 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02110"
+  },
+  {
+   "ident": "02117",
+   "datum": "1940-12-20",
+   "editie": "Editie 25 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02117"
+  },
+  {
+   "ident": "02119",
+   "datum": "1940-12-27",
+   "editie": "Editie 26 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02119"
+  },
+  {
+   "ident": "02133",
+   "datum": "1941-01-24",
+   "editie": "Editie 30 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02133"
+  },
+  {
+   "ident": "02136",
+   "datum": "1941-01-31",
+   "editie": "Editie 31 middenpagina's II",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02136"
+  },
+  {
+   "ident": "02154",
+   "datum": "1941-03-14",
+   "editie": "Editie 37 middenpagina's III",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02154"
+  },
+  {
+   "ident": "02156",
+   "datum": "1941-03-21",
+   "editie": "Editie 38 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02156"
+  },
+  {
+   "ident": "02166",
+   "datum": "1941-04-11",
+   "editie": "Editie 41 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02166"
+  },
+  {
+   "ident": "02180",
+   "datum": "1941-05-23",
+   "editie": "Editie 47 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02180"
+  },
+  {
+   "ident": "02522",
+   "datum": "1941-07-18",
+   "editie": "Editie 03 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02522"
+  },
+  {
+   "ident": "02541",
+   "datum": "1941-09-19",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02541"
+  },
+  {
+   "ident": "02566",
+   "datum": "1941-12-19",
+   "editie": "Editie 25 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02566"
+  },
+  {
+   "ident": "02576",
+   "datum": "1942-01-23",
+   "editie": "Editie 30 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02576"
+  },
+  {
+   "ident": "02599",
+   "datum": "1942-04-17",
+   "editie": "Editie 42 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02599"
+  },
+  {
+   "ident": "02610",
+   "datum": "1942-05-29",
+   "editie": "Editie 48 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02610"
+  },
+  {
+   "ident": "02612",
+   "datum": "1942-06-05",
+   "editie": "Editie 49 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02612"
+  },
+  {
+   "ident": "02614",
+   "datum": "1942-06-12",
+   "editie": "Editie 50 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02614"
+  },
+  {
+   "ident": "02615",
+   "datum": "1942-06-12",
+   "editie": "Editie 50 slotpagina -- Editie 51 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02615"
+  },
+  {
+   "ident": "02616",
+   "datum": "1942-06-19",
+   "editie": "Editie 51 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02616"
+  },
+  {
+   "ident": "02631",
+   "datum": "1942-07-24",
+   "editie": "Editie 04 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02631"
+  },
+  {
+   "ident": "02636",
+   "datum": "1942-08-07",
+   "editie": "Editie 06 slotpagina -- Editie 07 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02636"
+  },
+  {
+   "ident": "02637",
+   "datum": "1942-08-14",
+   "editie": "Editie 07 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02637"
+  },
+  {
+   "ident": "02642",
+   "datum": "1942-09-04",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02642"
+  },
+  {
+   "ident": "02644",
+   "datum": "1942-09-11",
+   "editie": "Editie 11 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02644"
+  },
+  {
+   "ident": "02714",
+   "datum": "1945",
+   "editie": "Editie 00 Advertentiecarrusel",
+   "regels": [
+    "Oranjefeest Hoonhorst"
+   ],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02714"
+  },
+  {
+   "ident": "02653",
+   "datum": "1945-04-29",
+   "editie": "Editie 01 middenpagina's I",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02653"
+  },
+  {
+   "ident": "02661",
+   "datum": "1945-05-11",
+   "editie": "Editie 03 slotpagina -- Editie0 4 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02661"
+  },
+  {
+   "ident": "02663",
+   "datum": "1945-05-18",
+   "editie": "Editie 04 slotpagina -- Editie 05 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02663"
+  },
+  {
+   "ident": "02664",
+   "datum": "1945-05-25",
+   "editie": "Editie 05 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02664"
+  },
+  {
+   "ident": "02667",
+   "datum": "1945-06-08",
+   "editie": "Editie 07 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02667"
+  },
+  {
+   "ident": "02669",
+   "datum": "1945-06-15",
+   "editie": "Editie 08 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02669"
+  },
+  {
+   "ident": "02670",
+   "datum": "1945-06-15",
+   "editie": "Editie 08 slotpagina -- Editie 09 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02670"
+  },
+  {
+   "ident": "02673",
+   "datum": "1945-06-29",
+   "editie": "Editie 10 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02673"
+  },
+  {
+   "ident": "02675",
+   "datum": "1945-06-29",
+   "editie": "Editie 10 slotpagina -- Editie 12 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02675"
+  },
+  {
+   "ident": "02676",
+   "datum": "1945-07-13",
+   "editie": "Editie 12 slotpagina -- Editie 13 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02676"
+  },
+  {
+   "ident": "02678",
+   "datum": "1945-07-27",
+   "editie": "Editie 14 slotpagina -- Editie 15 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02678"
+  },
+  {
+   "ident": "02679",
+   "datum": "1945-08-03",
+   "editie": "Editie 15 slotpagina -- Editie 16 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02679"
+  },
+  {
+   "ident": "02680",
+   "datum": "1945-08-10",
+   "editie": "Editie 16 slotpagina -- Editie 17 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02680"
+  },
+  {
+   "ident": "02681",
+   "datum": "1945-08-17",
+   "editie": "Editie 17 slotpagina -- Editie 18 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02681"
+  },
+  {
+   "ident": "02683",
+   "datum": "1945-08-31",
+   "editie": "Editie 20 slotpagina -- Editie 20 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02683"
+  },
+  {
+   "ident": "02685",
+   "datum": "1945-09-14",
+   "editie": "Editie 21 slotpagina -- Editie 22 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02685"
+  },
+  {
+   "ident": "02686",
+   "datum": "1945-09-21",
+   "editie": "Editie 22 slotpagina -- Editie 23 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02686"
+  },
+  {
+   "ident": "02687",
+   "datum": "1945-09-28",
+   "editie": "Editie 23 slotpagina -- Editie 24 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02687"
+  },
+  {
+   "ident": "02688",
+   "datum": "1945-10-05",
+   "editie": "Editie 24 slotpagina -- Editie 25 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02688"
+  },
+  {
+   "ident": "02689",
+   "datum": "1945-10-12",
+   "editie": "Editie 25 slotpagina -- Editie 26 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02689"
+  },
+  {
+   "ident": "02691",
+   "datum": "1945-10-19",
+   "editie": "Editie 27 middenpagina I -- 14 december beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02691"
+  },
+  {
+   "ident": "02692",
+   "datum": "1945-10-19",
+   "editie": "Editie 27 middenpagina II -- 14 december beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02692"
+  },
+  {
+   "ident": "02695",
+   "datum": "1945-11-02",
+   "editie": "Editie 28 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02695"
+  },
+  {
+   "ident": "02696",
+   "datum": "1945-11-02",
+   "editie": "Editie 28 slotpagina -- Editie 29 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02696"
+  },
+  {
+   "ident": "02700",
+   "datum": "1945-11-16",
+   "editie": "Editie 30 slotpagina -- Editie 31 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02700"
+  },
+  {
+   "ident": "02702",
+   "datum": "1945-11-23",
+   "editie": "Editie 31 slotpagina -- Editie 32 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02702"
+  },
+  {
+   "ident": "02705",
+   "datum": "1945-11-30",
+   "editie": "Editie 32 slotpagina -- Editie 33 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02705"
+  },
+  {
+   "ident": "02707",
+   "datum": "1945-12-07",
+   "editie": "Editie 33 slotpagina -- Editie 34 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02707"
+  },
+  {
+   "ident": "02708",
+   "datum": "1945-12-14",
+   "editie": "Editie 34 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02708"
+  },
+  {
+   "ident": "02709",
+   "datum": "1945-12-14",
+   "editie": "Editie 34 slotpagina -- Editie 35 beginpagina",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02709"
+  },
+  {
+   "ident": "02712",
+   "datum": "1945-12-28",
+   "editie": "Editie 36 middenpagina's",
+   "regels": [],
+   "url": "https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=02712"
+  }
+ ]
+}

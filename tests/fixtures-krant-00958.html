@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer-when-downgrade">
+  <title>Editie 29 Middenpagina's Advertentie-carrousel (krant 00958 uit de krant Historische Kring Dalfsen)</title>
+
+	<link rel="stylesheet" type="text/css" href="/css/bbdstijl.css">
+	<link rel="icon" type="image/x-icon" href="/images/logos/favicon.jpg">
+ 
+ <meta http-equiv="pragma"         content="no-cache">
+<meta http-equiv="cache-control"  content="no-cache">
+<meta http-equiv="expires" content="-1">
+
+<base href="https://www.beeldbankdalfsen.nl">
+
+<style type="text/css">
+a.border:link {color:#000000;}
+a.border:visited {color:#000000;}
+a.border:hover {color:#000000;}
+a.border:active {color:#000000;}
+</style>
+
+<style type="text/css">
+.carousel {display:none}
+.car-text {display:none;}
+.descr-text {font-style: italic; display: none;}
+.car-text {font-weight: bold;}
+.w3-white{background-color:#999!important}
+* {box-sizing: border-box;}
+</style>
+
+<script type="text/javascript">
+function init() {
+   
+  
+}
+
+// ----------- navigatie met toetsenbord (knoppen <- en ->) ---------- //
+document.onkeydown = checkKeycode;
+function checkKeycode(e) {
+  var keycode;
+  if (window.event) {      // opvragen keycode is browser afhankelijk
+    keycode = window.event.keyCode;
+  } else if (e) {
+    keycode = e.which;
+  }
+  if (keycode == 37  &&  tmparray[0].length > 5 + 3) {         // key: <- 
+    window.location.href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=" + pre[pre.length-2] + "&inword=1&display=list";
+  } else if (keycode == 39  &&  tmparray[1].length > 5 + 3) {  // key: ->
+    window.location.href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?ident=" + post[1] + "&inword=1&display=list";
+
+  }
+}
+</script>
+
+<script type="text/javascript">
+function WebStorage(){
+   var tmp = localStorage.getItem("zcbs_kranten");
+   if (!tmp) {return;}                                     // bij zoeken op b.v. #12345 is op zoekresultaatpagina geen localStorage gedefinieerd 
+   if (!document.querySelector("#navileft1"))  {return;}   // voldoende test op een enkel object als resultaat
+  tmp = localStorage.zcbs_kranten;    // zoekresultaat string, b.v.: 0000 1234 1235 1236 .... 0000
+  tmparray = tmp.split("00958");             // de records voor en de records na het objectnummer (00958 bevat geen tags)
+  if (tmparray.length < 2) {return;}
+  pre  = tmparray[0].split(" ");                // array met alle records voor het getoonde object
+  post = tmparray[1].split(" ");                // array met alle records na het getoonde object
+  document.getElementById("navileft1").href      = "/cgi-bin/kranten.pl?ident=" + pre[pre.length-2] + "&inword=1&display=list";    // pas link aan van de linker navigatie button
+  document.getElementById("naviright1").href     = "/cgi-bin/kranten.pl?ident=" + post[1] + "&inword=1&display=list";              // pas link aan van de rechter navigatie button
+  document.getElementById("navileft2").href      = document.getElementById("navileft1").href;
+  document.getElementById("naviright2").href     = document.getElementById("naviright1").href;
+  if (tmparray[0].length < 5 + 3) {navigatie1.style.visibility = 'hidden'};       // geen navigatiebutton bij eerste gevonden object
+  if (tmparray[1].length < 5 + 3) {navigatie2.style.visibility = 'hidden'};       // geen navigatiebutton bij laatste gevonden object
+  if (tmparray[0].length < 5 + 3) {navigatie1b.style.visibility = 'hidden'};      // geen navigatiebutton bij eerste gevonden object
+  if (tmparray[1].length < 5 + 3) {navigatie2b.style.visibility = 'hidden'};      // geen navigatiebutton bij laatste gevonden object
+//  if (tmparray[1].length < 5 + 3) {navigatie3.style.visibility = 'hidden'};       // geen knop [ + edit volgende ] bij laatste object // 10-09-2026 Piet Dinkla
+}
+</script>
+
+ 
+ <script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(["setDocumentTitle", document.domain + "/" + document.title]);
+  _paq.push(["setDoNotTrack", true]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.ouddalfsen.nl/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<script type="text/javascript">
+<!--
+var width = (typeof screen !== "undefined" && screen.width) ? screen.width : 1;
+var height = (typeof screen !== "undefined" && screen.height) ? screen.height : 1;
+document.cookie = "zcbs-scres=" + width + "x" + height + "; expires=Sun, 18 Aug 2947 10:00:00 UTC; path=/;";
+// -->
+</script>
+</head>
+
+<body onload="init();WebStorage();"  bgcolor="#dadada">
+
+  <center>
+    
+
+    <table border="0" cellspacing="0" cellpadding="0" width="100%" bgcolor="#ffffff">
+      
+      <tr height="150">
+        <!-- tr=1e rij, height=regelhoogte van de 1e rij-->
+        <td width="10%" align="center" valign="bottom">
+          &nbsp;
+          <!--spatie tussen 1e cel (=td) en volgende cel in de 1e rij-->
+        </td>
+        <td align="left" valign="center">
+          <a href="http://www.ouddalfsen.nl/" target="_blank">
+            
+            <img src="/images/logos/hkdenzbbs.jpg" alt="Logo van de Historische Kring Dalfsen" width="550" height="116" border="0" style="cursor:pointer;" title="Klik hier voor HKD-site!">
+          </a>
+        </td>
+        <td width="20%" align="center" valign="bottom">
+          &nbsp;</td>
+      </tr>
+      <tr>
+        <td colspan="3">
+          
+          <div class="navbar">
+            <a href="/hkd_html/tekstwelkom.html"><img style="vertical-align:middle"src="/images/menu/welkom.png" <span style="vertical-align: middle;"><strong> Welkom</strong></a>
+			
+			<a href="https://www.beeldbankdalfsen.nl/cgi-bin/bibliotheek.pl"><img style="vertical-align:middle"src="/images/menu/boek.png" <span style="vertical-align: middle;"><strong> Bibliotheek</strong></a>
+			
+			<a href="/hkd_html/extern.html"><img style="vertical-align:middle"src="/images/menu/globe.jpg" <span style="vertical-align: middle;"><strong> Externe bronnen</strong></a>
+			
+			<div class="dropdown">
+            <button class="dropbtn"><img style="vertical-align:middle"src="/images/menu/filmlogo.png" <span style="vertical-align: middle;"><strong> Films</strong></span></button>
+              <div class="dropdown-content">
+               	
+				<a href="https://www.beeldbankdalfsen.nl/cgi-bin/films.pl?sub=1">Filmbeeldbank</a>
+				<a href="/hkd_html/dalfserfilmkaart.html">Filmkaart van Dalfsen</a>
+			  	<a href="https://www.beeldbankdalfsen.nl/cgi-bin/films.pl?sub=2">Screenshots: Wie is het?</a>
+			  
+			  </div>
+            </div>
+			
+						
+            <div class="dropdown">
+              <button class="dropbtn"><img style="vertical-align:middle"src="/images/menu/foto.png" <span style="vertical-align: middle;"><strong> Foto's</strong></button>
+              <div class="dropdown-content">
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl">Alle foto's</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?sub=1">Dalfsen</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?sub=2">Hoonhorst</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?sub=3">Lemelerveld</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?sub=4">Nieuwleusen</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/fotos.pl?sub=5">Oudleusen</a>
+              </div>
+            </div>
+             
+			
+			<div class="dropdown">
+              <button class="dropbtn"><img style="vertical-align:middle"src="/images/menu/gebouw.png" <span style="vertical-align: middle;"><strong> Gebouwen en landerijen</strong></button>
+				<div class="dropdown-content">
+				<a href="https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen.pl">Gebouwen in Dalfsen</a> 
+				<a href="https://hco.geoapps.nl/mijnstadmijndorp?permalink=01a1ee31ad7c71b8b3db1bd75b32edd0" target="_blank" >Veldnamen</a>
+				</div>
+            </div>
+			
+			
+			<div class="dropdown">
+              <button class="dropbtn"><img style="vertical-align:middle"src="/images/menu/familie.png" <span style="vertical-align: middle;"><strong> Genealogie</strong></button>
+              <div class="dropdown-content">
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/bevolkingsregister.pl?sub=2">Bevolkingsregisters</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/bevolkingsregister.pl?sub=1">DTB (Doop-, Trouw-, Begraafregisters)</a>
+				<a href="https://www.ouddalfsen.nl/stamboom" target="_blank" >Stamboom van Dalfsen</a>
+              </div>
+            </div>
+			
+			<div class="dropdown">
+              <button class="dropbtn" style="background-color: #feffed;"><img style="vertical-align:middle"src="/images/menu/documentatie.jpg" <span style="vertical-align: middle;"><strong> Kranten en dialect</strong></span></button>
+			  <div class="dropdown-content">
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?sub=2">Dalfser Courant</a>
+				<a href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?sub=4">Dalfser Courant - Advertenties</a>
+				<a href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?sub=3">Dalfser Courant - Foto's</a>
+                <a href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?sub=1">Dialectwoordenlijsten </a>				
+				<a href="https://www.beeldbankdalfsen.nl/cgi-bin/kranten.pl?sub=5">Uitdrukkingen, gezegdes en verhalen</a>			  
+			</div>
+            </div>				
+			
+			<a href="https://www.beeldbankdalfsen.nl/cgi-bin/rondomdalfsen.pl"><img style="vertical-align:middle"src="/images/menu/rd.png" <span style="vertical-align: middle;"><strong> Rondom Dalfsen</strong></a>
+	           
+            <a href="/hkd_html/bbdzoeken.html" style="float:right; color:black"><img style="vertical-align:middle"src="/images/menu/menulogo.jpg" <span style="vertical-align: middle;"><strong> Uitleg bij zoeken</strong></a>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </center>
+
+  <p>
+<center>
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr><td align="left" valign="top">
+  <font size="+2"><strong><span id="large_head">De Dalfser Courant is in .PDF!   <Br><center><em><h4>Gebruik voor VERGROTEN 'Automatisch zoomen' en/of de knop 'Klik hier voor grotere weergave in nieuw tabblad!'</h4></em></center></span></strong></font>
+</td><td align="right" valign="top" nowrap>
+  <table border="0" cellspacing="0" cellpadding="0">
+  <tr><td align="right" valign="top">
+    <font size="-1">
+    <form method="POST" action="/cgi-bin/kranten.pl">
+    <input type="hidden" name="search"     value="">
+    <input type="hidden" name="search_dt"  value="">
+    <input type="hidden" name="misc"       value="">
+    <input type="hidden" name="veld"       value="">
+    <input type="hidden" name="inword"     value="">
+    <input type="hidden" name="bool"       value="">
+    <input type="hidden" name="ocr"        value="">
+    <input type="hidden" name="display"    value="">
+    <input type="hidden" name="spec"       value="">
+    <input type="hidden" name="sub"        value="">
+    <input type="hidden" name="sort"       value="">
+    <input type="hidden" name="conf"       value="">
+    <input type="hidden" name="istart"     value="">
+    <input type="hidden" name="onload"     value="">
+    <input type="submit" class="button"    value="Dalfser Courant (1891-1945)">
+    </form>
+    </font>
+  </td><td align="right" valign="top" nowrap>
+    <font size="+1">&nbsp;&#8594;&nbsp;</font>
+  </td><td align="right" valign="top" nowrap>
+    <font size="-1">
+    <form method="POST" action="/cgi-bin/kranten.pl">
+    <input type="hidden" name="search"    value="">
+    <input type="hidden" name="search_dt"  value="">
+    <input type="hidden" name="veld"       value="">
+    <input type="hidden" name="inword"     value="1">
+    <input type="hidden" name="bool"       value="">
+    <input type="hidden" name="ocr"        value="">
+    <input type="hidden" name="display"    value="list">
+    <input type="hidden" name="misc"       value="">
+    <input type="hidden" name="misc2"      value="">
+    <input type="hidden" name="spec"       value="">
+    <input type="hidden" name="sub"        value="">
+    <input type="hidden" name="sort"       value="">
+    <input type="hidden" name="conf"       value="">
+    <input type="hidden" name="istart"     value="">
+    <input type="hidden" name="onload"     value="00958">
+    <input type="submit" class="button"    value="Zoekresultaat" > 
+    </form>
+    </font>
+  </td><td align="right" valign="top" nowrap>
+    <font size="+1">&nbsp;&#8594;&nbsp;</font>
+  </td><td align="right" valign="bottom" nowrap>
+    <font size="-1">
+    [HKD-volgnummer 00958]
+    </font>
+    <br>
+    <font size="-3">
+    &nbsp;
+    </font>
+  </td></tr>
+  </table>
+</td></tr>
+</table>
+</center>
+
+<div id="object1" style="position:absolute; background-color:DDD;color:black;border-color:black;border-width:20px; 
+     visibility:show; left:25px; top:-100px; z-index:+1" onmouseover="overdiv=1;"  onmouseout="overdiv=0; 
+	 setTimeout('hideLayer()',1000)">
+</div>
+
+
+
+
+  <div style="margin: 40px auto; width: 80%; margin-top:10px; border: 0px solid black;">
+
+    <h3></h3>
+    
+
+    <center>
+</center>
+<p>
+<p>
+<center>
+<table border="0" cellspacing="0" cellpadding="1">
+<tr><td align="center" valign="bottom" nowrap max-width="100px">
+&nbsp;
+</td><td align="center" valign="top" max-width="30px">
+<div style="position: relative; top:250px; right:0px;">
+&nbsp;
+</div>
+</td><td align="center"  height="500px" valign="bottom">
+<div title="Kies een van de afbeeldingen uit deze serie">
+<img class="carousel" src="/kranten/large/k00958.jpg" border="1" id="imagelarge" name="imagelarge" style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958a.jpg" border="1" id="imagelarge_2"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958b.jpg" border="1" id="imagelarge_3"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958c.jpg" border="1" id="imagelarge_4"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958d.jpg" border="1" id="imagelarge_5"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958e.jpg" border="1" id="imagelarge_6"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958f.jpg" border="1" id="imagelarge_7"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958g.jpg" border="1" id="imagelarge_8"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958h.jpg" border="1" id="imagelarge_9"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958i.jpg" border="1" id="imagelarge_10"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958j.jpg" border="1" id="imagelarge_11"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958k.jpg" border="1" id="imagelarge_12"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958l.jpg" border="1" id="imagelarge_13"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958m.jpg" border="1" id="imagelarge_14"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958n.jpg" border="1" id="imagelarge_15"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+<img class="carousel" src="/kranten/large/k00958o.jpg" border="1" id="imagelarge_16"  style="max-width:700px;" title="00958: Editie 29 Middenpagina's Advertentie-carrousel">
+
+<p style="margin-top:4px">
+  <span style="border:1px solid black; border-radius:4px; padding:2px; padding-left:5px; padding-right:5px; font-size:0.7em; cursor:pointer;" onclick="nav_image(-1)">&lt;</span> &nbsp;&nbsp;
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(1)">1</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(2)">2</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(3)">3</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(4)">4</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(5)">5</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(6)">6</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(7)">7</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(8)">8</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(9)">9</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(10)">10</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(11)">11</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(12)">12</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(13)">13</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(14)">14</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(15)">15</span>
+    <span class="dots" style="border:1px solid black; border-radius:8px; padding:2px; padding-left:4px; padding-right:4px; font-size:0.7em; cursor:pointer;" onclick="current_image(16)">16</span> &nbsp;&nbsp;
+  <span style="border:1px solid black; border-radius:4px; padding:2px; padding-left:5px; padding-right:5px; font-size:0.7em; cursor:pointer;" onclick="nav_image(+1)">&gt;</span>
+<p style="margin-top:-10px; margin-bottom:-10px">
+<font size="-1">( record bevat 16 afbeeldingen; getoond wordt: <code><span id="car_file_name">&nbsp;</span></code> )</font>
+</div>
+
+<br>
+&nbsp;
+
+</td><td align="center" valign="top" max-width="30px">
+<div style="position: relative; top:250px; left:0px;">
+&nbsp;
+</div>
+</td><td align="center" valign="bottom" nowrap max-width="100px">
+ &nbsp;
+</td></tr>
+</table>
+</center>
+
+
+
+<p>
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr><td align="left" valign="top">
+&nbsp;
+</td>
+<td align="right" valign="top">
+<form method="POST" action="/cgi-bin/kranten.pl">
+  <input name="search" value=""       size="20">
+  <input type="hidden" name="veld"    value="all">
+  <input type="hidden" name="search2" value="">
+  <input type="hidden" name="inword"  value="1">
+  <input type="hidden" name="bool"    value="and">
+  <input type="hidden" name="ocr"     value="">
+  <input type="hidden" name="spec"    value="">
+  <input type="hidden" name="sub"     value="">
+  <input type="hidden" name="userarg1" value="">
+  <input type="hidden" name="sort"    value="">
+  <input type="hidden" name="conf"    value="">
+  <input type="hidden" name="display" value="list">
+  <input type="submit" class="button" value="Opnieuw zoeken" >
+  <br>
+  <font size="-1"><a href="/cgi-bin/kranten.pl">Uitgebreid zoeken</a></font> 
+</form>
+</td></tr>
+
+</table>
+
+
+<div style="margin-top:-10px"></div>
+
+<table border="0" cellspacing="0" cellpadding="1" id="table3a">
+
+<tr><th align="left" valign="top" nowrap>HKD-volgnummer</th>
+    <th width="12" align="center" valign="top"> : </th> 
+    <td>K00958</td>
+</tr>
+
+<tr><td colspan="3" height="1"><font size="-2">&nbsp;</font></td></tr>
+
+
+
+<tr><th align="left" valign="top" nowrap>Datum van dit blad:</th>
+    <th align="center" valign="top"> : </th> 
+    <td>1898</td>
+</tr>
+<tr><th align="left" valign="top" nowrap>Editie/pagina's</th>
+    <th align="center" valign="top"> : </th> 
+    <td align="left" valign="top">Editie 29 Middenpagina's Advertentie-carrousel</td>
+</tr>
+<tr><th align="left" valign="top" nowrap>Jaargang</th>
+    <th align="center" valign="top"> : </th> 
+    <td align="left" valign="top">Jaargang 08 - 1898-1899</td>
+</tr>
+<tr><td colspan="3" height="1"><font size="-2">&nbsp;</font></td></tr>
+
+<tr><th align="left" valign="top" nowrap>Omschrijving</th>
+    <th align="center" valign="top"> : </th> 
+    <td align="left" valign="top">Advertenties in deze carrousel: <br> <br>
+
+<table id="table_col" border="0" cellspacing="0" cellpadding="0" >
+  <tr><td valign="top" align="left" nowrap style="padding:0 8px 0 0;">
+    <em>1. Personeel gevraagd voor Duitsland <br>
+     2. Weggelopen: bruin-zwarte poes<br>
+     3. Kroningslimonade uit Sneek<br>
+     4. Verhuisd naar Amsterdam<br>
+     5. Aanbesteding schoonmaak waterleidingen<br>
+     6. Thee van Kortman
+  </td><td valign="top" align="left" nowrap style="padding:0 8px;">
+     7. Lessen bouwkundig tekenen van H.J. Bijvang<br>
+     8. Schuldbetalingen aan Dalfser arts Wiersema<br>
+     9. Aanbesteding timmer-en metselwerk<br>
+     10. Friese Sajet Spinnerij<br>
+     11. Vergadering Kroningsfeesten<br>
+     12. Aanbesteding bouw school in Ruitenveen
+  </td><td valign="top" align="left" nowrap style="padding:0 8px;">
+     13. Harddraverij in Zwolle<br>
+     14. Veiling landgoed ‘De Hoonhorst’<br>
+     15. H. Kraa vestigt bakkerij<br>
+     16. Te koop: portret Koningin Wilhelmina </em><br>
+    &nbsp;<br>
+    &nbsp;
+  </td></tr>
+</table>
+
+</td>
+</tr>
+
+<tr><td colspan="3" height="1"><font size="-2">&nbsp;</font></td></tr>
+
+
+<tr><th align="left" valign="top" nowrap>Rubriek</th>
+    <th align="center" valign="top"> : </th> 
+    <td>Advertenties</td>
+</tr>
+
+<tr><th align="left" valign="top" nowrap>Subrubriek</th>
+    <th align="center" valign="top"> : </th> 
+    <td>1891-1899 Adverteren eind 19e eeuw</td>
+</tr>
+
+
+
+<tr><td colspan="3" height="1"><font size="-2">&nbsp;</font></td></tr>
+
+
+
+
+
+<tr><td colspan="3" height="1"><font size="-2">&nbsp;</font></td></tr>
+</table>
+
+<p>
+<center>
+&nbsp;
+&nbsp;
+&nbsp;
+</center>
+
+<p>
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr><td align="left" valign="top">
+<!-- REACTIES -->
+<table border="1" cellspacing="0" cellpadding="10">
+<tr><td bgcolor="#ffffff">
+<form method="post" action="/cgi-bin/kranten.pl">
+<strong>Wilt u reageren op bovenstaand krant?</strong><br>
+Wij vernemen dat zeer graag van u via het &nbsp;
+<input name="ident" value="00958" type="hidden">
+<input name="misc"  value="6" type="hidden">
+<input name="sub"   value="" type="hidden">
+<input name="spec"  value="" type="hidden">
+<input value="reactieformulier" type="submit">
+</form>
+</td></tr>
+</table>
+
+</td>
+<td align="right" valign="top">
+<form method="POST" action="/cgi-bin/kranten.pl">
+  <input name="search" value=""       size="20">
+  <input type="hidden" name="veld"    value="all">
+  <input type="hidden" name="search2" value="">
+  <input type="hidden" name="inword"  value="1">
+  <input type="hidden" name="bool"    value="and">
+  <input type="hidden" name="ocr"     value="">
+  <input type="hidden" name="spec"    value="">
+  <input type="hidden" name="sub"     value="">
+  <input type="hidden" name="userarg1" value="">
+  <input type="hidden" name="sort"    value="">
+  <input type="hidden" name="conf"    value="">
+  <input type="hidden" name="display" value="list">
+  <input type="submit" class="button" value="Opnieuw zoeken" >
+  <br>
+  <font size="-1"><a href="/cgi-bin/kranten.pl">Uitgebreid zoeken</a></font> 
+</form>
+</td></tr>
+<tr><td align="center" valign="top" colspan="2">
+&nbsp;
+</td></tr>
+
+</table>
+
+
+
+    
+    
+    <p></p>
+
+    Record aangepast: 21 oktober 2026
+  </div>
+
+  <script>
+    var myWindow;
+
+    function openWin() {
+      myWindow = window.open("bbdzoeken.html", "_blank", "left=600,width=800,height=800");
+    }
+
+    function closeWin() {
+      myWindow.close();
+    }
+  </script>
+  <!--Dit is voor als er een aparte html pagina wordt gemaakt met uitleg hoe zoeken op de beeldbank, hierin staat dat die pagina als ie aangeroepen wordt moet openen zo en zo groot in een apart tabblad-->
+
+
+<script>
+document.addEventListener("keydown", function(event) {
+  if (event.ctrlKey && event.code === "Home") {              // Bij gebruik Ctrl+Home toets 
+    window.location.href = "/cgi-bin/kranten.pl";
+  }
+  if (event.ctrlKey && event.key.toLowerCase() === "h") {    // Bij gebruik Ctrl+h
+    event.preventDefault();
+    window.location.href = "/cgi-bin/kranten.pl";
+  }
+});
+</script>
+</body>
+<head>
+
+<script type="text/javascript">
+//thanks to: www.w3schools.com/w3css/w3css_slideshow.asp
+var slideIndex = 1;
+show_image(slideIndex);
+
+function nav_image(n) {
+  show_image(slideIndex += n);
+}
+function current_image(n) {
+  show_image(slideIndex = n);
+}
+function show_image(n) {
+  var i;
+  var x = document.getElementsByClassName("carousel");
+  var dots = document.getElementsByClassName("dots");
+  var texts = document.getElementsByClassName("car-text");
+  var descs = document.getElementsByClassName("descr-text");
+  if (n > x.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = x.length}
+  for (i = 0; i < x.length; i++) {
+     x[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+     dots[i].className = dots[i].className.replace(" w3-white", "");
+  }
+  for (i = 0; i < texts.length; i++) {
+     texts[i].style.display = "none";
+  }
+  for (i = 0; i < texts.length; i++) {
+     descs[i].style.display = "none";
+  }
+  if (texts[slideIndex-1]) {
+     texts[slideIndex-1].style.display = "inline";
+  }
+  if (descs[slideIndex-1]) {
+     descs[slideIndex-1].style.display = "inline";
+  }
+  x[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " w3-white";
+
+  var img = new Array ("dummy","k00958.jpg" ,"k00958a.jpg" ,"k00958b.jpg" ,"k00958c.jpg" ,"k00958d.jpg" ,"k00958e.jpg" ,"k00958f.jpg" ,"k00958g.jpg" ,"k00958h.jpg" ,"k00958i.jpg" ,"k00958j.jpg" ,"k00958k.jpg" ,"k00958l.jpg" ,"k00958m.jpg" ,"k00958n.jpg" ,"k00958o.jpg");
+  document.getElementById("car_file_name").innerHTML = img[slideIndex];
+
+  var y = document.getElementById("num-aanuit");  // bij carrousel alleen eerste met -z image toegestaan
+  if (y) {
+    if (n > 1)  {y.style.visibility="hidden";}
+    if (n == 1) {y.style.visibility="visible";}
+  }
+//  if (n > 1)  {table_col.style.visibility="hidden";}   // 24-06-2020 : feitelijk blijven tonen in betreffende veld (e-mail Paul Onderwater)
+//  if (n == 1) {table_col.style.visibility="visible";}
+}
+</script>
+
+<meta http-equiv="pragma"         content="no-cache">
+<meta http-equiv="cache-control"  content="no-cache">
+<meta http-equiv="expires" content="-1">
+<base href="https://www.beeldbankdalfsen.nl">
+</head>
+
+</html>

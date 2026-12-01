@@ -56,6 +56,10 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       ))}
     </fieldset>
 
+    <button type="button" class="filterknop" id="filterknop" aria-expanded="true" aria-controls="filterpaneel" hidden>
+      Meer filters <span id="filteraantal"></span>
+    </button>
+    <div class="filterpaneel" id="filterpaneel">
     <fieldset class="tijdbalk">
       <legend>Periode <span class="tijdbalk__uitleg">(kies een decennium)</span></legend>
       <div class="tijdbalk__staven">
@@ -99,6 +103,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
           <option value="titel">Op titel (A–Z)</option>
         </select>
       </label>
+    </div>
     </div>
     <input type="hidden" name="persoon" />
     <div class="filters__onder">
@@ -226,6 +231,13 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
         el.textContent = String(aantal);
         el.closest('label')!.classList.toggle('is-leeg', aantal === 0);
       });
+      // Staafhoogte volgt de huidige aantallen (wortelschaal, zodat kleine aantallen zichtbaar blijven)
+      const staven = [...form.querySelectorAll<HTMLElement>('.decennium[style] [data-tel]')];
+      const hoogste = Math.max(1, ...staven.map((el) => tellers[el.dataset.tel!] ?? 0));
+      for (const el of staven) {
+        const a = tellers[el.dataset.tel!] ?? 0;
+        el.closest<HTMLElement>('label')!.style.setProperty('--h', a ? `${Math.max(6, Math.sqrt(a / hoogste) * 100)}%` : '0%');
+      }
       for (const d of ['thema', 'plaats', 'straat'] as const) {
         form.querySelectorAll<HTMLOptionElement>(`select[name="${d}"] option[data-label]`).forEach((o) => {
           const aantal = tellers[`${d}:${o.value}`] ?? 0;
@@ -234,6 +246,8 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
         });
       }
       chip.hidden = !persoon;
+      const actief = ['decennium', 'thema', 'plaats', 'straat'].filter((d) => f.get(d)).length;
+      filterAantal.textContent = actief ? `(${actief} actief)` : '';
       chip.querySelector('strong')!.textContent = persoon;
 
       teller.textContent = n === tegels.length ? `${n} items` : `${n} van ${tegels.length} items`;
@@ -245,6 +259,16 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
     }
     chip.querySelector('button')!.addEventListener('click', () => { persoonVeld.value = ''; filter(); });
+
+    // Op smalle schermen tijdbalk en keuzelijsten achter een knop; zoeken blijft altijd zichtbaar.
+    const filterKnop = document.getElementById('filterknop') as HTMLButtonElement;
+    const filterAantal = document.getElementById('filteraantal')!;
+    const smalScherm = matchMedia('(max-width: 720px)');
+    const zetFilters = (open: boolean) => { form.dataset.filters = open ? 'open' : 'dicht'; filterKnop.setAttribute('aria-expanded', String(open)); };
+    const pasFilters = () => { filterKnop.hidden = !smalScherm.matches; zetFilters(!smalScherm.matches); };
+    filterKnop.addEventListener('click', () => zetFilters(form.dataset.filters !== 'open'));
+    smalScherm.addEventListener('change', pasFilters);
+    pasFilters();
     form.addEventListener('input', () => filter());
     meer.addEventListener('click', () => {
       toonTot += PORTIE;

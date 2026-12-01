@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseBbdVelden, jaarUitDatering, jpegMaat, youtubeIds, licentieVanBbd, jsonVoorScript } from '../src/lib/beeldbank.mjs';
+import { parseBbdVelden, jaarUitDatering, jpegMaat, youtubeIds, licentieVanBbd, jsonVoorScript, parseKrantEditie } from '../src/lib/beeldbank.mjs';
 
 describe('parseBbdVelden', () => {
   it('leest label/waarde-rijen', () => {
@@ -68,5 +68,20 @@ describe('licentieVanBbd met toestemming', () => {
   });
   it('een CC-licentie blijft voorgaan', () => {
     expect(licentieVanBbd('CC:BY-NC-SA', t)).toEqual({ licentie: 'cc-by-nc-sa', route: 'hosten' });
+  });
+});
+
+describe('parseKrantEditie', () => {
+  it('leest datum, editie en de Hoonhorst-regels uit een editie', async () => {
+    const { readFileSync } = await import('node:fs');
+    const html = readFileSync('tests/fixtures-krant-00958.html', 'utf8');
+    const e = parseKrantEditie(html);
+    expect(e.datum).toBe('1898');
+    expect(e.editie).toMatch(/Editie 29/);
+    expect(e.regels).toEqual(['Veiling landgoed ‘De Hoonhorst’']);
+  });
+  it('zet een volledige datum om naar ISO', () => {
+    const html = '<th>Datum van dit blad:</th><th> : </th><td>10 augustus 1945 &nbsp; ( Datum beginpagina:: 17 augustus 1945)</td>';
+    expect(parseKrantEditie(html).datum).toBe('1945-08-10');
   });
 });

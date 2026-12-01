@@ -1,0 +1,78 @@
+---
+import Basis from '../layouts/Basis.astro';
+import { alleItems, url, jaarTekst } from '../lib/items';
+import { tijdlijn } from '../lib/tijdlijn.mjs';
+import { alleKoppen, dalfserPerDecennium } from '../lib/koppen';
+import register from '../data/gebouwen.json';
+
+const items = await alleItems();
+const koppen = alleKoppen();
+const perioden = tijdlijn({ items, gebouwen: register.gebouwen, koppen });
+const dalfser = dalfserPerDecennium();
+const jubileum = items.find((i) => i.id === 'yt-hoonhorst-255-jaar');
+const meervoud = (n: number, een: string, meer: string) => `${n} ${n === 1 ? een : meer}`;
+// De mijlpaal 1770 komt vóór het eerste decennium vanaf 1770
+const mijlpaalVoor = perioden.findIndex((p) => Number(p.sleutel) >= 1770);
+const filterLink = (d: string) => url(`?decennium=${Number(d) < 1900 ? 'voor-1900' : d}`);
+---
+<Basis titel="Tijdlijn" beschrijving="De geschiedenis van Hoonhorst per decennium, in foto's, films, gebouwen en krantenkoppen.">
+  <div class="pagina pagina--breed">
+    <h1>Hoonhorst door de tijd</h1>
+    <p class="inleiding">
+      Per decennium wat er in dit archief te zien en te lezen is: de oudste boerderijen, de eerste krantenberichten,
+      foto's en films. Klik door naar alles uit die jaren.
+    </p>
+
+    <ol class="tijdlijn">
+      {perioden.map((p, i) => (
+        <>
+        {i === mijlpaalVoor && jubileum && (
+          <li class="tijdvak tijdvak--mijlpaal">
+            <p class="tijdvak__jaar">1770</p>
+            <div>
+              <h2>Hoonhorst ontstaat</h2>
+              <p>In 2020 vierde het dorp zijn 250-jarig bestaan, in 2025 het 255-jarig. <a href={url(`item/${jubileum.id}/`)}>Bekijk de film van het jubileum</a>.</p>
+            </div>
+          </li>
+        )}
+        <li class="tijdvak" id={`jaren-${p.sleutel}`}>
+          <p class="tijdvak__jaar">{p.sleutel}<span>–{Number(p.sleutel) + 9}</span></p>
+          <div>
+            <p class="tijdvak__samenvatting">{[
+              p.aantalItems && meervoud(p.aantalItems, 'item', 'items'),
+              p.gebouwen.length && meervoud(p.gebouwen.length, 'gebouw gebouwd', 'gebouwen gebouwd'),
+              p.aantalKoppen && meervoud(p.aantalKoppen, 'krantenbericht', 'krantenberichten'),
+              dalfser.get(p.sleutel) && `genoemd in ${dalfser.get(p.sleutel)} edities van de Dalfser Courant`,
+            ].filter(Boolean).join(', ')}</p>
+
+            {p.gebouwen.length > 0 && (
+              <p class="tijdvak__regel">Gebouwd: {p.gebouwen.map((g, i) => <>{i > 0 && ', '}<a href={url('gebouwen/')}>{g.naam.split(/,| ook:/)[0]}</a> ({g.bouwjaar})</>)}</p>
+            )}
+            {p.films.length > 0 && (
+              <ul class="tijdvak__films">
+                {p.films.map((f) => <li><a href={url(`item/${f.id}/`)}>{f.mediatype === 'audio' ? 'Luister' : 'Film'}: {f.titel}</a> <small>{jaarTekst(f)}</small></li>)}
+              </ul>
+            )}
+            {p.fotos.length > 0 && (
+              <ul class="tijdvak__fotos">
+                {p.fotos.slice(0, 5).map((f) => (
+                  <li><a href={url(`item/${f.id}/`)}><img src={url(f.thumbnail!)} alt={`${f.titel}, ${jaarTekst(f)}`} loading="lazy" decoding="async" width="160" height="120" /></a></li>
+                ))}
+              </ul>
+            )}
+            {p.koppen.length > 0 && (
+              <ul class="tijdvak__koppen">
+                {p.koppen.slice(0, 3).map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.kop}</a> <small>{k.krant}, {k.datum.slice(0, 4)}</small></li>)}
+              </ul>
+            )}
+            <p class="tijdvak__links">
+              {p.aantalItems > 0 && <a href={filterLink(p.sleutel)}>Alles uit de jaren {p.sleutel} in de galerij</a>}
+              {p.aantalKoppen > 3 && <a href={url(`kranten/#jaren-${p.sleutel}`)}>Alle {p.aantalKoppen} krantenberichten</a>}
+            </p>
+          </div>
+        </li>
+        </>
+      ))}
+    </ol>
+  </div>
+</Basis>

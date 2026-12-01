@@ -79,6 +79,25 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 }
 .menu a:hover { background: var(--nacht-3); color: var(--tekst); }
 .menu a[aria-current='page'] { background: var(--tekst); color: var(--nacht); }
+.menuknop {
+  display: inline-flex; align-items: center; gap: 0.6rem; min-height: 44px; padding: 0.4rem 0.9rem;
+  border: 1px solid var(--lijn); border-radius: 999px; background: none; color: var(--tekst);
+  font-family: var(--font-kop); font-weight: 600; font-size: 1rem; cursor: pointer;
+}
+.menuknop[hidden] { display: none; }
+.menuknop__streepjes, .menuknop__streepjes::before, .menuknop__streepjes::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; }
+.menuknop__streepjes::before, .menuknop__streepjes::after { content: ''; position: absolute; left: 0; }
+.menuknop__streepjes::before { top: -6px; }
+.menuknop__streepjes::after { top: 6px; }
+.kop[data-menu='open'] .menuknop__streepjes { background: transparent; }
+.kop[data-menu='open'] .menuknop__streepjes::before { top: 0; transform: rotate(45deg); }
+.kop[data-menu='open'] .menuknop__streepjes::after { top: 0; transform: rotate(-45deg); }
+@media (max-width: 760px) {
+  .kop nav { flex-basis: 100%; }
+  .kop[data-menu='dicht'] nav { display: none; }
+  .kop .menu { flex-direction: column; gap: 0.15rem; }
+  .kop .menu a { display: block; border-radius: 8px; }
+}
 
 /* ---------- Hero: de dorpsmuur ---------- */
 .muur {
@@ -341,7 +360,7 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 @media (max-width: 640px) { .staaf__jaar { font-size: 0.7rem; writing-mode: vertical-rl; bottom: -2.6rem; } .grafiek .staven { margin-bottom: 2.8rem; } }
 .krantzoek { display: grid; gap: 0.3rem; font-family: var(--font-kop); color: var(--tekst-2); max-width: 26rem; }
 .krantzoek input { min-height: 44px; padding: 0.4rem 0.7rem; border-radius: 8px; border: 1px solid var(--lijn); background: var(--nacht-2); color: var(--tekst); font: inherit; }
-.decennium h2 small { font-family: var(--font-tekst); font-weight: 400; font-size: 1rem; color: var(--tekst-2); margin-left: 0.5rem; }
+.krantvak h2 small { font-family: var(--font-tekst); font-weight: 400; font-size: 1rem; color: var(--tekst-2); margin-left: 0.5rem; }
 .krantenlijst { list-style: none; padding: 0; margin: 0; columns: 2 26rem; column-gap: 2.5rem; }
 .krantenlijst li { break-inside: avoid; padding: 0.45rem 0; border-bottom: 1px solid var(--nacht-3); display: grid; max-width: none; }
 .krantenlijst li[hidden] { display: none; }
@@ -350,3 +369,67 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .krantenlijst span { font-size: 0.88rem; color: var(--tekst-2); }
 .bronregel { margin-top: 2rem; font-size: 0.9rem; color: var(--tekst-2); }
 .knop[hidden] { display: none; }
+
+/* ---------- Gebouwen ---------- */
+.gebouwen { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
+.pagina .gebouwen > li { max-width: none; }
+.gebouw { display: grid; grid-template-columns: minmax(14rem, 22rem) 1fr; gap: 1rem 2rem; padding: 1.2rem; border: 1px solid var(--lijn); border-radius: 10px; background: var(--nacht-2); }
+.gebouw h2 { margin: 0.1rem 0 0.2rem; font-size: var(--maat-2); }
+.gebouw__jaar { margin: 0; font-family: var(--font-kop); font-weight: 800; font-size: var(--maat-3); color: var(--vlag-zacht); line-height: 1; }
+.gebouw__meta { margin: 0; color: var(--tekst-2); }
+.gebouw__links { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0.6rem 0 0; font-family: var(--font-kop); }
+.gebouw__links a { color: var(--vlag-zacht); }
+.gebouw__fotos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 6px; align-content: start; }
+.gebouw__fotos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+.gebouw__fotos a:focus-visible img { outline: 3px solid var(--vlag-zacht); outline-offset: 2px; }
+.gebouw__meer a { display: grid; place-items: center; aspect-ratio: 4 / 3; border: 1px solid var(--lijn); border-radius: 4px; color: var(--tekst); font-family: var(--font-kop); text-decoration: none; }
+.gebouw__geen { margin: 0; color: var(--tekst-2); align-self: center; }
+@media (max-width: 720px) { .gebouw { grid-template-columns: 1fr; } }
+
+/* ---------- Tijdlijn ---------- */
+.tijdlijn { list-style: none; padding: 0; margin: 2rem 0; position: relative; }
+.tijdlijn::before { content: ''; position: absolute; left: 7.4rem; top: 0.5rem; bottom: 0; width: 2px; background: var(--lijn); }
+.pagina .tijdlijn > li { max-width: none; }
+.tijdvak { display: grid; grid-template-columns: 6.6rem 1fr; gap: 1.6rem; padding: 0 0 2.4rem; position: relative; }
+.tijdvak::before { content: ''; position: absolute; left: calc(7.4rem - 6px); top: 0.55rem; width: 14px; height: 14px; border-radius: 50%; background: var(--nacht); border: 3px solid var(--vlag); }
+.tijdvak > div { padding-left: 1.2rem; }
+.tijdvak__jaar { margin: 0; text-align: right; font-family: var(--font-kop); font-weight: 900; font-size: var(--maat-3); line-height: 1; color: var(--tekst); font-stretch: 80%; }
+.tijdvak__jaar span { display: block; font-size: 0.9rem; font-weight: 500; color: var(--tekst-2); margin-top: 0.2rem; }
+.tijdvak--mijlpaal .tijdvak__jaar { color: var(--vlag-zacht); }
+.tijdvak--mijlpaal::before { background: var(--groen); border-color: var(--groen); }
+.tijdvak h2 { margin: 0 0 0.3rem; font-size: var(--maat-2); }
+.tijdvak__samenvatting { margin: 0.1rem 0 0.6rem; font-family: var(--font-kop); color: var(--tekst-2); }
+.tijdvak__regel { margin: 0 0 0.6rem; }
+.tijdvak a { color: var(--vlag-zacht); }
+.tijdvak__films, .tijdvak__koppen { list-style: none; padding: 0; margin: 0 0 0.7rem; display: grid; gap: 0.25rem; }
+.tijdvak__films a { font-family: var(--font-kop); font-weight: 600; }
+.tijdvak small { color: var(--tekst-2); }
+.tijdvak__fotos { list-style: none; padding: 0; margin: 0 0 0.7rem; display: grid; grid-template-columns: repeat(5, minmax(0, 9rem)); gap: 6px; }
+.tijdvak__fotos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+.tijdvak__links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin: 0; font-family: var(--font-kop); }
+@media (max-width: 640px) {
+  .tijdlijn::before { left: 0.45rem; }
+  .tijdvak { grid-template-columns: 1fr; gap: 0.4rem; padding-left: 1.6rem; }
+  .tijdvak::before { left: 0; }
+  .tijdvak__jaar { text-align: left; }
+  .tijdvak__jaar span { display: inline; margin-left: 0.2rem; }
+  .tijdvak > div { padding-left: 0; }
+  .tijdvak__fotos { grid-template-columns: repeat(3, 1fr); }
+}
+.dalfser { margin: -0.3rem 0 0.8rem; color: var(--tekst-2); font-size: var(--maat-0); }
+.dalfser a { color: var(--vlag-zacht); margin-left: 0.3rem; }
+
+/* Filters op mobiel inklapbaar */
+.filterpaneel { display: grid; gap: 1rem; }
+.filterknop {
+  justify-self: start; min-height: 44px; padding: 0.4rem 1rem; border-radius: 8px; border: 1px solid var(--lijn);
+  background: var(--nacht); color: var(--tekst); font-family: var(--font-kop); font-weight: 600; font-size: 1rem; cursor: pointer;
+}
+.filterknop[hidden] { display: none; }
+.filterknop span { color: var(--vlag-zacht); font-weight: 500; }
+@media (max-width: 720px) {
+  .filters[data-filters='dicht'] .tijdbalk,
+  .filters[data-filters='dicht'] .keuzes > label:not(.keuzes__zoek) { display: none; }
+  .filters { gap: 0.75rem; }
+  .keuzes__zoek { flex-basis: 100%; }
+}

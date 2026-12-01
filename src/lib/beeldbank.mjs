@@ -74,3 +74,22 @@ export function licentieVanBbd(gebruikslicentie, toestemming) {
 export function jsonVoorScript(data) {
   return JSON.stringify(data).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 }
+
+const MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+
+/** Eén editie van de Dalfser Courant: datum, editie en de inhoudsregels die over Hoonhorst gaan. */
+export function parseKrantEditie(html) {
+  const veld = (naam) => {
+    const m = html.match(new RegExp(`${naam}[^<]*</th>\\s*<th[^>]*>[^<]*</th>\\s*<td[^>]*>([\\s\\S]*?)</td>`, 'i'));
+    return m ? ontsnap(m[1].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() : '';
+  };
+  const ruw = veld('Datum van dit blad');
+  const d = ruw.match(/(\d{1,2})\s+([a-z]+)\s+(\d{4})/i);
+  const maand = d ? MAANDEN.indexOf(d[2].toLowerCase()) + 1 : 0;
+  const datum = d && maand ? `${d[3]}-${String(maand).padStart(2, '0')}-${d[1].padStart(2, '0')}` : (ruw.match(/\d{4}/)?.[0] ?? '');
+  const tekst = ontsnap(html.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '));
+  const regels = [...new Set(tekst.split('\n')
+    .map((r) => r.replace(/\s+/g, ' ').trim().match(/^\d+\.\s+(.+)$/)?.[1])
+    .filter((r) => r && /hoonhorst|hogenhorst/i.test(r)))];
+  return { datum, editie: veld("Editie/pagina's"), regels };
+}

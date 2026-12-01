@@ -1,0 +1,47 @@
+---
+import Basis from '../layouts/Basis.astro';
+import { alleItems, url, kaartUrl, jaarTekst } from '../lib/items';
+import { hoortBijGebouw } from '../lib/gebouwen.mjs';
+import register from '../data/gebouwen.json';
+
+const items = await alleItems();
+const gebouwen = register.gebouwen.map((g) => ({
+  ...g,
+  fotos: items.filter((i) => i.route !== 'linken' && hoortBijGebouw(g, i)),
+}));
+---
+<Basis titel="Oude gebouwen" beschrijving={`${gebouwen.length} historische boerderijen en huizen rond Hoonhorst, met bouwjaar en foto's.`}>
+  <div class="pagina pagina--breed">
+    <h1>Oude boerderijen en huizen</h1>
+    <p class="inleiding">
+      {gebouwen.length} gebouwen rond Hoonhorst uit het gebouwenregister van de Historische Kring Dalfsen, van oud naar
+      nieuw. Bij elk gebouw staan de foto's uit deze galerij die erbij horen.
+    </p>
+    <ol class="gebouwen">
+      {gebouwen.map((g) => (
+        <li class="gebouw">
+          <div class="gebouw__kop">
+            <p class="gebouw__jaar">{g.bouwjaar ?? 'Bouwjaar onbekend'}</p>
+            <h2>{g.naam.replace(/\s+ook:\s+/, ', ook ')}</h2>
+            <p class="gebouw__meta">{[g.soort, g.adres].filter(Boolean).join(', ')}</p>
+            <p class="gebouw__links">
+              <a href={g.bron_url} target="_blank" rel="noopener">In het gebouwenregister</a>
+              {g.punt && <a href={kaartUrl(g.punt as [number, number])} target="_blank" rel="noopener">Op de kaart</a>}
+            </p>
+          </div>
+          {g.fotos.length > 0 ? (
+            <ul class="gebouw__fotos">
+              {g.fotos.slice(0, 6).map((f) => (
+                <li><a href={url(`item/${f.id}/`)}>
+                  {f.thumbnail ? <img src={url(f.thumbnail)} alt={`${f.titel}, ${jaarTekst(f)}`} loading="lazy" decoding="async" width="160" height="120" /> : <span>{f.titel}</span>}
+                </a></li>
+              ))}
+              {g.fotos.length > 6 && <li class="gebouw__meer"><a href={url(`?q=${encodeURIComponent(g.adres)}`)}>+{g.fotos.length - 6} meer</a></li>}
+            </ul>
+          ) : <p class="gebouw__geen">Nog geen foto's van dit gebouw in de galerij.</p>}
+        </li>
+      ))}
+    </ol>
+    <p class="bronregel">Gegevens: gebouwenregister van de Beeldbank Dalfsen (Historische Kring Dalfsen), opgehaald op {register.opgehaald}. Locaties via PDOK.</p>
+  </div>
+</Basis>

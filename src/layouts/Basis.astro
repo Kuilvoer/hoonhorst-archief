@@ -29,16 +29,32 @@ const actief = (p: string) => (pad === url(p) ? 'page' : undefined);
         <span class="woordmerk__naam">Hoonhorst</span>
         <span class="woordmerk__sub">archief</span>
       </a>
+      <button class="menuknop" type="button" aria-expanded="true" aria-controls="hoofdmenu" hidden>
+        <span aria-hidden="true" class="menuknop__streepjes"></span>Menu
+      </button>
       <nav aria-label="Hoofdmenu">
-        <ul class="menu">
+        <ul class="menu" id="hoofdmenu">
           <li><a href={url()} aria-current={actief('')}>Galerij</a></li>
+          <li><a href={url('tijdlijn/')} aria-current={actief('tijdlijn/')}>Tijdlijn</a></li>
           <li><a href={url('personen/')} aria-current={actief('personen/')}>Personen</a></li>
+          <li><a href={url('gebouwen/')} aria-current={actief('gebouwen/')}>Gebouwen</a></li>
           <li><a href={url('kranten/')} aria-current={actief('kranten/')}>In de krant</a></li>
           <li><a href={url('bronnen/')} aria-current={actief('bronnen/')}>Bronnen</a></li>
           <li><a href={url('over/')} aria-current={actief('over/')}>Over &amp; rechten</a></li>
         </ul>
       </nav>
     </header>
+    <script>
+      // Op smalle schermen het menu inklappen; zonder JavaScript blijft het gewoon zichtbaar.
+      const kop = document.querySelector<HTMLElement>('.kop')!;
+      const knop = kop.querySelector<HTMLButtonElement>('.menuknop')!;
+      const smal = matchMedia('(max-width: 760px)');
+      const zet = (open: boolean) => { kop.dataset.menu = open ? 'open' : 'dicht'; knop.setAttribute('aria-expanded', String(open)); };
+      const pas = () => { knop.hidden = !smal.matches; zet(!smal.matches); };
+      knop.addEventListener('click', () => zet(kop.dataset.menu !== 'open'));
+      smal.addEventListener('change', pas);
+      pas();
+    </script>
     <main id="inhoud" tabindex="-1">
       <slot />
     </main>
