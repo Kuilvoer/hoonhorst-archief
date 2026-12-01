@@ -24,6 +24,11 @@ const golf = Array.from({ length: 28 }, (_, i) => 20 + Math.round(Math.abs(Math.
   data-thema={item.thema.join(' ')}
   data-plaats={item.plaats.join('|')}
   data-periode={item.periode}
+  data-decennium={item.decennium}
+  data-personen={item.personen.join('|')}
+  data-jaar={item.jaar ?? ''}
+  data-volgorde={index}
+  data-titel={item.titel.toLowerCase()}
   data-straat={item.straat ?? ''}
   data-zoek={`${item.titel} ${item.beschrijving} ${item.maker} ${item.bron} ${item.adres ?? ''} ${item.rubriek ?? ''} ${item.jaar ?? ''}`.toLowerCase()}
 >

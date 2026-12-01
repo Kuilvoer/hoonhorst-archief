@@ -1,5 +1,6 @@
 // Leidt thema's, plaatsen en periode af uit titel, beschrijving en categorieën.
 // Handmatig opgegeven thema's/plaatsen gaan altijd voor.
+import { namenUit } from './namen.mjs';
 
 export const THEMAS = {
   molen: 'Molen De Fakkert',
@@ -96,7 +97,14 @@ export function classificeer(item) {
   const buurt = { 'De Marshoek': 'Marshoek', Milligen: 'Millingen' }[item.buurtschap] ?? item.buurtschap;
   if (buurt && PLAATSEN.includes(buurt)) plaats = [buurt, ...plaats.filter((p) => p !== buurt && p !== 'Hoonhorst')];
   if (!plaats.length) plaats = ['Hoonhorst'];
-  return { ...item, titel: titelMetAdres(item.titel, item.adres), straat: straatVan(item.adres), beschrijving: schoonBeschrijving(item.beschrijving), thema: thema.length ? thema : ['dorp'], plaats, periode: periodeVan(item.jaar) };
+  return { ...item, titel: titelMetAdres(item.titel, item.adres), straat: straatVan(item.adres), beschrijving: schoonBeschrijving(item.beschrijving), thema: thema.length ? thema : ['dorp'], plaats, periode: periodeVan(item.jaar),
+    decennium: decenniumVan(item.jaar), personen: item.personen ?? namenUit(`${item.titel}. ${item.beschrijving ?? ''}`) };
+}
+
+/** Decennium voor de tijdbalk: '1960', 'voor-1900' (weinig materiaal, één staaf) of 'onbekend'. */
+export function decenniumVan(jaar) {
+  if (jaar == null) return 'onbekend';
+  return jaar < 1900 ? 'voor-1900' : String(Math.floor(jaar / 10) * 10);
 }
 
 /** Maakt Commons-standaardteksten leesbaar in het Nederlands. */

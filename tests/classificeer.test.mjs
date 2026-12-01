@@ -73,3 +73,14 @@ describe('review-fixes classificatie', () => {
     expect(classificeer({ titel: 'Bevrijding 1945' }).thema).toContain('oorlog');
   });
 });
+
+describe('decennium en personen', () => {
+  it('rekent het decennium uit', () => {
+    expect(classificeer({ titel: 'x', jaar: 1967 }).decennium).toBe('1960');
+    expect(classificeer({ titel: 'x', jaar: null }).decennium).toBe('onbekend');
+    expect(classificeer({ titel: 'x', jaar: 1832 }).decennium).toBe('voor-1900');
+  });
+  it('neemt herkende namen over', () => {
+    expect(classificeer({ titel: 'Judith van der Kamp', beschrijving: 'Tafeltennis' }).personen).toEqual(['Judith van der Kamp']);
+  });
+});

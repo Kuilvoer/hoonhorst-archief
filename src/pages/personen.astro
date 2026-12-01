@@ -1,0 +1,68 @@
+---
+import Basis from '../layouts/Basis.astro';
+import { alleItems, url } from '../lib/items';
+import { sorteerNaam, letterVan } from '../lib/namen.mjs';
+
+const items = await alleItems();
+const perNaam = new Map<string, typeof items>();
+for (const i of items) for (const p of i.personen as string[]) perNaam.set(p, [...(perNaam.get(p) ?? []), i]);
+const namen = [...perNaam.keys()].sort((a, b) => sorteerNaam(a).localeCompare(sorteerNaam(b), 'nl'));
+const perLetter = new Map<string, string[]>();
+for (const n of namen) { const l = letterVan(n); perLetter.set(l, [...(perLetter.get(l) ?? []), n]); }
+const jaren = (lijst: typeof items) => {
+  const j = lijst.map((i) => i.jaar).filter((x): x is number => x != null).sort((a, b) => a - b);
+  return !j.length ? '' : j[0] === j.at(-1) ? String(j[0]) : `${j[0]}–${j.at(-1)}`;
+};
+---
+<Basis titel="Personen" beschrijving={`${namen.length} namen van mensen die voorkomen op foto's en in films over Hoonhorst.`}>
+  <div class="pagina pagina--breed">
+    <h1>Wie staat erop?</h1>
+    <p class="inleiding">
+      {namen.length} namen uit de beschrijvingen van foto's en films, op achternaam. Klik op een naam om alles te zien
+      waarin die persoon genoemd wordt.
+    </p>
+    <p class="bronregel">
+      De namen zijn automatisch uit de beschrijvingen van de bronnen gehaald, vooral van de Beeldbank Dalfsen. Er kan dus
+      een naam verkeerd gelezen of gemist zijn. Wil je dat je eigen naam of die van een familielid hier niet meer staat?{' '}
+      <a href={url('over/#verwijderen')}>Laat het weten</a>, dan halen we die weg.
+    </p>
+
+    <label class="krantzoek">Zoek een naam
+      <input type="search" id="naamzoek" placeholder="bijv. Goos, Smook, pastoor" autocomplete="off" />
+    </label>
+
+    <nav class="letters" aria-label="Naar letter">
+      {[...perLetter.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
+    </nav>
+
+    {[...perLetter].map(([letter, lijst]) => (
+      <section class="letterblok" id={`letter-${letter}`}>
+        <h2>{letter}</h2>
+        <ul class="namenlijst">
+          {lijst.map((naam) => {
+            const its = perNaam.get(naam)!;
+            const beeld = its.find((i) => i.route === 'hosten' && i.thumbnail);
+            return (
+              <li data-naam={naam.toLowerCase()}>
+                <a href={url(`?persoon=${encodeURIComponent(naam)}`)}>
+                  {beeld ? <img src={url(beeld.thumbnail!)} alt="" width="56" height="56" loading="lazy" decoding="async" /> : <span class="namenlijst__leeg" aria-hidden="true"></span>}
+                  <span><strong>{naam}</strong>
+                    <small>{its.length} {its.length === 1 ? 'item' : 'items'}{jaren(its) && `, ${jaren(its)}`}</small></span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <script>
+    const veld = document.getElementById('naamzoek') as HTMLInputElement;
+    const regels = [...document.querySelectorAll<HTMLLIElement>('.namenlijst li')];
+    veld.addEventListener('input', () => {
+      const q = veld.value.trim().toLowerCase();
+      for (const r of regels) r.hidden = !!q && !r.dataset.naam!.includes(q);
+      document.querySelectorAll<HTMLElement>('.letterblok').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
+    });
+  </script>
+</Basis>

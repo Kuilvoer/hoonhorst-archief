@@ -32,6 +32,7 @@ const actief = (p: string) => (pad === url(p) ? 'page' : undefined);
       <nav aria-label="Hoofdmenu">
         <ul class="menu">
           <li><a href={url()} aria-current={actief('')}>Galerij</a></li>
+          <li><a href={url('personen/')} aria-current={actief('personen/')}>Personen</a></li>
           <li><a href={url('kranten/')} aria-current={actief('kranten/')}>In de krant</a></li>
           <li><a href={url('bronnen/')} aria-current={actief('bronnen/')}>Bronnen</a></li>
           <li><a href={url('over/')} aria-current={actief('over/')}>Over &amp; rechten</a></li>

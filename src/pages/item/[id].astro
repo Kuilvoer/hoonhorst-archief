@@ -35,6 +35,7 @@ const licentie = item.licentie_tekst || LICENTIE_LABEL[item.licentie];
         <dt>Thema</dt><dd>{item.thema.map((t) => THEMAS[t]).join(', ')}</dd>
         {item.adres && <><dt>Adres</dt><dd>{item.adres.replace(/\s*&\s*/g, ' en ')}</dd></>}
         <dt>Plaats</dt><dd>{item.plaats.join(', ')}</dd>
+        {item.personen.length > 0 && <><dt>Personen</dt><dd class="namen">{item.personen.map((p, i) => <>{i > 0 && ', '}<a href={url(`?persoon=${encodeURIComponent(p)}`)}>{p}</a></>)}</dd></>}
         {item.fotonummer && <><dt>Fotonummer</dt><dd>{item.fotonummer}</dd></>}
       </dl>
       <p class="knoppen" style="margin-top:1.2rem">

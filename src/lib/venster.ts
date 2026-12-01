@@ -20,6 +20,7 @@ export function vensterData(items: Item[]) {
     adres: [i.adres?.replace(/\s*&\s*/g, ' en '), i.buurtschap].filter(Boolean).join(', '),
     thema: i.thema.map((t: string) => (THEMAS as Record<string, string>)[t]).join(', '),
     plaats: i.plaats.join(', '),
+    personen: i.personen,
     detail: url(`item/${i.id}/`),
     kaart: kaartUrl(i.coordinaten),
     kaart_tekst: i.locatie_bij_benadering ? `${i.straat} op de kaart` : 'Bekijk op de kaart',

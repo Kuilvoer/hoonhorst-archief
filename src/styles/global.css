@@ -1,15 +1,15 @@
-/* Hoonhorst Archief – kleuren uit het Sallandse landschap: veen, luiken, rogge. */
+/* Hoonhorst Archief – kleuren van de dorpsvlag: hemelsblauw, groen en wit, op nachtblauw. */
 :root {
-  --veen: #111813;
-  --veen-2: #19221c;
-  --veen-3: #222d26;
-  --lijn: #34433a;
-  --tekst: #eceee6;
-  --tekst-2: #b0bbb2;
-  --rogge: #e3b94f;
-  --rogge-zacht: #f0d58e;
-  --luik: #2c5a43;
-  --luik-licht: #3f7a5d;
+  --nacht: #0b1622;
+  --nacht-2: #122131;
+  --nacht-3: #1a2c40;
+  --lijn: #2b4058;
+  --tekst: #edf2f7;
+  --tekst-2: #a9b8c8;
+  --vlag: #0093dd;        /* vlagblauw: knoppen, actieve keuzes (donkere tekst erop, 5.4:1) */
+  --vlag-zacht: #5cbcf0;  /* links en hover op donker */
+  --groen: #009240;       /* vlaggroen: alleen kleine accenten */
+  --groen-licht: #2fbf6a;
   --kadaster: #d79a92;
 
   --font-tekst: 'Literata', Georgia, serif;
@@ -32,7 +32,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--veen);
+  background: var(--nacht);
   color: var(--tekst);
   font-family: var(--font-tekst);
   font-size: var(--maat-1);
@@ -42,11 +42,11 @@ body {
 
 img { display: block; max-width: 100%; height: auto; }
 
-a { color: var(--rogge-zacht); text-underline-offset: 0.18em; }
-a:hover { color: var(--rogge); }
+a { color: var(--vlag-zacht); text-underline-offset: 0.18em; }
+a:hover { color: var(--vlag); }
 
 :focus-visible {
-  outline: 3px solid var(--rogge);
+  outline: 3px solid var(--vlag);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -55,7 +55,7 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 
 .skiplink {
   position: absolute; left: 1rem; top: -4rem; z-index: 100;
-  background: var(--rogge); color: var(--veen); padding: 0.6rem 1rem; font-family: var(--font-kop); font-weight: 700;
+  background: var(--vlag); color: var(--nacht); padding: 0.6rem 1rem; font-family: var(--font-kop); font-weight: 700;
 }
 .skiplink:focus { top: 1rem; }
 
@@ -71,14 +71,14 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 }
 .woordmerk { display: inline-flex; align-items: baseline; gap: 0.4rem; text-decoration: none; color: var(--tekst); }
 .woordmerk__naam { font-family: var(--font-kop); font-weight: 900; font-stretch: 75%; font-size: 1.6rem; letter-spacing: -0.01em; }
-.woordmerk__sub { font-style: italic; color: var(--rogge); font-size: 1.05rem; }
+.woordmerk__sub { font-style: italic; color: var(--vlag); font-size: 1.05rem; }
 .menu { display: flex; gap: 0.25rem; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
 .menu a {
   display: inline-block; padding: 0.55rem 0.85rem; min-height: 44px;
   font-family: var(--font-kop); font-weight: 600; font-size: 1rem; color: var(--tekst); text-decoration: none; border-radius: 999px;
 }
-.menu a:hover { background: var(--veen-3); color: var(--tekst); }
-.menu a[aria-current='page'] { background: var(--tekst); color: var(--veen); }
+.menu a:hover { background: var(--nacht-3); color: var(--tekst); }
+.menu a[aria-current='page'] { background: var(--tekst); color: var(--nacht); }
 
 /* ---------- Hero: de dorpsmuur ---------- */
 .muur {
@@ -98,14 +98,14 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 .muur::before {
   content: ''; position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(180deg, rgb(17 24 19 / 0.25) 0%, rgb(17 24 19 / 0.55) 45%, var(--veen) 96%);
+    linear-gradient(180deg, rgb(17 24 19 / 0.25) 0%, rgb(17 24 19 / 0.55) 45%, var(--nacht) 96%);
 }
 .muur__tekst { padding: 0 var(--ruimte) clamp(2rem, 6vw, 4.5rem); max-width: 1400px; }
 .muur h1 {
   font-size: var(--maat-5); font-weight: 900; font-stretch: 62%; letter-spacing: -0.02em; line-height: 0.86; margin: 0 0 1.25rem;
   text-shadow: 0 2px 30px rgb(0 0 0 / 0.45);
 }
-.muur h1 span { display: block; font-family: var(--font-tekst); font-style: italic; font-weight: 400; font-stretch: 100%; font-size: 0.32em; letter-spacing: 0; line-height: 1.1; color: var(--rogge-zacht); margin-top: 0.3em; }
+.muur h1 span { display: block; font-family: var(--font-tekst); font-style: italic; font-weight: 400; font-stretch: 100%; font-size: 0.32em; letter-spacing: 0; line-height: 1.1; color: var(--vlag-zacht); margin-top: 0.3em; }
 .muur p { max-width: 38rem; font-size: var(--maat-2); line-height: 1.5; margin: 0; text-shadow: 0 1px 12px rgb(0 0 0 / 0.6); }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -115,16 +115,15 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 
 /* ---------- Filters ---------- */
 .filters {
-  position: sticky; top: 0; z-index: 20;
-  background: rgb(17 24 19 / 0.94);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--lijn);
-  padding: 0.75rem var(--ruimte);
+  display: grid; gap: 1rem;
+  background: var(--nacht-2);
+  border-block: 1px solid var(--lijn);
+  padding: 1.1rem var(--ruimte) 0.9rem;
 }
-.filters__rij { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
-.soorten { display: flex; flex-wrap: wrap; gap: 0.4rem; border: 0; margin: 0; padding: 0; }
-.soorten legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-.soort input { position: absolute; opacity: 0; pointer-events: none; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.sr, .soorten legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.soorten { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.soort input, .decennium input { position: absolute; opacity: 0; pointer-events: none; }
 .soort span {
   display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0.45rem 0.9rem;
   border: 1px solid var(--lijn); border-radius: 999px; cursor: pointer;
@@ -132,23 +131,69 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 .soort span small { font-weight: 500; color: var(--tekst-2); font-size: 0.85em; }
-.soort input:checked + span { background: var(--rogge); border-color: var(--rogge); color: var(--veen); }
-.soort input:checked + span small { color: var(--veen); }
-.soort input:focus-visible + span { outline: 3px solid var(--rogge); outline-offset: 2px; }
+.soort input:checked + span { background: var(--vlag); border-color: var(--vlag); color: var(--nacht); }
+.soort input:checked + span small { color: var(--nacht); }
+.soort input:focus-visible + span { outline: 3px solid var(--vlag-zacht); outline-offset: 2px; }
 .soort span:hover { border-color: var(--tekst-2); }
+.soort.is-leeg span { opacity: 0.45; }
 
-.keuzes { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-left: auto; }
+/* Tijdbalk: een staafje per decennium */
+.tijdbalk legend { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); margin-bottom: 0.35rem; padding: 0; }
+.tijdbalk__uitleg { font-weight: 400; opacity: 0.8; }
+.tijdbalk__staven { display: flex; align-items: stretch; gap: 3px; overflow-x: auto; padding-bottom: 0.2rem; scrollbar-width: thin; }
+.decennium {
+  flex: 1 0 3rem; display: grid; grid-template-rows: 1fr auto auto; justify-items: center; gap: 0.15rem;
+  min-height: 92px; padding: 0.3rem 0.15rem 0.25rem; border-radius: 6px; cursor: pointer;
+  font-family: var(--font-kop); color: var(--tekst-2); position: relative;
+}
+.decennium:hover { background: var(--nacht-3); }
+.decennium__staaf { align-self: end; width: 70%; height: var(--h); min-height: 0; background: #2f6f9a; border-radius: 3px 3px 0 0; transition: background-color 0.15s; }
+.decennium__tekst { font-size: 0.78rem; line-height: 1; }
+.decennium__tekst b { font-weight: 800; color: var(--tekst); font-size: 0.95rem; }
+.decennium small { font-size: 0.72rem; line-height: 1; }
+.decennium input:checked ~ .decennium__staaf { background: var(--vlag); }
+.decennium:has(input:checked) { background: var(--nacht-3); box-shadow: inset 0 -3px 0 var(--vlag); color: var(--tekst); }
+.decennium:has(input:focus-visible) { outline: 3px solid var(--vlag-zacht); outline-offset: 1px; }
+.decennium.is-leeg { opacity: 0.4; }
+.decennium--alles, .decennium--onbekend { grid-template-rows: 1fr auto; align-content: end; flex: 0 0 auto; padding-inline: 0.6rem; border: 1px solid var(--lijn); }
+.decennium--alles .decennium__tekst, .decennium--onbekend .decennium__tekst { font-size: 0.85rem; font-weight: 700; color: var(--tekst); }
+
+.keuzes { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; }
 .keuzes label { font-family: var(--font-kop); font-size: 0.9rem; color: var(--tekst-2); display: grid; gap: 0.15rem; }
 .keuzes select, .keuzes input[type='search'] {
   min-height: 44px; padding: 0.4rem 0.7rem; border-radius: 8px; border: 1px solid var(--lijn);
-  background: var(--veen-2); color: var(--tekst); font: inherit; font-family: var(--font-kop); font-size: 1rem;
+  background: var(--nacht); color: var(--tekst); font: inherit; font-family: var(--font-kop); font-size: 1rem; max-width: 100%;
 }
-.keuzes input[type='search'] { width: min(16rem, 60vw); }
+.keuzes__zoek { flex: 1 1 14rem; }
+.keuzes__zoek input[type='search'] { width: 100%; }
+.filters__onder { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
 .wis {
-  min-height: 44px; padding: 0.4rem 0.9rem; border-radius: 8px; border: 1px solid transparent; background: none;
-  color: var(--rogge-zacht); font-family: var(--font-kop); font-size: 1rem; cursor: pointer; text-decoration: underline; align-self: end;
+  min-height: 44px; padding: 0.4rem 0.2rem; border: 0; background: none; margin-left: auto;
+  color: var(--vlag-zacht); font-family: var(--font-kop); font-size: 1rem; cursor: pointer; text-decoration: underline;
 }
-.teller { margin: 0.5rem 0 0; font-size: var(--maat-0); color: var(--tekst-2); }
+.teller { margin: 0; font-size: var(--maat-0); color: var(--tekst-2); }
+.persoonchip[hidden] { display: none; }
+.persoonchip {
+  margin: 0; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.3rem 0.2rem 0.8rem;
+  border-radius: 999px; background: var(--vlag); color: var(--nacht); font-family: var(--font-kop); font-size: 0.95rem;
+}
+.persoonchip button { border: 0; background: none; color: inherit; font-size: 1.3rem; min-width: 36px; min-height: 36px; cursor: pointer; border-radius: 999px; }
+.persoonchip button:hover { background: rgb(0 0 0 / 0.12); }
+.namen a, .naamknop { color: var(--vlag-zacht); }
+.naamknop { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Personen ---------- */
+.pagina--breed { max-width: 90rem; }
+.letters { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1.2rem 0; }
+.letters a { min-width: 44px; min-height: 44px; display: grid; place-items: center; border: 1px solid var(--lijn); border-radius: 8px; color: var(--tekst); text-decoration: none; font-family: var(--font-kop); font-weight: 700; }
+.letters a:hover { border-color: var(--vlag); color: var(--vlag-zacht); }
+.namenlijst { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.4rem; }
+.pagina .namenlijst li { max-width: none; }
+.namenlijst a { display: flex; align-items: center; gap: 0.75rem; padding: 0.4rem; border-radius: 8px; color: var(--tekst); text-decoration: none; }
+.namenlijst a:hover { background: var(--nacht-2); }
+.namenlijst img, .namenlijst__leeg { width: 56px; height: 56px; object-fit: cover; border-radius: 6px; flex: none; background: var(--nacht-3); }
+.namenlijst strong { display: block; font-family: var(--font-kop); }
+.namenlijst small { color: var(--tekst-2); }
 
 /* ---------- Galerij: rechtgetrokken rijen ---------- */
 .galerij { padding: var(--ruimte); }
@@ -157,13 +202,13 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 .tegel {
   position: relative; flex-grow: calc(var(--r) * 100); flex-basis: calc(var(--r) * var(--rij));
   aspect-ratio: var(--r); min-width: 0; max-width: 100%;
-  background: var(--veen-2); overflow: hidden; border-radius: 3px;
+  background: var(--nacht-2); overflow: hidden; border-radius: 3px;
 }
 .tegel[hidden] { display: none; }
 .tegel > button, .tegel > a.tegel__link {
   all: unset; box-sizing: border-box; display: block; width: 100%; height: 100%; cursor: pointer; position: relative;
 }
-.tegel > button:focus-visible, .tegel > a.tegel__link:focus-visible { outline: 3px solid var(--rogge); outline-offset: -3px; }
+.tegel > button:focus-visible, .tegel > a.tegel__link:focus-visible { outline: 3px solid var(--vlag); outline-offset: -3px; }
 .tegel img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
 .tegel:hover img { transform: scale(1.03); }
 .tegel__bijschrift {
@@ -185,24 +230,24 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 .kaartje__bron { font-size: 0.88rem; color: inherit; opacity: 0.85; margin: 0; }
 .kaartje svg { flex: none; }
 
-.tegel--video { background: var(--luik); }
-.tegel--video .kaartje { color: #f3f6f1; background: radial-gradient(120% 90% at 100% 0%, var(--luik-licht), transparent 60%); }
+.tegel--video { background: #0d3b5e; }
+.tegel--video .kaartje { color: #f3f6f1; background: radial-gradient(120% 90% at 100% 0%, #0a5c8f, transparent 65%); }
 .speel {
-  width: 3.4rem; height: 3.4rem; border-radius: 50%; background: var(--rogge); color: var(--veen);
+  width: 3.4rem; height: 3.4rem; border-radius: 50%; background: var(--vlag); color: var(--nacht);
   display: grid; place-items: center; transition: transform 0.2s;
 }
 .tegel--video:hover .speel { transform: scale(1.08); }
-.tegel--audio { background: var(--rogge); }
-.tegel--audio .kaartje { color: var(--veen); }
+.tegel--audio { background: var(--vlag); }
+.tegel--audio .kaartje { color: var(--nacht); }
 .golf { display: flex; align-items: center; gap: 3px; height: 2.4rem; }
 .golf i { display: block; width: 4px; border-radius: 2px; background: currentColor; opacity: 0.75; }
-.tegel--artikel, .tegel--collectie { background: var(--veen-3); }
+.tegel--artikel, .tegel--collectie { background: var(--nacht-3); }
 .tegel--artikel .kaartje, .tegel--collectie .kaartje { color: var(--tekst); }
 .tegel--artikel .kaartje__soort { color: var(--kadaster); }
-.tegel--collectie .kaartje__soort { color: var(--rogge); }
-.tegel--kaart-link { background: #2a2622; }
+.tegel--collectie .kaartje__soort { color: var(--vlag); }
+.tegel--kaart-link { background: #2a2326; }
 .tegel--kaart-link .kaartje__soort { color: var(--kadaster); }
-.tegel--video-link { background: #1d3328; }
+.tegel--video-link { background: #11314a; }
 .tegel--video-link .kaartje { color: var(--tekst); }
 
 .meer { text-align: center; margin: 2rem 0 0; }
@@ -213,7 +258,7 @@ h1, h2, h3 { font-family: var(--font-kop); line-height: 1.1; margin: 0 0 0.5em; 
 /* ---------- Venster (lightbox) ---------- */
 dialog.venster {
   width: min(1200px, 96vw); max-height: 94vh; padding: 0; border: 0; border-radius: 6px;
-  background: var(--veen-2); color: var(--tekst); overflow: auto;
+  background: var(--nacht-2); color: var(--tekst); overflow: auto;
 }
 dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .venster__binnen { display: grid; grid-template-columns: minmax(0, 1fr); }
@@ -232,11 +277,11 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .knop {
   display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.55rem 1rem; border-radius: 999px;
   font-family: var(--font-kop); font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer;
-  background: var(--rogge); color: var(--veen); border: 0;
+  background: var(--vlag); color: var(--nacht); border: 0;
 }
-.knop:hover { background: var(--rogge-zacht); color: var(--veen); }
+.knop:hover { background: var(--vlag-zacht); color: var(--nacht); }
 .knop--rustig { background: transparent; color: var(--tekst); border: 1px solid var(--lijn); }
-.knop--rustig:hover { background: var(--veen-3); color: var(--tekst); }
+.knop--rustig:hover { background: var(--nacht-3); color: var(--tekst); }
 .venster__sluit, .venster__nav {
   position: absolute; z-index: 2; min-width: 48px; min-height: 48px; border-radius: 50%; border: 0; cursor: pointer;
   background: rgb(17 24 19 / 0.85); color: var(--tekst); display: grid; place-items: center;
@@ -255,10 +300,10 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .pagina > p, .pagina section > p, .pagina li { max-width: 68ch; }
 .inleiding { font-size: var(--maat-2); color: var(--tekst-2); }
 .bronnenlijst { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; background: var(--lijn); border: 1px solid var(--lijn); }
-.bronnenlijst li { background: var(--veen); padding: 1rem 1.2rem; display: grid; gap: 0.25rem; max-width: none; }
+.bronnenlijst li { background: var(--nacht); padding: 1rem 1.2rem; display: grid; gap: 0.25rem; max-width: none; }
 @media (min-width: 800px) { .bronnenlijst li { grid-template-columns: 16rem 1fr 14rem; gap: 1.5rem; align-items: baseline; } }
 .bronnenlijst strong { font-family: var(--font-kop); font-size: 1.1rem; }
-.bronnenlijst .route { font-family: var(--font-kop); font-size: 0.9rem; color: var(--rogge); }
+.bronnenlijst .route { font-family: var(--font-kop); font-size: 0.9rem; color: var(--vlag); }
 
 .detail { display: grid; gap: 2rem; padding: clamp(1.5rem, 4vw, 3rem) var(--ruimte); }
 @media (min-width: 960px) { .detail { grid-template-columns: minmax(0, 1fr) 24rem; align-items: start; } }
@@ -277,8 +322,8 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 }
 @media (max-width: 640px) {
   :root { --rij: 150px; }
-  .filters { position: static; }
-  .keuzes { margin-left: 0; }
+  .keuzes label { flex: 1 1 45%; }
+  .keuzes select { width: 100%; }
 }
 
 /* ---------- Kranten ---------- */
@@ -286,8 +331,8 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .grafiek figcaption { font-size: 0.9rem; color: var(--tekst-2); margin-bottom: 0.75rem; }
 .staven { display: flex; align-items: flex-end; gap: 4px; height: 180px; border-bottom: 1px solid var(--lijn); }
 .staaf { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; text-decoration: none; color: var(--tekst-2); font-family: var(--font-kop); font-size: 0.85rem; position: relative; }
-.staaf__balk { width: 100%; height: var(--h); background: #bd8f2e; border-radius: 4px 4px 0 0; min-height: 3px; }
-.staaf:hover .staaf__balk, .staaf:focus-visible .staaf__balk { background: var(--rogge); }
+.staaf__balk { width: 100%; height: var(--h); background: var(--vlag); border-radius: 4px 4px 0 0; min-height: 3px; }
+.staaf:hover .staaf__balk, .staaf:focus-visible .staaf__balk { background: var(--vlag); }
 .staaf__n { margin-bottom: 0.25rem; color: var(--tekst); opacity: 0; transition: opacity 0.15s; }
 .staaf--max .staaf__n, .staaf:hover .staaf__n, .staaf:focus-visible .staaf__n { opacity: 1; }
 .staaf--leeg .staaf__balk { height: 0; min-height: 0; }
@@ -295,13 +340,13 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .grafiek .staven { margin-bottom: 1.8rem; }
 @media (max-width: 640px) { .staaf__jaar { font-size: 0.7rem; writing-mode: vertical-rl; bottom: -2.6rem; } .grafiek .staven { margin-bottom: 2.8rem; } }
 .krantzoek { display: grid; gap: 0.3rem; font-family: var(--font-kop); color: var(--tekst-2); max-width: 26rem; }
-.krantzoek input { min-height: 44px; padding: 0.4rem 0.7rem; border-radius: 8px; border: 1px solid var(--lijn); background: var(--veen-2); color: var(--tekst); font: inherit; }
+.krantzoek input { min-height: 44px; padding: 0.4rem 0.7rem; border-radius: 8px; border: 1px solid var(--lijn); background: var(--nacht-2); color: var(--tekst); font: inherit; }
 .decennium h2 small { font-family: var(--font-tekst); font-weight: 400; font-size: 1rem; color: var(--tekst-2); margin-left: 0.5rem; }
 .krantenlijst { list-style: none; padding: 0; margin: 0; columns: 2 26rem; column-gap: 2.5rem; }
-.krantenlijst li { break-inside: avoid; padding: 0.45rem 0; border-bottom: 1px solid var(--veen-3); display: grid; max-width: none; }
+.krantenlijst li { break-inside: avoid; padding: 0.45rem 0; border-bottom: 1px solid var(--nacht-3); display: grid; max-width: none; }
 .krantenlijst li[hidden] { display: none; }
 .krantenlijst a { font-family: var(--font-kop); font-weight: 600; text-decoration: none; color: var(--tekst); }
-.krantenlijst a:hover { color: var(--rogge); text-decoration: underline; }
+.krantenlijst a:hover { color: var(--vlag); text-decoration: underline; }
 .krantenlijst span { font-size: 0.88rem; color: var(--tekst-2); }
 .bronregel { margin-top: 2rem; font-size: 0.9rem; color: var(--tekst-2); }
 .knop[hidden] { display: none; }

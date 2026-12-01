@@ -3,13 +3,20 @@ import Basis from '../layouts/Basis.astro';
 import Tegel from '../components/Tegel.astro';
 import Icoon from '../components/Icoon.astro';
 import { alleItems, MEDIATYPE_LABEL, url } from '../lib/items';
-import { THEMAS, PERIODES, PLAATSEN } from '../lib/classificeer.mjs';
+import { THEMAS, PLAATSEN } from '../lib/classificeer.mjs';
 
 const items = await alleItems();
 const telling = Object.fromEntries(Object.keys(MEDIATYPE_LABEL).map((s) => [s, items.filter((i) => i.mediatype === s).length]));
 const soorten = Object.entries(MEDIATYPE_LABEL).filter(([s]) => telling[s] > 0);
 const themas = Object.entries(THEMAS).filter(([t]) => items.some((i) => i.thema.includes(t)));
-const periodes = PERIODES.filter((p) => items.some((i) => i.periode === p.id));
+// Tijdbalk: alle decennia van het oudste tot het nieuwste item, zonder gaten
+const jaren = items.map((i) => i.jaar).filter((j): j is number => j != null);
+const decennia: string[] = [];
+if (jaren.some((j) => j < 1900)) decennia.push('voor-1900');
+for (let d = 1900; d <= Math.max(...jaren); d += 10) decennia.push(String(d));
+const perDecennium = new Map(decennia.map((d) => [d, items.filter((i) => i.decennium === d).length]));
+const onbekend = items.filter((i) => i.decennium === 'onbekend').length;
+const hoogste = Math.max(...perDecennium.values());
 const plaatsen = PLAATSEN.filter((p) => items.some((i) => i.plaats.includes(p)));
 
 // Muur: een gevarieerde greep uit de foto's, per thema om de beurt
@@ -41,36 +48,64 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
   </section>
 
   <form class="filters" id="filters" role="search" aria-label="Galerij filteren">
-    <div class="filters__rij">
-      <fieldset class="soorten">
-        <legend>Soort</legend>
-        <label class="soort"><input type="radio" name="soort" value="" checked /><span>Alles <small>{items.length}</small></span></label>
-        {soorten.map(([s, label]) => (
-          <label class="soort"><input type="radio" name="soort" value={s} /><span>{label} <small>{telling[s]}</small></span></label>
-        ))}
-      </fieldset>
-      <div class="keuzes">
-        <label>Thema
-          <select name="thema"><option value="">Alle thema's</option>{themas.map(([t, l]) => <option value={t}>{l}</option>)}</select>
-        </label>
-        <label>Periode
-          <select name="periode"><option value="">Alle periodes</option>{periodes.map((p) => <option value={p.id}>{p.label}</option>)}<option value="onbekend">Datum onbekend</option></select>
-        </label>
-        <label>Plaats
-          <select name="plaats"><option value="">Alle plaatsen</option>{plaatsen.map((p) => <option value={p}>{p}</option>)}</select>
-        </label>
-        {straten.length > 0 && (
-          <label>Straat
-            <select name="straat"><option value="">Alle straten</option>{straten.map((s) => <option value={s}>{s}</option>)}</select>
+    <fieldset class="soorten">
+      <legend>Soort</legend>
+      <label class="soort"><input type="radio" name="soort" value="" checked /><span>Alles <small data-tel="soort:">{items.length}</small></span></label>
+      {soorten.map(([s, label]) => (
+        <label class="soort"><input type="radio" name="soort" value={s} /><span>{label} <small data-tel={`soort:${s}`}>{telling[s]}</small></span></label>
+      ))}
+    </fieldset>
+
+    <fieldset class="tijdbalk">
+      <legend>Periode <span class="tijdbalk__uitleg">(kies een decennium)</span></legend>
+      <div class="tijdbalk__staven">
+        <label class="decennium decennium--alles"><input type="radio" name="decennium" value="" checked /><span class="decennium__tekst">Alle jaren</span></label>
+        {decennia.map((d) => (
+          <label class="decennium" style={`--h:${perDecennium.get(d)! ? Math.max(6, Math.sqrt(perDecennium.get(d)! / hoogste) * 100) : 0}%`}>
+            <input type="radio" name="decennium" value={d} />
+            <span class="decennium__staaf" aria-hidden="true"></span>
+            {d === 'voor-1900'
+              ? <span class="decennium__tekst">vóór<b>1900</b></span>
+              : <span class="decennium__tekst">{d.slice(0, 2)}<b>{d.slice(2)}</b><span class="sr">{`: jaren ${d}`}</span></span>}
+            <small data-tel={`decennium:${d}`}>{perDecennium.get(d)}</small>
           </label>
+        ))}
+        {onbekend > 0 && (
+          <label class="decennium decennium--onbekend"><input type="radio" name="decennium" value="onbekend" /><span class="decennium__tekst">Onbekend</span><small data-tel="decennium:onbekend">{onbekend}</small></label>
         )}
-        <label>Zoeken
-          <input type="search" name="q" placeholder="bijv. molen, kerk, feest" autocomplete="off" />
-        </label>
-        <button type="reset" class="wis">Wis filters</button>
       </div>
+    </fieldset>
+
+    <div class="keuzes">
+      <label>Thema
+        <select name="thema"><option value="">Alle thema's</option>{themas.map(([t, l]) => <option value={t} data-label={l}>{l}</option>)}</select>
+      </label>
+      <label>Plaats
+        <select name="plaats"><option value="">Alle plaatsen</option>{plaatsen.map((p) => <option value={p} data-label={p}>{p}</option>)}</select>
+      </label>
+      {straten.length > 0 && (
+        <label>Straat
+          <select name="straat"><option value="">Alle straten</option>{straten.map((s) => <option value={s} data-label={s}>{s}</option>)}</select>
+        </label>
+      )}
+      <label class="keuzes__zoek">Zoeken
+        <input type="search" name="q" placeholder="bijv. molen, Goos, carnaval" autocomplete="off" />
+      </label>
+      <label>Volgorde
+        <select name="volgorde">
+          <option value="">Uitgelicht eerst</option>
+          <option value="oud">Oudste eerst</option>
+          <option value="nieuw">Nieuwste eerst</option>
+          <option value="titel">Op titel (A–Z)</option>
+        </select>
+      </label>
     </div>
-    <p class="teller" id="teller" aria-live="polite">{items.length} items</p>
+    <input type="hidden" name="persoon" />
+    <div class="filters__onder">
+      <p class="teller" id="teller" aria-live="polite">{items.length} items</p>
+      <p class="persoonchip" id="persoonchip" hidden>Persoon: <strong></strong> <button type="button" aria-label="Persoonsfilter weghalen">×</button></p>
+      <button type="reset" class="wis">Wis filters</button>
+    </div>
   </form>
 
   <section class="galerij" aria-label="Galerij">
@@ -104,6 +139,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
           <dt>Licentie</dt><dd id="venster-licentie"></dd>
           <dt>Thema</dt><dd id="venster-thema"></dd>
           <dt>Plaats</dt><dd id="venster-plaats"></dd>
+          <dt data-personen>Personen</dt><dd id="venster-personen" class="namen" data-personen></dd>
         </dl>
         <div class="knoppen">
           <a class="knop" id="venster-origineel" target="_blank" rel="noopener">Bekijk het origineel</a>
@@ -131,23 +167,75 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
     const dataKlaar = fetch(document.getElementById("vensterdata")!.dataset.url!).then((r) => r.json()).then((d) => (data = d));
 
     // ---------- Filteren ----------
+    const rijen = document.getElementById('rijen')!;
+    const persoonVeld = form.elements.namedItem('persoon') as HTMLInputElement;
+    const chip = document.getElementById('persoonchip')!;
+    const DIMENSIES = ['soort', 'decennium', 'thema', 'plaats', 'straat'] as const;
+    type Dim = typeof DIMENSIES[number];
+    const waardenVan = (t: HTMLElement, dim: Dim): string[] => {
+      const d = t.dataset;
+      if (dim === 'thema') return d.thema!.split(' ');
+      if (dim === 'plaats') return d.plaats!.split('|');
+      return [d[dim] ?? ''];
+    };
+    let laatsteVolgorde = '';
+
+    function sorteer(volgorde: string) {
+      if (volgorde === laatsteVolgorde) return;
+      laatsteVolgorde = volgorde;
+      const sleutel = (t: HTMLElement) => Number(t.dataset.volgorde);
+      const jaar = (t: HTMLElement, leeg: number) => (t.dataset.jaar ? Number(t.dataset.jaar) : leeg);
+      const vergelijk: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+        '': (a, b) => sleutel(a) - sleutel(b),
+        oud: (a, b) => jaar(a, 1e4) - jaar(b, 1e4) || sleutel(a) - sleutel(b),
+        nieuw: (a, b) => jaar(b, -1) - jaar(a, -1) || sleutel(a) - sleutel(b),
+        titel: (a, b) => a.dataset.titel!.localeCompare(b.dataset.titel!, 'nl'),
+      };
+      tegels.sort(vergelijk[volgorde] ?? vergelijk['']);
+      rijen.append(...tegels);
+    }
+
     function filter(nieuw = true) {
       if (nieuw) toonTot = PORTIE;
       const f = new FormData(form);
-      const soort = f.get('soort') as string, thema = f.get('thema') as string;
-      const periode = f.get('periode') as string, plaats = f.get('plaats') as string;
-      const straat = (f.get('straat') as string) ?? '';
-      const q = (f.get('q') as string).trim().toLowerCase();
+      const keuze = Object.fromEntries(DIMENSIES.map((d) => [d, (f.get(d) as string) ?? ''])) as Record<Dim, string>;
+      const q = ((f.get('q') as string) ?? '').trim().toLowerCase();
+      const persoon = (f.get('persoon') as string) ?? '';
+      sorteer((f.get('volgorde') as string) ?? '');
+
+      // Per tegel: welke dimensies kloppen? Dan kunnen we per keuze tellen "wat als je dit kiest".
+      const tellers: Record<string, number> = {};
       let n = 0;
       for (const t of tegels) {
-        const d = t.dataset;
-        const zichtbaar = (!soort || d.soort === soort) && (!thema || d.thema!.split(' ').includes(thema))
-          && (!periode || d.periode === periode) && (!plaats || d.plaats!.split('|').includes(plaats))
-          && (!straat || d.straat === straat)
-          && (!q || q.split(/\s+/).every((w) => d.zoek!.includes(w)));
+        const vrij = (!q || q.split(/\s+/).every((w) => t.dataset.zoek!.includes(w)))
+          && (!persoon || t.dataset.personen!.split('|').includes(persoon));
+        const klopt = Object.fromEntries(DIMENSIES.map((d) => [d, !keuze[d] || waardenVan(t, d).includes(keuze[d])])) as Record<Dim, boolean>;
+        const zichtbaar = vrij && DIMENSIES.every((d) => klopt[d]);
+        if (vrij) for (const d of DIMENSIES) {
+          if (!DIMENSIES.every((o) => o === d || klopt[o])) continue;
+          tellers[`${d}:`] = (tellers[`${d}:`] ?? 0) + 1;
+          for (const w of new Set(waardenVan(t, d))) tellers[`${d}:${w}`] = (tellers[`${d}:${w}`] ?? 0) + 1;
+        }
         t.hidden = !zichtbaar || n >= toonTot;
         if (zichtbaar) n++;
       }
+
+      // Aantallen bijwerken: knoppen, tijdbalk en keuzelijsten
+      form.querySelectorAll<HTMLElement>('[data-tel]').forEach((el) => {
+        const aantal = tellers[el.dataset.tel!] ?? 0;
+        el.textContent = String(aantal);
+        el.closest('label')!.classList.toggle('is-leeg', aantal === 0);
+      });
+      for (const d of ['thema', 'plaats', 'straat'] as const) {
+        form.querySelectorAll<HTMLOptionElement>(`select[name="${d}"] option[data-label]`).forEach((o) => {
+          const aantal = tellers[`${d}:${o.value}`] ?? 0;
+          o.textContent = `${o.dataset.label} (${aantal})`;
+          o.disabled = aantal === 0 && !o.selected;
+        });
+      }
+      chip.hidden = !persoon;
+      chip.querySelector('strong')!.textContent = persoon;
+
       teller.textContent = n === tegels.length ? `${n} items` : `${n} van ${tegels.length} items`;
       meerBlok.hidden = n <= toonTot;
       meer.textContent = `Toon meer (nog ${n - toonTot})`;
@@ -156,6 +244,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       for (const [k, v] of f) if (v) params.set(k, v as string);
       history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
     }
+    chip.querySelector('button')!.addEventListener('click', () => { persoonVeld.value = ''; filter(); });
     form.addEventListener('input', () => filter());
     meer.addEventListener('click', () => {
       toonTot += PORTIE;
@@ -165,7 +254,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       nieuw?.querySelector<HTMLElement>('button, a')?.focus();
     });
     form.addEventListener('submit', (e) => e.preventDefault());
-    form.addEventListener('reset', () => setTimeout(() => filter()));
+    form.addEventListener('reset', () => setTimeout(() => { persoonVeld.value = ''; filter(); }));
     document.getElementById('leeg-wis')!.addEventListener('click', () => form.reset());
 
     // Filters uit de adresbalk overnemen
@@ -174,6 +263,8 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       const veld = form.elements.namedItem(k);
       if (veld instanceof RadioNodeList) veld.value = v;
       else if (veld instanceof HTMLInputElement || veld instanceof HTMLSelectElement) veld.value = v;
+      // Oude links met ?periode=… blijven werken: kies het eerste decennium van die periode
+      if (k === 'periode' && /^(19|20)\d{2}/.test(v)) (form.elements.namedItem('decennium') as RadioNodeList).value = v.slice(0, 3) + '0';
     }
     filter(false);
 
@@ -208,6 +299,17 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       } else $('licentie').textContent = it.licentie;
       $('thema').textContent = it.thema;
       $('plaats').textContent = it.plaats;
+      const namen = $('personen');
+      namen.replaceChildren();
+      (it.personen as string[]).forEach((p, i) => {
+        if (i) namen.append(', ');
+        const knop = document.createElement('button');
+        knop.type = 'button'; knop.className = 'naamknop'; knop.textContent = p;
+        knop.title = `Alle items met ${p}`;
+        knop.addEventListener('click', () => { persoonVeld.value = p; venster.close(); filter(); document.getElementById('filters')!.scrollIntoView({ behavior: 'smooth' }); });
+        namen.append(knop);
+      });
+      venster.querySelectorAll<HTMLElement>('[data-personen]').forEach((e) => (e.hidden = !it.personen.length));
       ($('origineel') as HTMLAnchorElement).href = it.bron_url;
       ($('detail') as HTMLAnchorElement).href = it.detail;
       const kaart = $('kaart') as HTMLAnchorElement;
