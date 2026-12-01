@@ -1,0 +1,33 @@
+{
+  "titel": "Hoonhorst",
+  "beschrijving": "The village of Hoonhorst, as viewed from the sky. Captured with a DJI Mavic Mini drone.",
+  "mediatype": "foto",
+  "jaar": 2020,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Wikimedia Commons",
+  "bron_url": "https://commons.wikimedia.org/wiki/File:Hoonhorst.jpg",
+  "maker": "Ogidya",
+  "licentie": "cc-by-sa",
+  "licentie_tekst": "CC BY-SA 4.0",
+  "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "route": "hosten",
+  "bestand": "media/commons/commons-hoonhorst-1280.jpg",
+  "thumbnail": "media/commons/commons-hoonhorst-500.jpg",
+  "breedte": 4000,
+  "hoogte": 2250,
+  "coordinaten": [
+    52.491444,
+    6.223263
+  ],
+  "commons_categorieen": [
+    "Hoonhorst",
+    "Photos and videos from unmanned aerial vehicles"
+  ],
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

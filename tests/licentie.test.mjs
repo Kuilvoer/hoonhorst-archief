@@ -1,0 +1,47 @@
+import { describe, it, expect } from 'vitest';
+import { licentieUitCommons, rechtenFouten, SITE_NIET_COMMERCIEEL } from '../src/lib/licentie.mjs';
+
+describe('licentieUitCommons', () => {
+  it.each([
+    ['CC BY-SA 4.0', '', 'cc-by-sa'],
+    ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0', 'cc-by'],
+    ['Public domain', '', 'publiek-domein'],
+    ['CC0', '', 'cc0'],
+    ['CC BY-NC-SA 2.0', '', 'cc-by-nc-sa'],
+    ['CC BY-ND 3.0', '', 'cc-by-nd'],
+    ['', '', 'onbekend'],
+    ['GFDL', '', 'onbekend'],
+  ])('%s -> %s', (kort, url, verwacht) => {
+    expect(licentieUitCommons(kort, url)).toBe(verwacht);
+  });
+});
+
+const basis = { bron_url: 'https://x', maker: 'iemand' };
+
+describe('rechtenFouten', () => {
+  it('staat hosten toe bij CC BY met bestand', () => {
+    expect(rechtenFouten({ ...basis, licentie: 'cc-by', route: 'hosten', bestand: 'a.jpg' })).toEqual([]);
+  });
+  it('staat hosten bij NC toe omdat de site niet-commercieel is', () => {
+    expect(SITE_NIET_COMMERCIEEL).toBe(true);
+    for (const licentie of ['cc-by-nc', 'cc-by-nc-sa']) {
+      expect(rechtenFouten({ ...basis, licentie, route: 'hosten', bestand: 'a.jpg' })).toEqual([]);
+    }
+  });
+  it('weigert hosten bij ND, alle-rechten en onbekend', () => {
+    for (const licentie of ['cc-by-nd', 'cc-by-nc-nd', 'alle-rechten', 'onbekend']) {
+      expect(rechtenFouten({ ...basis, licentie, route: 'hosten', bestand: 'a.jpg' })).not.toEqual([]);
+    }
+  });
+  it('weigert lokale thumbnail bij linken', () => {
+    expect(rechtenFouten({ ...basis, licentie: 'alle-rechten', route: 'linken', thumbnail: 't.jpg' })).not.toEqual([]);
+  });
+  it('weigert embed als uploader niet de rechthebbende is', () => {
+    const item = { ...basis, licentie: 'alle-rechten', route: 'embedden', embed: { type: 'youtube', id: 'x' } };
+    expect(rechtenFouten(item)).not.toEqual([]);
+    expect(rechtenFouten({ ...item, uploader_is_rechthebbende: true })).toEqual([]);
+  });
+  it('eist een bron-url', () => {
+    expect(rechtenFouten({ licentie: 'cc0', route: 'linken' })).toContain('bron_url ontbreekt');
+  });
+});

@@ -1,0 +1,26 @@
+{
+  "titel": "Concours hippique in Hoonhorst",
+  "beschrijving": "Duur 09:03.",
+  "mediatype": "video",
+  "jaar": 1960,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [],
+  "rubriek": "Dalfsen in zwart-wit",
+  "bron": "Beeldbank Dalfsen (Historische Kring Dalfsen)",
+  "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/films.pl?ident=00342",
+  "maker": "S. de Haan",
+  "kanaal": "Historische Kring Dalfsen",
+  "uploader_is_rechthebbende": true,
+  "licentie": "cc-by-nc-sa",
+  "licentie_tekst": "CC BY-NC-SA 4.0 (Historische Kring Dalfsen)",
+  "licentie_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl",
+  "route": "embedden",
+  "embed": {
+    "type": "youtube",
+    "id": "0QGwBMQ1kZg"
+  },
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

@@ -1,0 +1,26 @@
+{
+  "titel": "De laatste ooggetuige crash van de Messerschmitt 109",
+  "beschrijving": "Duur 08:20.",
+  "mediatype": "video",
+  "jaar": 2023,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [],
+  "rubriek": "WO II",
+  "bron": "Beeldbank Dalfsen (Historische Kring Dalfsen)",
+  "bron_url": "https://www.beeldbankdalfsen.nl/cgi-bin/films.pl?ident=00010",
+  "maker": "RTV Oost e.a.",
+  "kanaal": "Historische Kring Dalfsen",
+  "uploader_is_rechthebbende": true,
+  "licentie": "cc-by-nc-sa",
+  "licentie_tekst": "CC BY-NC-SA 4.0 (Historische Kring Dalfsen)",
+  "licentie_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl",
+  "route": "embedden",
+  "embed": {
+    "type": "youtube",
+    "id": "MAGYcHcmaB8"
+  },
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

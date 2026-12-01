@@ -1,0 +1,58 @@
+---
+import Basis from '../../layouts/Basis.astro';
+import { alleItems, MEDIATYPE_ENKEL, jaarTekst, url, kaartUrl } from '../../lib/items';
+import { THEMAS } from '../../lib/classificeer.mjs';
+import { LICENTIE_LABEL } from '../../lib/licentie.mjs';
+import { toestemmingHtml } from '../../lib/embed';
+import { jsonVoorScript } from '../../lib/beeldbank.mjs';
+
+export async function getStaticPaths() {
+  const items = await alleItems();
+  return items.filter((i) => i.route !== 'linken').map((item) => ({ params: { id: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+const licentie = item.licentie_tekst || LICENTIE_LABEL[item.licentie];
+---
+<Basis titel={item.titel} beschrijving={item.beschrijving || `${MEDIATYPE_ENKEL[item.mediatype]} uit het Hoonhorst Archief`}>
+  <article class="detail">
+    <div class="detail__media" id="media">
+      {item.route === 'hosten' && item.bestand ? (
+        <img src={url(item.bestand)} alt={item.titel + (item.beschrijving ? `. ${item.beschrijving}` : '')} width={item.breedte} height={item.hoogte} />
+      ) : item.embed ? (
+        <Fragment set:html={toestemmingHtml({ embed: item.embed, titel: item.titel, bron: item.bron })} />
+      ) : null}
+    </div>
+    <div>
+      <a class="terug" href={url()}>Terug naar de galerij</a>
+      <p class="kaartje__soort">{MEDIATYPE_ENKEL[item.mediatype]}</p>
+      <h1>{item.titel}</h1>
+      {item.beschrijving && <p>{item.beschrijving}</p>}
+      <dl class="meta">
+        <dt>Datum</dt><dd>{jaarTekst(item)}</dd>
+        <dt>Maker</dt><dd>{item.maker}</dd>
+        <dt>Bron</dt><dd>{item.bron}</dd>
+        <dt>Licentie</dt><dd>{item.licentie_url ? <a href={item.licentie_url} target="_blank" rel="noopener">{licentie}</a> : licentie}</dd>
+        <dt>Thema</dt><dd>{item.thema.map((t) => THEMAS[t]).join(', ')}</dd>
+        {item.adres && <><dt>Adres</dt><dd>{item.adres.replace(/\s*&\s*/g, ' en ')}</dd></>}
+        <dt>Plaats</dt><dd>{item.plaats.join(', ')}</dd>
+        {item.fotonummer && <><dt>Fotonummer</dt><dd>{item.fotonummer}</dd></>}
+      </dl>
+      <p class="knoppen" style="margin-top:1.2rem">
+        <a class="knop" href={item.bron_url} target="_blank" rel="noopener">Bekijk het origineel</a>
+        {item.coordinaten && <a class="knop knop--rustig" href={kaartUrl(item.coordinaten)} target="_blank" rel="noopener">{item.locatie_bij_benadering ? `${item.straat} op de kaart` : 'Bekijk op de kaart'}</a>}
+      </p>
+    </div>
+  </article>
+  {item.embed && (
+    <script type="application/json" id="embed" set:html={jsonVoorScript({ embed: item.embed, titel: item.titel })} />
+  )}
+  <script>
+    import { embedHtml } from '../../lib/embed';
+    const el = document.getElementById('embed');
+    if (el) {
+      const { embed, titel } = JSON.parse(el.textContent!);
+      const media = document.getElementById('media')!;
+      media.querySelector('button')?.addEventListener('click', () => (media.innerHTML = embedHtml(embed, titel)));
+    }
+  </script>
+</Basis>

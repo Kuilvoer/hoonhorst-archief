@@ -1,0 +1,33 @@
+{
+  "titel": "Dalfsen, Den Aalshorst toegangsbrug RM528708 (1)",
+  "beschrijving": "This is an image of rijksmonument number 528708Information from structured data: location of creation: Dalfsen→Overijssel→Netherlands depicts instance of: Q17607607→entrance fence",
+  "mediatype": "foto",
+  "jaar": 2011,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Wikimedia Commons",
+  "bron_url": "https://commons.wikimedia.org/wiki/File:Dalfsen,_Den_Aalshorst_toegangsbrug_RM528708_(1).jpg",
+  "maker": "Friesburg",
+  "licentie": "cc-by-sa",
+  "licentie_tekst": "CC BY-SA 3.0 nl",
+  "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "route": "hosten",
+  "bestand": "media/commons/commons-dalfsen-den-aalshorst-toegangsbrug-rm528708-1-1280.jpg",
+  "thumbnail": "media/commons/commons-dalfsen-den-aalshorst-toegangsbrug-rm528708-1-500.jpg",
+  "breedte": 3648,
+  "hoogte": 2736,
+  "coordinaten": [
+    52.4851497,
+    6.2489467
+  ],
+  "commons_categorieen": [
+    "De Aalshorst",
+    "Entrance bridges in the Netherlands"
+  ],
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

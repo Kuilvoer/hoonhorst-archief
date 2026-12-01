@@ -1,0 +1,28 @@
+{
+  "titel": "Aalshorst",
+  "beschrijving": "Havezate den Aalshorst te Dalfsen.",
+  "mediatype": "foto",
+  "jaar": 2012,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Wikimedia Commons",
+  "bron_url": "https://commons.wikimedia.org/wiki/File:Aalshorst.jpg",
+  "maker": "Peter van der Wielen",
+  "licentie": "cc-by-sa",
+  "licentie_tekst": "CC BY-SA 3.0 nl",
+  "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "route": "hosten",
+  "bestand": "media/commons/commons-aalshorst-1280.jpg",
+  "thumbnail": "media/commons/commons-aalshorst-500.jpg",
+  "breedte": 2119,
+  "hoogte": 1424,
+  "commons_categorieen": [
+    "De Aalshorst"
+  ],
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

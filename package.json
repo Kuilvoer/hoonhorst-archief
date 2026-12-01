@@ -1,0 +1,23 @@
+{
+  "name": "hoonhorst-archief",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "harvest:commons": "node scripts/harvest-commons.mjs",
+    "harvest:beeldbank": "node scripts/harvest-beeldbank.mjs",
+    "harvest:delpher": "node scripts/harvest-delpher.mjs",
+    "geocode": "node scripts/geocode.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  }
+}

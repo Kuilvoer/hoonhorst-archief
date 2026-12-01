@@ -1,0 +1,170 @@
+{
+  "Koelmansstraat": {
+    "punt": [
+      52.48269,
+      6.20853
+    ],
+    "naam": "Koelmansstraat, Dalfsen"
+  },
+  "Tibbensteeg": {
+    "punt": [
+      52.47359,
+      6.23156
+    ],
+    "naam": "Tibbensteeg, Dalfsen"
+  },
+  "Kerkstraat": {
+    "punt": [
+      52.48588,
+      6.22938
+    ],
+    "naam": "Kerkstraat, Dalfsen"
+  },
+  "Lage Weide": {
+    "punt": [
+      52.4853,
+      6.22906
+    ],
+    "naam": "Lage weide, Dalfsen"
+  },
+  "Heinoseweg": {
+    "punt": [
+      52.48071,
+      6.25343
+    ],
+    "naam": "Heinoseweg, Dalfsen"
+  },
+  "Oude Vechtsteeg": {
+    "punt": [
+      52.49054,
+      6.24601
+    ],
+    "naam": "Oude Vechtsteeg, Dalfsen"
+  },
+  "Zwarteweg": {
+    "punt": [
+      52.49197,
+      6.22734
+    ],
+    "naam": "Zwarteweg, Dalfsen"
+  },
+  "Aalshorsterpad": {
+    "punt": [
+      52.48543,
+      6.24941
+    ],
+    "naam": "Aalshorsterpad, Dalfsen"
+  },
+  "Blauwedijk": {
+    "punt": [
+      52.47755,
+      6.23942
+    ],
+    "naam": "Blauwedijk, Dalfsen"
+  },
+  "Molenhoekweg": {
+    "punt": [
+      52.47874,
+      6.20369
+    ],
+    "naam": "Molenhoekweg, Dalfsen"
+  },
+  "Marshoekersteeg": {
+    "punt": [
+      52.50762,
+      6.20046
+    ],
+    "naam": "Marshoekersteeg, Dalfsen"
+  },
+  "Poppenallee": {
+    "punt": [
+      52.49787,
+      6.22995
+    ],
+    "naam": "Poppenallee, Dalfsen"
+  },
+  "Marsweg": {
+    "punt": [
+      52.47701,
+      6.21729
+    ],
+    "naam": "Marsweg, Dalfsen"
+  },
+  "Bosrandweg": {
+    "punt": [
+      52.47007,
+      6.277
+    ],
+    "naam": "Bosrandweg, Dalfsen"
+  },
+  "Zuidelijke Vechtdijk": {
+    "punt": [
+      52.50926,
+      6.21935
+    ],
+    "naam": "Zuidelijke Vechtdijk, Dalfsen"
+  },
+  "Rietmansweg": {
+    "punt": [
+      52.48954,
+      6.2665
+    ],
+    "naam": "Rietmansweg, Dalfsen"
+  },
+  "Koepelallee": {
+    "punt": [
+      52.50989,
+      6.21513
+    ],
+    "naam": "Koepelallee, Dalfsen"
+  },
+  "Voetsteeg": {
+    "punt": [
+      52.50033,
+      6.21821
+    ],
+    "naam": "Voetsteeg, Dalfsen"
+  },
+  "Diezerstraat": {
+    "punt": [
+      52.48616,
+      6.27603
+    ],
+    "naam": "Diezerstraat, Dalfsen"
+  },
+  "Emmerweg": {
+    "punt": [
+      52.49451,
+      6.23498
+    ],
+    "naam": "Emmerweg, Dalfsen"
+  },
+  "Maatpad": {
+    "punt": [
+      52.49244,
+      6.23146
+    ],
+    "naam": "Maatpad, Dalfsen"
+  },
+  "Sterrebosweg": {
+    "punt": [
+      52.47561,
+      6.2632
+    ],
+    "naam": "Sterrebosweg, Dalfsen"
+  },
+  "Haersolteweg": {
+    "punt": [
+      52.52044,
+      6.26844
+    ],
+    "naam": "Haersolteweg, Dalfsen"
+  },
+  "Tempelhof": {
+    "punt": [
+      52.4851,
+      6.2308
+    ],
+    "naam": "Tempelhof, Dalfsen"
+  }
+}

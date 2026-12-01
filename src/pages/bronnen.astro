@@ -1,0 +1,54 @@
+---
+import Basis from '../layouts/Basis.astro';
+import { alleItems } from '../lib/items';
+
+const items = await alleItems();
+const perBron = new Map<string, number>();
+for (const i of items) { const b = i.bron.split(' (')[0]; perBron.set(b, (perBron.get(b) ?? 0) + 1); }
+
+const verkennen = [
+  { naam: 'Collectie Overijssel', url: 'https://collecties.collectieoverijssel.nl/', wat: "Archief van de provincie: parochiearchief St. Cyriacus, kaarten, akten. Zoek op Hoonhorst of Hogenhorst.", route: 'Zelf zoeken' },
+  { naam: 'Netwerk Oorlogsbronnen', url: 'https://www.oorlogsbronnen.nl/plaats/Hoonhorst', wat: 'Personen, gebeurtenissen en documenten over Hoonhorst in de Tweede Wereldoorlog.', route: 'Zelf zoeken' },
+  { naam: 'Rijksdienst voor het Cultureel Erfgoed', url: 'https://monumentenregister.cultureelerfgoed.nl/', wat: 'Rijksmonumenten, zoals de molen en de gebouwen van Den Aalshorst. Veel foto\'s staan ook in deze galerij.', route: 'Deels hier' },
+  { naam: 'Beeldbank Dalfsen', url: 'https://www.beeldbankdalfsen.nl/', wat: 'Foto\'s, films, kranten en een gebouwenregister van de Historische Kring Dalfsen. Alle Hoonhorst-foto\'s en -films staan ook in de galerij.', route: 'Grotendeels hier' },
+  { naam: 'Delpher', url: 'https://www.delpher.nl/nl/kranten/results?query=Hoonhorst', wat: 'Oude kranten van de Koninklijke Bibliotheek. Ruim 1.100 koppen over Hoonhorst staan op de pagina In de krant; in de volledige tekst komt Hoonhorst ruim 12.000 keer voor.', route: 'Koppen hier' },
+  { naam: 'De Taal van Overijssel', url: 'https://www.detaalvanoverijssel.nl/plaats/geluidsfragment/id:21', wat: 'Dialectopnames uit de gemeente Dalfsen. Een opname uit Hoonhorst zelf ontbreekt nog.', route: 'Zelf luisteren' },
+  { naam: 'Nederlandse Dialectenbank', url: 'https://ndb.meertens.knaw.nl/', wat: 'Historische dialectopnames van het Meertens Instituut, onder meer uit Dalfsen en Lemelerveld.', route: 'Zelf luisteren' },
+  { naam: 'Topotijdreis', url: 'https://www.topotijdreis.nl/', wat: 'Ruim 200 jaar topografische kaarten van het Kadaster.', route: 'Zelf kijken' },
+  { naam: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q967280', wat: 'Gegevens over Hoonhorst als open data, gekoppeld aan andere databanken.', route: 'Open data' },
+];
+---
+<Basis titel="Bronnen" beschrijving="Waar het materiaal in het Hoonhorst Archief vandaan komt, en waar je zelf verder kunt zoeken.">
+  <div class="pagina">
+    <h1>Waar alles vandaan komt</h1>
+    <p class="inleiding">
+      Dit archief maakt niets zelf. Het brengt bij elkaar wat archieven, omroepen, fotografen en dorpsgenoten al online
+      hebben gezet. Hieronder staat per bron hoeveel er in de galerij zit, en waar je zelf verder kunt zoeken.
+    </p>
+
+    <h2>In de galerij</h2>
+    <ul class="bronnenlijst">
+      {[...perBron].sort((a, b) => b[1] - a[1]).map(([bron, n]) => (
+        <li><strong>{bron}</strong><span>{n} {n === 1 ? 'item' : 'items'}</span><span class="route">{
+          bron === 'Wikimedia Commons' ? 'Vrije licentie, staat hier zelf' :
+          bron === 'Beeldbank Dalfsen' ? "CC BY-NC-SA: foto's staan hier zelf, films spelen af" :
+          bron.startsWith('YouTube') || ['Vechtdal TV', 'RTV Oost', 'Provincie Overijssel', 'DNA van Dalfsen'].includes(bron) ? 'Speelt af via officiële speler' : 'Link naar het origineel'
+        }</span></li>
+      ))}
+    </ul>
+
+    <h2>Zelf verder zoeken</h2>
+    <ul class="bronnenlijst">
+      {verkennen.map((b) => (
+        <li><strong><a href={b.url} target="_blank" rel="noopener">{b.naam}</a></strong><span>{b.wat}</span><span class="route">{b.route}</span></li>
+      ))}
+    </ul>
+
+    <h2>Iets gevonden dat hier hoort?</h2>
+    <p>
+      Ken je een foto, film of opname over Hoonhorst die hier ontbreekt? Of heb je zelf materiaal op zolder?
+      De <a href="https://www.ouddalfsen.nl/historische-werkgroep-hoonhorst/" target="_blank" rel="noopener">Historische Werkgroep Hoonhorst</a>
+      helpt graag met scannen en bewaren. Wat zij of jij vrij online zet, kan daarna ook hier verschijnen.
+    </p>
+  </div>
+</Basis>

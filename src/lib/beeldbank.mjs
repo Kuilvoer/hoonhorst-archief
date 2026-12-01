@@ -1,0 +1,76 @@
+// Hulpfuncties voor het lezen van Beeldbank Dalfsen-pagina's (ZCBS) en afbeeldingen.
+
+const ENTITEITEN = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
+const ACCENTEN = { acute: '\u0301', grave: '\u0300', uml: '\u0308', circ: '\u0302', tilde: '\u0303', cedil: '\u0327' };
+export function ontsnap(s) {
+  return s
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-zA-Z])(acute|grave|uml|circ|tilde|cedil);/g, (_, l, a) => (l + ACCENTEN[a]).normalize('NFC'))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTITEITEN[n.toLowerCase()] ?? m);
+}
+
+const tekst = (html) => ontsnap(html.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+
+/** Leest de label/waarde-rijen van een detailpagina: { Titel: '…', Datering: '…', … } */
+export function parseBbdVelden(html) {
+  const schoon = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '');
+  const velden = {};
+  for (const [, rij] of schoon.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    const cellen = [...rij.matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi)].map((m) => tekst(m[1])).filter((c) => c && c !== ':');
+    if (cellen.length >= 2 && cellen.length <= 3 && cellen[0].length < 40 && !(cellen[0] in velden)) {
+      const waarde = cellen.slice(1).join(' ').trim();
+      if (waarde && waarde.length < 2000) velden[cellen[0]] = waarde;
+    }
+  }
+  return velden;
+}
+
+/** "1985-05-31" → 1985 exact; "ca. 1950" → circa; "1950-1960" → circa (midden); "195x" → decennium. */
+export function jaarUitDatering(d = '') {
+  const s = String(d).trim();
+  if (!s) return { jaar: null, precisie: 'onbekend' };
+  const bereik = s.match(/\b(1[5-9]\d\d|20\d\d)\s*[-–]\s*(1[5-9]\d\d|20\d\d)\b/);
+  if (bereik && !/^\d{4}-\d{2}-\d{2}/.test(s)) {
+    const [a, b] = [Number(bereik[1]), Number(bereik[2])];
+    return { jaar: Math.round((a + b) / 2), precisie: 'circa' };
+  }
+  const dec = s.match(/\b(1[5-9]\d|20\d)(?:[xX]\b|\?)/);
+  if (dec) return { jaar: Number(dec[1]) * 10 + 5, precisie: 'decennium' };
+  const j = s.match(/\b(1[5-9]\d\d|20\d\d)\b/);
+  if (!j) return { jaar: null, precisie: 'onbekend' };
+  return { jaar: Number(j[1]), precisie: /ca\.?|circa|\?|±|omstreeks/i.test(s) ? 'circa' : 'exact' };
+}
+
+/** Breedte en hoogte uit een JPEG-header, zonder extra pakketten. */
+export function jpegMaat(buf) {
+  if (buf[0] !== 0xff || buf[1] !== 0xd8) return null;
+  let i = 2;
+  while (i < buf.length - 9) {
+    if (buf[i] !== 0xff) { i++; continue; }
+    const marker = buf[i + 1];
+    if (marker === 0xff) { i++; continue; } // opvulbytes
+    const lengte = buf.readUInt16BE(i + 2);
+    if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
+      return { hoogte: buf.readUInt16BE(i + 5), breedte: buf.readUInt16BE(i + 7) };
+    }
+    i += 2 + lengte;
+  }
+  return null;
+}
+
+export function youtubeIds(html) {
+  return [...new Set([...html.matchAll(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/g)].map((m) => m[1]))];
+}
+
+/** Licentie en route voor een Beeldbank-foto. Alleen een expliciete CC BY-NC-SA mag hier zelf staan. */
+export function licentieVanBbd(gebruikslicentie) {
+  return /BY-NC-SA/i.test(gebruikslicentie ?? '')
+    ? { licentie: 'cc-by-nc-sa', route: 'hosten' }
+    : { licentie: 'onbekend', route: 'linken' };
+}
+
+/** JSON veilig binnen een <script type="application/json">-blok. */
+export function jsonVoorScript(data) {
+  return JSON.stringify(data).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+}

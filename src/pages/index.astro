@@ -1,0 +1,262 @@
+---
+import Basis from '../layouts/Basis.astro';
+import Tegel from '../components/Tegel.astro';
+import Icoon from '../components/Icoon.astro';
+import { alleItems, MEDIATYPE_LABEL, url } from '../lib/items';
+import { THEMAS, PERIODES, PLAATSEN } from '../lib/classificeer.mjs';
+
+const items = await alleItems();
+const telling = Object.fromEntries(Object.keys(MEDIATYPE_LABEL).map((s) => [s, items.filter((i) => i.mediatype === s).length]));
+const soorten = Object.entries(MEDIATYPE_LABEL).filter(([s]) => telling[s] > 0);
+const themas = Object.entries(THEMAS).filter(([t]) => items.some((i) => i.thema.includes(t)));
+const periodes = PERIODES.filter((p) => items.some((i) => i.periode === p.id));
+const plaatsen = PLAATSEN.filter((p) => items.some((i) => i.plaats.includes(p)));
+
+// Muur: een gevarieerde greep uit de foto's, per thema om de beurt
+const fotos = items.filter((i) => i.route === 'hosten' && i.thumbnail && !/naturalis/i.test(i.titel));
+const perThema = Object.keys(THEMAS).map((t) => fotos.filter((f) => f.thema[0] === t));
+const muur: typeof fotos = [];
+for (let n = 0; muur.length < Math.min(36, fotos.length); n++) {
+  for (const lijst of perThema) if (lijst[n] && muur.length < 36) muur.push(lijst[n]);
+  if (n > fotos.length) break;
+}
+
+const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.straat) ?? 0) + 1) : m), new Map<string, number>())]
+  .filter(([, n]) => n >= 2).map(([s]) => s).sort((a, b) => a.localeCompare(b, 'nl'));
+---
+<Basis>
+  <section class="muur" aria-labelledby="titel">
+    <div class="muur__beelden" aria-hidden="true">
+      {muur.map((f, i) => (
+        <img src={url(f.thumbnail)} alt="" width="300" height="300" style={`--i:${i}`}
+             class={i % 7 === 0 ? 'groot' : i % 5 === 2 ? 'breed' : undefined} loading={i < 18 ? 'eager' : 'lazy'} decoding="async" />
+      ))}
+    </div>
+    <div class="muur__tekst">
+      <h1 id="titel">Hoonhorst<span>in beeld en geluid</span></h1>
+      <p>
+        {`${items.length} foto's, films, verhalen en kaarten over het dorp en de buurtschappen, uit ${new Set(items.map((i) => i.bron.split(' (')[0])).size} verschillende bronnen.`} Klik op iets om het te bekijken of af te spelen.
+      </p>
+    </div>
+  </section>
+
+  <form class="filters" id="filters" role="search" aria-label="Galerij filteren">
+    <div class="filters__rij">
+      <fieldset class="soorten">
+        <legend>Soort</legend>
+        <label class="soort"><input type="radio" name="soort" value="" checked /><span>Alles <small>{items.length}</small></span></label>
+        {soorten.map(([s, label]) => (
+          <label class="soort"><input type="radio" name="soort" value={s} /><span>{label} <small>{telling[s]}</small></span></label>
+        ))}
+      </fieldset>
+      <div class="keuzes">
+        <label>Thema
+          <select name="thema"><option value="">Alle thema's</option>{themas.map(([t, l]) => <option value={t}>{l}</option>)}</select>
+        </label>
+        <label>Periode
+          <select name="periode"><option value="">Alle periodes</option>{periodes.map((p) => <option value={p.id}>{p.label}</option>)}<option value="onbekend">Datum onbekend</option></select>
+        </label>
+        <label>Plaats
+          <select name="plaats"><option value="">Alle plaatsen</option>{plaatsen.map((p) => <option value={p}>{p}</option>)}</select>
+        </label>
+        {straten.length > 0 && (
+          <label>Straat
+            <select name="straat"><option value="">Alle straten</option>{straten.map((s) => <option value={s}>{s}</option>)}</select>
+          </label>
+        )}
+        <label>Zoeken
+          <input type="search" name="q" placeholder="bijv. molen, kerk, feest" autocomplete="off" />
+        </label>
+        <button type="reset" class="wis">Wis filters</button>
+      </div>
+    </div>
+    <p class="teller" id="teller" aria-live="polite">{items.length} items</p>
+  </form>
+
+  <section class="galerij" aria-label="Galerij">
+    <ul class="rijen" id="rijen">
+      {items.map((item, i) => <Tegel item={item} index={i} />)}
+    </ul>
+    <p class="meer" id="meer-blok" hidden>
+      <button type="button" class="knop knop--rustig" id="meer">Toon meer</button>
+    </p>
+    <div class="leeg" id="leeg" hidden>
+      <p>Niets gevonden met deze filters. Probeer een ander thema of een kortere zoekterm.</p>
+      <button type="button" class="knop knop--rustig" id="leeg-wis">Wis filters</button>
+    </div>
+  </section>
+
+  <dialog class="venster" id="venster" aria-labelledby="venster-titel">
+    <button class="venster__sluit" type="button" data-sluit aria-label="Sluiten"><Icoon naam="sluit" maat={24} /></button>
+    <button class="venster__nav venster__nav--vorige" type="button" data-stap="-1" aria-label="Vorige"><Icoon naam="links" maat={24} /></button>
+    <button class="venster__nav venster__nav--volgende" type="button" data-stap="1" aria-label="Volgende"><Icoon naam="rechts" maat={24} /></button>
+    <div class="venster__binnen">
+      <div class="venster__media" id="venster-media"></div>
+      <div class="venster__info">
+        <p class="kaartje__soort" id="venster-soort"></p>
+        <h2 id="venster-titel"></h2>
+        <p id="venster-beschrijving"></p>
+        <dl class="meta">
+          <dt>Datum</dt><dd id="venster-datum"></dd>
+          <dt data-adres>Adres</dt><dd id="venster-adres" data-adres></dd>
+          <dt>Maker</dt><dd id="venster-maker"></dd>
+          <dt>Bron</dt><dd id="venster-bron"></dd>
+          <dt>Licentie</dt><dd id="venster-licentie"></dd>
+          <dt>Thema</dt><dd id="venster-thema"></dd>
+          <dt>Plaats</dt><dd id="venster-plaats"></dd>
+        </dl>
+        <div class="knoppen">
+          <a class="knop" id="venster-origineel" target="_blank" rel="noopener">Bekijk het origineel</a>
+          <a class="knop knop--rustig" id="venster-detail">Eigen pagina</a>
+          <a class="knop knop--rustig" id="venster-kaart" target="_blank" rel="noopener">Bekijk op de kaart</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div hidden id="vensterdata" data-url={url('venster.json')}></div>
+
+  <script>
+    import { embedHtml, toestemmingHtml } from '../lib/embed';
+
+    const form = document.getElementById('filters') as HTMLFormElement;
+    const tegels = [...document.querySelectorAll<HTMLLIElement>('#rijen > .tegel')];
+    const teller = document.getElementById('teller')!;
+    const leeg = document.getElementById('leeg')!;
+    const PORTIE = 120;
+    let toonTot = PORTIE;
+    const meerBlok = document.getElementById('meer-blok')!;
+    const meer = document.getElementById('meer') as HTMLButtonElement;
+    let data: Record<string, any> = {};
+    const dataKlaar = fetch(document.getElementById("vensterdata")!.dataset.url!).then((r) => r.json()).then((d) => (data = d));
+
+    // ---------- Filteren ----------
+    function filter(nieuw = true) {
+      if (nieuw) toonTot = PORTIE;
+      const f = new FormData(form);
+      const soort = f.get('soort') as string, thema = f.get('thema') as string;
+      const periode = f.get('periode') as string, plaats = f.get('plaats') as string;
+      const straat = (f.get('straat') as string) ?? '';
+      const q = (f.get('q') as string).trim().toLowerCase();
+      let n = 0;
+      for (const t of tegels) {
+        const d = t.dataset;
+        const zichtbaar = (!soort || d.soort === soort) && (!thema || d.thema!.split(' ').includes(thema))
+          && (!periode || d.periode === periode) && (!plaats || d.plaats!.split('|').includes(plaats))
+          && (!straat || d.straat === straat)
+          && (!q || q.split(/\s+/).every((w) => d.zoek!.includes(w)));
+        t.hidden = !zichtbaar || n >= toonTot;
+        if (zichtbaar) n++;
+      }
+      teller.textContent = n === tegels.length ? `${n} items` : `${n} van ${tegels.length} items`;
+      meerBlok.hidden = n <= toonTot;
+      meer.textContent = `Toon meer (nog ${n - toonTot})`;
+      leeg.hidden = n > 0;
+      const params = new URLSearchParams();
+      for (const [k, v] of f) if (v) params.set(k, v as string);
+      history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+    }
+    form.addEventListener('input', () => filter());
+    meer.addEventListener('click', () => {
+      toonTot += PORTIE;
+      filter(false);
+      // focus naar de eerste nieuwe tegel, zodat toetsenbordgebruikers verder kunnen
+      const nieuw = tegels.filter((t) => !t.hidden)[toonTot - PORTIE];
+      nieuw?.querySelector<HTMLElement>('button, a')?.focus();
+    });
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(() => filter()));
+    document.getElementById('leeg-wis')!.addEventListener('click', () => form.reset());
+
+    // Filters uit de adresbalk overnemen
+    const start = new URLSearchParams(location.search);
+    for (const [k, v] of start) {
+      const veld = form.elements.namedItem(k);
+      if (veld instanceof RadioNodeList) veld.value = v;
+      else if (veld instanceof HTMLInputElement || veld instanceof HTMLSelectElement) veld.value = v;
+    }
+    filter(false);
+
+    // ---------- Venster ----------
+    const venster = document.getElementById('venster') as HTMLDialogElement;
+    const media = document.getElementById('venster-media')!;
+    const $ = (id: string) => document.getElementById(`venster-${id}`)!;
+    let huidige: string | null = null;
+    let opener: HTMLElement | null = null;
+
+    function zichtbareIds() {
+      return tegels.filter((t) => !t.hidden && data[t.dataset.id!]).map((t) => t.dataset.id!);
+    }
+
+    function toon(id: string) {
+      const it = data[id];
+      if (!it) return;
+      huidige = id;
+      $('soort').textContent = it.soort;
+      $('titel').textContent = it.titel;
+      $('beschrijving').textContent = it.beschrijving;
+      $('beschrijving').hidden = !it.beschrijving;
+      $('datum').textContent = it.datum;
+      $('adres').textContent = it.adres;
+      venster.querySelectorAll<HTMLElement>('[data-adres]').forEach((e) => (e.hidden = !it.adres));
+      $('maker').textContent = it.maker;
+      $('bron').textContent = it.bron;
+      $('licentie').innerHTML = '';
+      if (it.licentie_url) {
+        const a = document.createElement('a'); a.href = it.licentie_url; a.textContent = it.licentie; a.target = '_blank'; a.rel = 'noopener';
+        $('licentie').append(a);
+      } else $('licentie').textContent = it.licentie;
+      $('thema').textContent = it.thema;
+      $('plaats').textContent = it.plaats;
+      ($('origineel') as HTMLAnchorElement).href = it.bron_url;
+      ($('detail') as HTMLAnchorElement).href = it.detail;
+      const kaart = $('kaart') as HTMLAnchorElement;
+      kaart.hidden = !it.kaart;
+      if (it.kaart) { kaart.href = it.kaart; kaart.textContent = it.kaart_tekst; }
+
+      if (it.route === 'hosten') {
+        media.innerHTML = '';
+        const img = new Image();
+        img.src = it.beeld; img.alt = it.titel + (it.beschrijving ? `. ${it.beschrijving}` : '');
+        media.append(img);
+      } else {
+        media.innerHTML = toestemmingHtml(it);
+        media.querySelector('button')?.addEventListener('click', () => {
+          media.innerHTML = embedHtml(it.embed, it.titel);
+        });
+      }
+      const ids = zichtbareIds();
+      venster.querySelectorAll<HTMLButtonElement>('[data-stap]').forEach((b) => (b.hidden = ids.length < 2));
+    }
+
+    document.getElementById('rijen')!.addEventListener('click', async (e) => {
+      const knop = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-open]');
+      if (!knop) return;
+      opener = knop;
+      await dataKlaar;
+      toon(knop.dataset.open!);
+      venster.showModal();
+    });
+
+    function stap(richting: number) {
+      const ids = zichtbareIds();
+      const i = ids.indexOf(huidige!);
+      toon(ids[(i + richting + ids.length) % ids.length]);
+    }
+    venster.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === venster || t.closest('[data-sluit]')) venster.close();
+      const s = t.closest<HTMLElement>('[data-stap]');
+      if (s) stap(Number(s.dataset.stap));
+    });
+    venster.addEventListener('keydown', (e) => {
+      if ((e.target as HTMLElement).tagName === 'IFRAME') return;
+      if (e.key === 'ArrowRight') stap(1);
+      if (e.key === 'ArrowLeft') stap(-1);
+    });
+    venster.addEventListener('close', () => {
+      media.innerHTML = ''; // stopt video/geluid
+      opener?.focus();
+    });
+  </script>
+</Basis>

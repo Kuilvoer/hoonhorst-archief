@@ -1,0 +1,81 @@
+---
+import Basis from '../layouts/Basis.astro';
+import kranten from '../data/kranten.json';
+
+type Artikel = { kop: string; datum: string; krant: string; url: string };
+const artikelen = (kranten.artikelen as Artikel[]).filter((a) => /^\d{4}/.test(a.datum) && /^https:\/\//i.test(a.url));
+const perDecennium = new Map<string, Artikel[]>();
+for (const a of artikelen) {
+  const d = `${a.datum.slice(0, 3)}0`;
+  perDecennium.set(d, [...(perDecennium.get(d) ?? []), a]);
+}
+const max = Math.max(...[...perDecennium.values()].map((l) => l.length));
+// Tijdas zonder gaten: ook decennia zonder artikelen tonen (als lege staaf)
+const decennia = [...perDecennium.keys()].map(Number);
+const alleDecennia: [string, number][] = [];
+for (let d = Math.min(...decennia); d <= Math.max(...decennia); d += 10) alleDecennia.push([String(d), perDecennium.get(String(d))?.length ?? 0]);
+const datumTekst = (d: string) => new Date(d).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Basis titel="In de krant" beschrijving={`${artikelen.length} krantenartikelen met Hoonhorst in de kop, van ${artikelen[0]?.datum.slice(0, 4)} tot ${artikelen.at(-1)?.datum.slice(0, 4)}.`}>
+  <div class="pagina">
+    <h1>Hoonhorst in de krant</h1>
+    <p class="inleiding">
+      {artikelen.length} artikelen uit oude kranten met Hoonhorst in de kop. Van voetbaluitslagen en verlotingen tot
+      dorpsnieuws. Klik op een kop om het artikel te lezen bij Delpher, de krantenbank van de Koninklijke Bibliotheek.
+    </p>
+
+    <figure class="grafiek">
+      <figcaption>Artikelen met Hoonhorst in de kop, per decennium. Lege jaren betekenen meestal dat Delpher die kranten (nog) niet heeft gedigitaliseerd, niet dat er niets gebeurde. De lijst hieronder geeft dezelfde aantallen.</figcaption>
+      <div class="staven">
+        {alleDecennia.map(([d, n]) => (
+          n > 0 ? (
+            <a href={`#jaren-${d}`} class={`staaf${n === max ? ' staaf--max' : ''}`} style={`--h:${Math.max(2, (n / max) * 100)}%`}
+               aria-label={`${d}–${Number(d) + 9}: ${n} ${n === 1 ? 'artikel' : 'artikelen'}`}>
+              <span class="staaf__n" aria-hidden="true">{n}</span>
+              <span class="staaf__balk" aria-hidden="true"></span>
+              <span class="staaf__jaar" aria-hidden="true">{d}</span>
+            </a>
+          ) : (
+            <span class="staaf staaf--leeg" aria-label={`${d}–${Number(d) + 9}: geen artikelen`} role="img">
+              <span class="staaf__n" aria-hidden="true">0</span>
+              <span class="staaf__balk" aria-hidden="true"></span>
+              <span class="staaf__jaar" aria-hidden="true">{d}</span>
+            </span>
+          )
+        ))}
+      </div>
+    </figure>
+
+    <label class="krantzoek">Zoek in de koppen
+      <input type="search" id="krantzoek" placeholder="bijv. voetbal, kerk, brand" autocomplete="off" />
+    </label>
+    <p class="teller" id="krantteller" aria-live="polite"></p>
+
+    {[...perDecennium].map(([d, lijst]) => (
+      <section id={`jaren-${d}`} class="decennium">
+        <h2>{d}–{Number(d) + 9} <small>{lijst.length} {lijst.length === 1 ? 'artikel' : 'artikelen'}</small></h2>
+        <ol class="krantenlijst">
+          {lijst.map((a) => (
+            <li data-kop={`${a.kop} ${a.krant}`.toLowerCase()}>
+              <a href={a.url} target="_blank" rel="noopener">{a.kop}</a>
+              <span>{a.krant}, <time datetime={a.datum}>{datumTekst(a.datum)}</time></span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    <p class="bronregel">Gegevens: Delpher, Koninklijke Bibliotheek. Opgehaald op {kranten.opgehaald}. De artikelen zelf staan bij Delpher.</p>
+  </div>
+  <script>
+    const veld = document.getElementById('krantzoek') as HTMLInputElement;
+    const regels = [...document.querySelectorAll<HTMLLIElement>('.krantenlijst li')];
+    const teller = document.getElementById('krantteller')!;
+    veld.addEventListener('input', () => {
+      const q = veld.value.trim().toLowerCase();
+      let n = 0;
+      for (const r of regels) { const ok = !q || r.dataset.kop!.includes(q); r.hidden = !ok; if (ok) n++; }
+      document.querySelectorAll<HTMLElement>('.decennium').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
+      teller.textContent = q ? `${n} artikelen gevonden` : '';
+    });
+  </script>
+</Basis>

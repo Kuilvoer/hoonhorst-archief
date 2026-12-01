@@ -1,0 +1,383 @@
+# Handmatig samengestelde items. Elk item is op de genoemde datum geopend en gecontroleerd.
+# route: embedden = afspelen via officiële speler (alleen als uploader de rechthebbende is)
+#        linken   = alleen beschrijving + link, geen kopie of thumbnail
+
+# ---------- Video (afspeelbaar) ----------
+- id: yt-hoonhorst-255-jaar
+  titel: Hoonhorst 255 jaar
+  beschrijving: Videoverslag van het dorp dat in 2025 zijn 255-jarig bestaan vierde. Ook gedeeld op DalfsenNet.
+  mediatype: video
+  jaar: 2025
+  precisie: exact
+  thema: [feest]
+  bron: YouTube (hgfoto01)
+  bron_url: https://www.youtube.com/watch?v=MUTSFCCAV9s
+  maker: hgfoto01
+  kanaal: hgfoto01
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: MUTSFCCAV9s }
+  uitgelicht: true
+
+- id: yt-dorpsfeest-250-jaar
+  titel: Dorpsfeest Hoonhorst 250 jaar
+  beschrijving: Reportage van Vechtdal TV over het dorpsfeest rond het 250-jarig bestaan van Hoonhorst.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [feest]
+  bron: Vechtdal TV (RTV4)
+  bron_url: https://www.youtube.com/watch?v=1cx0XdVS2vQ
+  maker: RTV4 / Vechtdal TV
+  kanaal: Vechtdal TV
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: 1cx0XdVS2vQ }
+
+- id: yt-sproeifeest-2026
+  titel: Brommertocht Sproeifeest Hoonhorst 2026
+  beschrijving: De brommertocht van het Sproeifeest in 2026, gefilmd door Vechtdal TV.
+  mediatype: video
+  jaar: 2026
+  precisie: exact
+  thema: [feest]
+  bron: Vechtdal TV (RTV4)
+  bron_url: https://www.youtube.com/watch?v=yhJe_Nhf3iY
+  maker: RTV4 / Vechtdal TV
+  kanaal: Vechtdal TV
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: yhJe_Nhf3iY }
+  uitgelicht: true
+
+- id: yt-hooirox
+  titel: Hooirox Hoonhorst
+  beschrijving: Hooirox, de plattelandsversie van een fitnesswedstrijd, in en rond Hoonhorst.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [feest]
+  bron: Vechtdal TV (RTV4)
+  bron_url: https://www.youtube.com/watch?v=PFzPHWh2ehE
+  maker: RTV4 / Vechtdal TV
+  kanaal: Vechtdal TV
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: PFzPHWh2ehE }
+
+- id: yt-pantry-streekwinkel
+  titel: Pantry streekwinkel Hoonhorst geopend
+  beschrijving: Opening van een onbemande winkel met streekproducten in Hoonhorst.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, boerderij]
+  bron: Vechtdal TV (RTV4)
+  bron_url: https://www.youtube.com/watch?v=B_T6VrhfXN0
+  maker: RTV4 / Vechtdal TV
+  kanaal: Vechtdal TV
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: B_T6VrhfXN0 }
+
+- id: yt-zaal-kappers-koninklijk
+  titel: Zaal Kappers in Hoonhorst nu Koninklijk
+  beschrijving: Het café-restaurant van het dorp krijgt het predicaat Koninklijk. Reportage van RTV Oost.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, feest]
+  bron: RTV Oost
+  bron_url: https://www.youtube.com/watch?v=4cpwZPLa2Yc
+  maker: RTV Oost
+  kanaal: RTV Oost
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: 4cpwZPLa2Yc }
+  uitgelicht: true
+
+- id: yt-lubbers
+  titel: "Hoonhorst aangeslagen na overlijden oud-premier Lubbers"
+  beschrijving: Oud-premier Ruud Lubbers had een tweede huis in Hoonhorst. Dorpsgenoten reageren op zijn overlijden in 2018. Reportage van RTV Oost.
+  mediatype: video
+  jaar: 2018
+  precisie: exact
+  thema: [dorp]
+  bron: RTV Oost
+  bron_url: https://www.youtube.com/watch?v=9fjSWBAhqp0
+  maker: RTV Oost
+  kanaal: RTV Oost
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: 9fjSWBAhqp0 }
+
+- id: yt-duurzaam-hoonhorst
+  titel: Duurzaam Hoonhorst
+  beschrijving: Animatie van de Provincie Overijssel over Hoonhorst als duurzaam dorp.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [dorp]
+  bron: Provincie Overijssel
+  bron_url: https://www.youtube.com/watch?v=TlBQLlr3xLY
+  maker: Provincie Overijssel
+  kanaal: Provincie Overijssel
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: TlBQLlr3xLY }
+
+- id: yt-loonbedrijf-velthuis
+  titel: Loonbedrijf Velthuis Hoonhorst
+  beschrijving: Gras oogsten met een loonbedrijf uit Hoonhorst, gefilmd door Michel Velderman.
+  mediatype: video
+  jaar: null
+  precisie: onbekend
+  thema: [boerderij]
+  bron: YouTube (Michel Velderman foto en film)
+  bron_url: https://www.youtube.com/watch?v=xR2j1NjBiVE
+  maker: Michel Velderman
+  kanaal: michel velderman foto en film
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: xR2j1NjBiVE }
+
+- id: yt-hoonhorst-250-jaar-koopman
+  titel: Hoonhorst 250 jaar!
+  beschrijving: Wat betekent het om Hoonhorster te zijn? Een aflevering uit januari 2020. De uploader is niet zeker de maker, daarom alleen een link.
+  mediatype: video
+  jaar: 2020
+  precisie: exact
+  thema: [feest, dorp]
+  bron: YouTube
+  bron_url: https://www.youtube.com/watch?v=lA0r3netTlI
+  maker: onbekend (geüpload door Anneke de Jong)
+  licentie: alle-rechten
+  route: linken
+
+# ---------- Geluid ----------
+- id: spotify-vrijheid-gerard-broeks
+  titel: "Vrijheid is nooit af – het verhaal van Gerard Broeks uit Hoonhorst"
+  beschrijving: Aflevering 5 van de podcast van DNA van Dalfsen bij 80 jaar vrijheid. Gerard Broeks uit Hoonhorst vertelt zijn verhaal.
+  mediatype: audio
+  jaar: 2025
+  precisie: exact
+  thema: [oorlog, verhalen]
+  bron: DNA van Dalfsen
+  bron_url: https://dnavandalfsen.nl/bezienswaardigheden/podcast-80-jaar-vrijheid-aflevering-5-hoonhorst/
+  maker: DNA van Dalfsen
+  kanaal: DNA van Dalfsen (Spotify)
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: spotify, id: 6fFnXEZLFn1wxFE7sHfl0j }
+  uitgelicht: true
+
+# ---------- Films bij Beeldbank Dalfsen (alleen link) ----------
+- id: bbd-films-hoonhorst
+  titel: Alle films over Hoonhorst bij Beeldbank Dalfsen
+  beschrijving: Zoekresultaat met filmfragmenten over Hoonhorst, waaronder oorlog, festiviteiten en dagelijks leven.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [dorp]
+  bron: Beeldbank Dalfsen (Historische Kring Dalfsen)
+  bron_url: https://www.beeldbankdalfsen.nl/cgi-bin/films.pl?search=hoonhorst&veld=all&display=list
+  maker: Historische Kring Dalfsen
+  licentie: cc-by-nc-sa
+  route: linken
+
+- id: bbd-gebouwen
+  titel: Gebouwenregister Beeldbank Dalfsen
+  beschrijving: Register van gebouwen in de gemeente Dalfsen met historische foto's, ook van panden in Hoonhorst.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [dorp]
+  bron: Beeldbank Dalfsen (Historische Kring Dalfsen)
+  bron_url: https://www.beeldbankdalfsen.nl/cgi-bin/gebouwen2.pl
+  maker: Historische Kring Dalfsen
+  licentie: cc-by-nc-sa
+  route: linken
+
+# ---------- Verhalen en artikelen (alleen link) ----------
+- id: hkd-historie-westerhof
+  titel: Historie Hoonhorst door historicus Derk Westerhof
+  beschrijving: De geschiedenis van Hoonhorst beschreven door historicus Derk Westerhof, op de site van de Historische Kring Dalfsen.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [verhalen, kerk]
+  bron: Historische Kring Dalfsen
+  bron_url: https://www.ouddalfsen.nl/historie-hoonhorst-door-historicus-derk-westerhof/
+  maker: Derk Westerhof
+  licentie: alle-rechten
+  route: linken
+  uitgelicht: true
+
+- id: hkd-werkgroep-hoonhorst
+  titel: Historische Werkgroep Hoonhorst
+  beschrijving: De werkgroep die de geschiedenis van Hoonhorst onderzoekt en bewaart. Heb je oude foto's of verhalen? Hier vind je hen.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [verhalen]
+  bron: Historische Kring Dalfsen
+  bron_url: https://www.ouddalfsen.nl/historische-werkgroep-hoonhorst/
+  maker: Historische Kring Dalfsen
+  licentie: alle-rechten
+  route: linken
+
+- id: hkd-cartografie
+  titel: Oude kaarten van Dalfsen en omgeving
+  beschrijving: Historische kaarten, waaronder de kadastrale kaart van 1832, verzameld door de Historische Kring Dalfsen.
+  mediatype: kaart
+  jaar: 1832
+  precisie: circa
+  thema: [landschap]
+  bron: Historische Kring Dalfsen
+  bron_url: https://www.ouddalfsen.nl/collecties/cartografie/
+  maker: Historische Kring Dalfsen
+  licentie: alle-rechten
+  route: linken
+
+- id: dalfsennet-de-kuile
+  titel: De (ter) Kuile, een verdwenen havezate bij Hoonhorst
+  beschrijving: Artikel op DalfsenNet over havezate De Kuile, die niet meer bestaat.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [landgoed]
+  plaats: [De Kuile]
+  bron: DalfsenNet
+  bron_url: https://www.dalfsennet.nl/nieuws/294893/de-ter-kuile-een-verdwenen-havezate-bij-hoonhorst.html
+  maker: DalfsenNet
+  licentie: alle-rechten
+  route: linken
+
+- id: dalfsennet-den-aalshorst
+  titel: Levensverhaal van een landgoed – Den Aalshorst
+  beschrijving: Artikel op DalfsenNet over de geschiedenis van landgoed Den Aalshorst.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [landgoed]
+  plaats: [Den Aalshorst]
+  bron: DalfsenNet
+  bron_url: https://www.dalfsennet.nl/nieuws/415298/levensverhaal-van-een-landgoed-den-aalshorst.html
+  maker: DalfsenNet
+  licentie: alle-rechten
+  route: linken
+
+- id: dalfsennet-hoonhorst-nieuws
+  titel: Actueel nieuws uit Hoonhorst
+  beschrijving: Alle berichten over Hoonhorst op DalfsenNet, het nieuws van vandaag dat morgen geschiedenis is.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [dorp]
+  bron: DalfsenNet
+  bron_url: https://www.dalfsennet.nl/category/regio/hoonhorst
+  maker: DalfsenNet
+  licentie: alle-rechten
+  route: linken
+
+- id: hartvanhoonhorst-historie
+  titel: Historie van het hart van Hoonhorst
+  beschrijving: De geschiedenis van het dorpshart, verteld op de site Hart van Hoonhorst.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, verhalen]
+  bron: Hart van Hoonhorst
+  bron_url: https://www.hartvanhoonhorst.nl/historie
+  maker: Hart van Hoonhorst
+  licentie: alle-rechten
+  route: linken
+
+- id: hierinsalland-hoonhorst
+  titel: Hoe mooi is Salland? Hoonhorst bijvoorbeeld
+  beschrijving: Een portret van het dorp door Hier in Salland.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, landschap]
+  bron: Hier in Salland
+  bron_url: https://hierinsalland.nl/hoe-mooi-is-salland-hoonhorst-bijvoorbeeld/
+  maker: Hier in Salland
+  licentie: alle-rechten
+  route: linken
+
+- id: rtv4-starterswoningen
+  titel: Protestactie jongeren gaf aanzet tot tien starterswoningen
+  beschrijving: Hoe een actie van jongeren uit Hoonhorst leidde tot nieuwe starterswoningen. Artikel van RTV4.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [dorp]
+  bron: RTV4
+  bron_url: https://www.rtv4.nl/rtv4-v1/nieuws/protestactie-jongeren-gaf-aanzet-tot-tien-starterswoningen-in-hoonhorst/
+  maker: RTV4
+  licentie: alle-rechten
+  route: linken
+
+- id: hvn-v2-raket
+  titel: Vijf mannen bouwen reusachtige V2-raket voor dorpsfeest
+  beschrijving: Voor het feest rond 255 jaar Hoonhorst bouwden dorpsgenoten een replica van een V2-raket uit de Tweede Wereldoorlog. Artikel van Hart van Nederland.
+  mediatype: artikel
+  jaar: 2025
+  precisie: exact
+  thema: [feest, oorlog]
+  bron: Hart van Nederland
+  bron_url: https://www.hartvannederland.nl/entertainment/evenementen/artikelen/overijssel-hoonhorst-dorp-v2-raket-replica-dorpsfeest-woii
+  maker: Hart van Nederland
+  licentie: alle-rechten
+  route: linken
+
+- id: mip-dalfsen
+  titel: Monumenten Inventarisatie Project – Dalfsen
+  beschrijving: Beschrijving van de historische bebouwing in de gemeente Dalfsen, waaronder Hoonhorst (PDF).
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, kerk]
+  bron: MIP Overijssel
+  bron_url: https://020apps.nl/mip/beschrijvingen/Dalfsen.pdf
+  maker: Monumenten Inventarisatie Project
+  licentie: alle-rechten
+  route: linken
+
+# ---------- Grote collecties ----------
+- id: delpher-hoonhorst
+  titel: Hoonhorst in oude kranten (Delpher)
+  beschrijving: Zoek in miljoenen gedigitaliseerde kranten van de Koninklijke Bibliotheek naar Hoonhorst. Probeer ook de oude spelling Hogenhorst.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [verhalen]
+  bron: Delpher (Koninklijke Bibliotheek)
+  bron_url: https://www.delpher.nl/nl/kranten/results?query=Hoonhorst
+  maker: Koninklijke Bibliotheek
+  licentie: onbekend
+  route: linken
+
+- id: topotijdreis
+  titel: Topotijdreis – 200 jaar kaarten
+  beschrijving: Bekijk Hoonhorst op topografische kaarten van ruim 200 jaar en zie het landschap veranderen.
+  mediatype: kaart
+  jaar: null
+  precisie: onbekend
+  thema: [landschap]
+  bron: Kadaster
+  bron_url: https://www.topotijdreis.nl/
+  maker: Kadaster
+  licentie: onbekend
+  route: linken

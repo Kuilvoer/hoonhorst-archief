@@ -1,0 +1,69 @@
+---
+import Icoon from './Icoon.astro';
+import { MEDIATYPE_ENKEL, jaarTekst, url, type Item } from '../lib/items';
+
+interface Props { item: Item; index: number }
+const { item, index } = Astro.props;
+
+const heeftBeeld = item.route === 'hosten' && item.thumbnail;
+const ratio = heeftBeeld && item.breedte && item.hoogte ? item.breedte / item.hoogte : item.mediatype === 'video' || item.mediatype === 'audio' ? 16 / 9 : 4 / 3;
+const r = Math.min(Math.max(ratio, 0.6), 2.6).toFixed(3);
+const isLink = item.route === 'linken';
+const variant = isLink && item.mediatype === 'video' ? 'video-link' : isLink && item.mediatype === 'kaart' ? 'kaart-link' : item.mediatype;
+const icoon = { video: isLink ? 'film' : 'speel', audio: 'geluid', artikel: 'verhaal', collectie: 'collectie', kaart: 'kaart', foto: 'collectie' }[item.mediatype] as any;
+const soortTekst = isLink ? `${MEDIATYPE_ENKEL[item.mediatype]} bij ${item.bron.split(' (')[0]}` : item.route === 'embedden' ? `${MEDIATYPE_ENKEL[item.mediatype]}, speelt hier af` : MEDIATYPE_ENKEL[item.mediatype];
+const label = `${item.titel}. ${soortTekst}. ${jaarTekst(item)}.`;
+// Deterministische 'golf' voor geluidstegels
+const golf = Array.from({ length: 28 }, (_, i) => 20 + Math.round(Math.abs(Math.sin(i * 1.7 + item.titel.length)) * 80));
+---
+<li
+  class={`tegel tegel--${variant}`}
+  style={`--r:${r}`}
+  data-id={item.id}
+  data-soort={item.mediatype}
+  data-thema={item.thema.join(' ')}
+  data-plaats={item.plaats.join('|')}
+  data-periode={item.periode}
+  data-straat={item.straat ?? ''}
+  data-zoek={`${item.titel} ${item.beschrijving} ${item.maker} ${item.bron} ${item.adres ?? ''} ${item.rubriek ?? ''} ${item.jaar ?? ''}`.toLowerCase()}
+>
+  {isLink ? (
+    <a class="tegel__link" href={item.bron_url} target="_blank" rel="noopener" aria-label={`${label} Opent ${item.bron} in een nieuw tabblad.`}>
+      <div class="kaartje">
+        <p class="kaartje__soort"><Icoon naam={icoon} /> {soortTekst}</p>
+        <h3 class="kaartje__titel">{item.titel}</h3>
+        <p class="kaartje__bron">{item.bron} <Icoon naam="extern" maat={15} /></p>
+      </div>
+    </a>
+  ) : (
+    <button type="button" data-open={item.id} aria-label={label} aria-haspopup="dialog">
+      {heeftBeeld ? (
+        <>
+          <img
+            src={url(item.thumbnail)}
+            width={500}
+            height={Math.round(500 / Number(r))}
+            alt=""
+            loading={index < 12 ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+          <span class="tegel__bijschrift" aria-hidden="true">{item.titel}</span>
+        </>
+      ) : item.mediatype === 'audio' ? (
+        <div class="kaartje">
+          <p class="kaartje__soort"><Icoon naam="geluid" /> Geluid, speelt hier af</p>
+          <div class="golf" aria-hidden="true">{golf.map((h) => <i style={`height:${h}%`} />)}</div>
+          <h3 class="kaartje__titel">{item.titel}</h3>
+        </div>
+      ) : (
+        <div class="kaartje">
+          <span class="speel" aria-hidden="true"><Icoon naam="speel" maat={26} /></span>
+          <div>
+            <h3 class="kaartje__titel">{item.titel}</h3>
+            <p class="kaartje__bron">{item.kanaal ?? item.bron}, {jaarTekst(item).toLowerCase()}</p>
+          </div>
+        </div>
+      )}
+    </button>
+  )}
+</li>

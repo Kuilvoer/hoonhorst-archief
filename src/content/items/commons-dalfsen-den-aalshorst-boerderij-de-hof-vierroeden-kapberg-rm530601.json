@@ -1,0 +1,33 @@
+{
+  "titel": "Dalfsen, Den Aalshorst, boerderij De Hof vierroeden kapberg RM530601",
+  "beschrijving": "This is an image of rijksmonument number 530601Information from structured data: location of creation: Dalfsen→Overijssel→Netherlands depicts instance of: Q17610294→farm",
+  "mediatype": "foto",
+  "jaar": 2013,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Wikimedia Commons",
+  "bron_url": "https://commons.wikimedia.org/wiki/File:Dalfsen,_Den_Aalshorst,_boerderij_De_Hof_vierroeden_kapberg_RM530601.jpg",
+  "maker": "Friesburg",
+  "licentie": "cc-by-sa",
+  "licentie_tekst": "CC BY-SA 3.0 nl",
+  "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "route": "hosten",
+  "bestand": "media/commons/commons-dalfsen-den-aalshorst-boerderij-de-hof-vierroeden-kapberg-rm530601-1280.jpg",
+  "thumbnail": "media/commons/commons-dalfsen-den-aalshorst-boerderij-de-hof-vierroeden-kapberg-rm530601-500.jpg",
+  "breedte": 3648,
+  "hoogte": 2736,
+  "coordinaten": [
+    52.4851497,
+    6.2489467
+  ],
+  "commons_categorieen": [
+    "De Aalshorst",
+    "Hay barracks in Overijssel"
+  ],
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}

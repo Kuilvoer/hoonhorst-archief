@@ -1,0 +1,33 @@
+{
+  "titel": "Dalfsen, Den Aalshorst kapberg RM528714 (1)",
+  "beschrijving": "This is an image of rijksmonument number 528714Information from structured data: location of creation: Dalfsen→Overijssel→Netherlands depicts instance of: Q17607623→farmhouse",
+  "mediatype": "foto",
+  "jaar": 2013,
+  "precisie": "exact",
+  "thema": [],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Wikimedia Commons",
+  "bron_url": "https://commons.wikimedia.org/wiki/File:Dalfsen,_Den_Aalshorst_kapberg_RM528714_(1).jpg",
+  "maker": "Friesburg",
+  "licentie": "cc-by-sa",
+  "licentie_tekst": "CC BY-SA 3.0 nl",
+  "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "route": "hosten",
+  "bestand": "media/commons/commons-dalfsen-den-aalshorst-kapberg-rm528714-1-1280.jpg",
+  "thumbnail": "media/commons/commons-dalfsen-den-aalshorst-kapberg-rm528714-1-500.jpg",
+  "breedte": 2768,
+  "hoogte": 3672,
+  "coordinaten": [
+    52.4851497,
+    6.2489467
+  ],
+  "commons_categorieen": [
+    "De Aalshorst",
+    "Hay barracks in Overijssel"
+  ],
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-01"
+}
