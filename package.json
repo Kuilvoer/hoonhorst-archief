@@ -9,6 +9,8 @@
     "preview": "astro preview",
     "test": "vitest run",
     "harvest:commons": "node scripts/harvest-commons.mjs",
+    "harvest:europeana": "node scripts/harvest-europeana.mjs",
+    "harvest:vvhoonhorst": "node scripts/harvest-vvhoonhorst.mjs",
     "harvest:beeldbank": "node scripts/harvest-beeldbank.mjs",
     "harvest:delpher": "node scripts/harvest-delpher.mjs",
     "harvest:gebouwen": "node scripts/harvest-gebouwen.mjs",
