@@ -1,5 +1,5 @@
 // Haalt foto's uit oude, verdwenen websites uit het dorp via het Internet Archive
-// (hoonhorst.nl 2002-2014, sproeifeest.nl 2003-2014, ttvhoonhorst.nl 2004-2006).
+// (hoonhorst.nl 2002-2014, sproeifeest.nl 2003-2014, ttvhoonhorst.nl 2004-2006, en websites van verenigingen).
 // Met toestemming (src/data/toestemming-dorp.json). Per album hooguit MAX_PER_ALBUM foto's,
 // verspreid over het album; dubbele bestanden worden overgeslagen.
 // Gebruik: node scripts/harvest-wayback.mjs
@@ -56,15 +56,31 @@ const ALBUMS = [
   [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2022\/0[89]\/DSC\d+(-scaled)?\.jpg/i, 'Kachel FM', ['feest'], 2022],
   [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2023\/08\/DSC00028_2048px\.jpg/i, 'Kachel FM', ['feest'], 2023],
   [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2023\/09\/.*Still/i, 'Kachel FM', ['feest'], 2023],
+  [/debergruiters\.nl(:80)?\/.*lemelerveld(%20| )1957/i, 'De Bergruiters in Lemelerveld', ['sport'], 1957],
+  [/debergruiters\.nl(:80)?\/.*21(%20| )okt(%20| )1985/i, 'De Bergruiters', ['sport'], 1985],
+  [/debergruiters\.nl(:80)?\/.*aug(%20| )1995/i, 'De Bergruiters', ['sport'], 1995],
+  [/debergruiters\.nl(:80)?\/.*intocht(%20| )pastoor/i, 'De Bergruiters bij de intocht van de pastoor', ['sport'], null],
+  [/debergruiters\.nl(:80)?\/.*parade(%20| )in(%20| )Hoonhorst/i, 'Parade van De Bergruiters in Hoonhorst', ['sport'], null],
+  [/debergruiters\.nl(:80)?\/.*Bathmen(%20| )2008/i, 'Jan Diepman van De Bergruiters in Bathmen', ['sport'], 2008],
+  [/debergruiters\.nl(:80)?\/.*Feestavond(%20| )2012/i, 'Feestavond van De Bergruiters', ['sport'], 2012],
+  [/molenvanfakkert\.nl(:80)?\/images\/Large_7_(93|115)_L_/i, 'Molen van Fakkert', ['dorp'], null],
+  [/melkhuussie\.nl(:80)?\/wp-content\/uploads\/20\d\d\/\d\d\/IMG_2019\d{4}_(?!.*-\d+x\d+\.)/i, "Tennisvereniging 't Melkhuussie", ['sport'], 2019],
+  [/melkhuussie\.nl(:80)?\/wp-content\/uploads\/2022\/10\/(?!.*-\d+x\d+\.)/i, "Tennisvereniging 't Melkhuussie", ['sport'], 2022],
+  [/melkhuussie\.nl(:80)?\/wp-content\/uploads\/2024\/(05|11)\/(?!.*-\d+x\d+\.)/i, "Tennisvereniging 't Melkhuussie", ['sport'], 2024],
+  [/oranjeverenigingHoonhorst\.nl(:80)?\/wp-content\/uploads\/2017\/04\/Koningsspelen/i, 'Koningsspelen en ontbijt', ['feest', 'school'], 2017],
   [/ttvhoonhorst\.nl(:80)?\/(Afbeeldingen\/)?(\d{3}-\d{4}_IMG|DSC\d+|heren1)\.JPG/i, 'TTV Hoonhorst', ['sport'], null],
 ];
 // Na controle met het oog uitgesloten (begin van de sha1): ansichtkaart uit Einbeck, flyers en posters,
 // sponsorshirt, een tekening en twee bosfoto's zonder duidelijke relatie met het album.
-const UITSLUITEN = ['4f90c64c', 'f929720d', '299b6ee1', '2f00e109','30ffe566','684561b3','01fb1d2f','6312d0e8'];
+const UITSLUITEN = ['4f90c64c', 'f929720d', '299b6ee1', '2f00e109','30ffe566','684561b3','01fb1d2f','6312d0e8',
+  // verenigingssites: schilderijen van een expositie in de molen, cheques, flyers, spandoeken, dubbele knipsels
+  'a95fd276','1ad79194','4b0b8a93','14258f80','22e08625','40db93ab','587713c6','5bbddc2b','70f2b184','7462c5e6','9ae48b69','bdc6053b','d760aa2f','4110a52b','49179c9c','4bb4d91a','5408a6b5','80badbf4','88cd5693','89546409','9b60a85a','c38f0d93','f40ae019'];
+// Bij deze sites alleen de oude versies (tot 2016); de nieuwere staan nog online.
+const OUDE_SITES = ['hoonhorst.nl', 'sproeifeest.nl', 'ttvhoonhorst.nl'];
 const SITES = process.env.SITES ? process.env.SITES.split(',') : ['hoonhorst.nl', 'sproeifeest.nl', 'ttvhoonhorst.nl'];
 
 async function cdx(site) {
-  const u = `https://web.archive.org/cdx/search/cdx?url=${site}*&collapse=urlkey&fl=timestamp,original,length&filter=mimetype:image/jpeg&filter=statuscode:200&limit=5000${site === 'hoonhakkers.nl' || site === 'kachelfm.nl' ? '' : '&to=2016'}`;
+  const u = `https://web.archive.org/cdx/search/cdx?url=${site}*&collapse=urlkey&fl=timestamp,original,length&filter=mimetype:image/jpeg&filter=statuscode:200&limit=5000${OUDE_SITES.includes(site) ? '&to=2016' : ''}`;
   for (let poging = 1; poging <= 4; poging++) {
     try {
       const t = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(240000) }).then((r) => r.text());

@@ -5,6 +5,8 @@ import { tijdlijn } from '../lib/tijdlijn.mjs';
 import { alleKoppen, dalfserPerDecennium } from '../lib/koppen';
 import register from '../data/gebouwen.json';
 import gebeurtenisData from '../data/gebeurtenissen.json';
+import dorp from '../data/dorpsgebouwen.json';
+const gebouwNaam = new Map(dorp.gebouwen.map((g) => [g.id, g.naam]));
 
 const items = await alleItems();
 const koppen = alleKoppen();
@@ -32,11 +34,11 @@ const filterLink = (d: string) => url(`?decennium=${Number(d) < 1900 ? 'voor-190
             {p.gebeurtenissen.length > 0 && (
               <ol class="gebeurtenissen">
                 {p.gebeurtenissen.map((g) => (
-                  <li>
+                  <li id={`gebeurtenis-${g.jaar}`}>
                     <span class="gebeurtenis__jaar">{g.jaar}</span>
                     <div>
                       <h2 class="gebeurtenis__titel">{g.titel}</h2>
-                      <p>{g.tekst}{g.item && itemIds.has(g.item) && <> <a href={url(`item/${g.item}/`)}>Bekijk de film</a>.</>} <small>Bron: <a href={bronnen[g.bron].url} target="_blank" rel="noopener">{bronnen[g.bron].naam}</a></small></p>
+                      <p>{g.tekst}{g.item && itemIds.has(g.item) && <> <a href={url(`item/${g.item}/`)}>Bekijk de film</a>.</>}{'gebouw' in g && gebouwNaam.has(g.gebouw as string) && <> <a href={url(`gebouwen/#gebouw-${g.gebouw}`)}>Meer over {gebouwNaam.get(g.gebouw as string)}</a>.</>} <small>Bron: <a href={bronnen[g.bron].url} target="_blank" rel="noopener">{bronnen[g.bron].naam}</a></small></p>
                     </div>
                   </li>
                 ))}

@@ -1,0 +1,30 @@
+{
+  "titel": "De Bergruiters (1)",
+  "beschrijving": "De Bergruiters, 1995. Foto van de oude website debergruiters.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 1995,
+  "precisie": "exact",
+  "thema": [
+    "sport"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website debergruiters.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20131220083325/http://debergruiters.nl/Foto's/aug%201995.jpg",
+  "maker": "Rijvereniging De Bergruiters",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Rijvereniging De Bergruiters",
+  "toestemming": {
+    "van": "Rijvereniging De Bergruiters",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-debergruiters-de-bergruiters-1995-38a0c734-1280.jpg",
+  "thumbnail": "media/wayback/wayback-debergruiters-de-bergruiters-1995-38a0c734-500.jpg",
+  "breedte": 1280,
+  "hoogte": 885,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

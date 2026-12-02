@@ -1,0 +1,79 @@
+{
+  "_uitleg": "Gebouwen in de dorpskern. 'zoek' en 'niet' zijn reguliere expressies op de titel van items; gebeurtenissen koppelen via hun veld 'gebouw'.",
+  "gebouwen": [
+    {
+      "id": "kerk",
+      "naam": "Sint-Cyriacuskerk",
+      "adres": "Kerkplein",
+      "bouwjaar": 1963,
+      "tekst": "Hoonhorst ontstond rond de kerk. Eerst een schuurkerkje, daarna een neogotische kerk uit 1858, sinds 1963 de huidige moderne kerk.",
+      "zoek": "\\b(r\\.?\\s?k\\.?\\s)?kerk\\b|kerkhuis|cyriacuskerk|kerkinterieur|interieur r\\.?k",
+      "niet": "emmen|lenthe|dalfsen,? (nh|hervormd)|kerkplein|kerkstraat|kerkelijk|kerkkoor",
+      "q": "kerk"
+    },
+    {
+      "id": "molen",
+      "naam": "Molen van Fakkert",
+      "adres": "Kerkstraat",
+      "bouwjaar": 1862,
+      "tekst": "Korenmolen van de familie Fakkert, sinds 2011 samen met de molenaarswoning rijksmonument.",
+      "zoek": "\\bmolen\\b|molen van fakkert|mengvoeder",
+      "niet": "lenther|lattrop|oortman|hooglucht|vilster|mollenvanger",
+      "q": "molen"
+    },
+    {
+      "id": "kappers",
+      "naam": "Café Kappers (De Klapmuts)",
+      "adres": "Kerkplein",
+      "bouwjaar": 1860,
+      "tekst": "Café, boerderij en zaal aan het Kerkplein, gebouwd door Albert Fakkert. Het hart van het dorpsleven, en de plek waar het sproeifeest werd bedacht.",
+      "zoek": "\\bkappers\\b|klapmuts",
+      "q": "kappers"
+    },
+    {
+      "id": "school",
+      "naam": "Sint-Cyriacusschool",
+      "adres": "Hoonhorst",
+      "bouwjaar": 1923,
+      "tekst": "De katholieke basisschool van het dorp, open sinds 2 januari 1923.",
+      "zoek": "cyriacusschool|st\\.? cy\\b|lagere? school hoonhorst|school hoonhorst|schoolvoetbal",
+      "niet": "emmen|lenthe",
+      "q": "school"
+    },
+    {
+      "id": "potstal",
+      "naam": "De Potstal",
+      "adres": "Hoonhorst",
+      "bouwjaar": 1973,
+      "tekst": "Het dorpshuis, geopend in 1973 en in 1991 vernieuwd.",
+      "zoek": "potstal",
+      "q": "potstal"
+    },
+    {
+      "id": "sportpark",
+      "naam": "Sportpark De Potkamp",
+      "adres": "Hoonhorst",
+      "bouwjaar": 1950,
+      "tekst": "Thuisbasis van VV Hoonhorst.",
+      "zoek": "potkamp",
+      "q": "potkamp"
+    },
+    {
+      "id": "de-hoonhorst",
+      "naam": "Huis De Hoonhorst",
+      "adres": "Hoonhorst",
+      "bouwjaar": 1893,
+      "tekst": "Het huis met de koepel op de plek van het oude adellijke huis Hoonhorst.",
+      "zoek": "huize de hoonhorst|landgoed de hoonhorst|huis de hoonhorst"
+    },
+    {
+      "id": "aalshorst",
+      "naam": "Den Aalshorst",
+      "adres": "Aalshorsterpad",
+      "bouwjaar": null,
+      "tekst": "Havezate met park en boerderijen ten oosten van het dorp; meerdere gebouwen zijn rijksmonument.",
+      "zoek": "aalshorst",
+      "q": "aalshorst"
+    }
+  ]
+}

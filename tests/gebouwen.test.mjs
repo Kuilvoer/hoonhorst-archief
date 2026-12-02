@@ -23,3 +23,29 @@ describe('hoortBijGebouw', () => {
     expect(hoortBijGebouw(lenthe, { titel: 'Havezate Lenthe', beschrijving: '' })).toBe(false);
   });
 });
+
+import { dorpsgebouw } from '../src/lib/gebouwen.mjs';
+
+describe('dorpsgebouw', () => {
+  const kerk = { id: 'kerk', naam: 'Sint-Cyriacuskerk', zoek: '\\bkerk\\b', niet: 'emmen|lenthe' };
+  const items = [
+    { id: 'a', titel: 'R.K. Kerk Hoonhorst', beschrijving: '', jaar: 1950, route: 'hosten' },
+    { id: 'b', titel: 'Woning Kerkstraat 4', beschrijving: '', jaar: 1930, route: 'hosten' },
+    { id: 'c', titel: 'Oude kerk', beschrijving: '', jaar: 1900, route: 'hosten' },
+    { id: 'd', titel: 'Kerk in Emmen', beschrijving: '', jaar: 1920, route: 'hosten' },
+    { id: 'e', titel: 'Kerk, link', beschrijving: '', jaar: 1960, route: 'linken' },
+    { id: 'f', titel: 'Sneeuwruimen', beschrijving: 'Voor de kerk', jaar: 1979, route: 'hosten' },
+  ];
+  const gebeurtenissen = [
+    { jaar: 1964, titel: 'Sloop', gebouw: 'kerk' },
+    { jaar: 1858, titel: 'Open', gebouw: 'kerk' },
+    { jaar: 1948, titel: 'VV', gebouw: 'sportpark' },
+  ];
+  const g = dorpsgebouw(kerk, items, gebeurtenissen);
+  it('vindt foto\'s op het zoekwoord, niet in straatnamen of uitgesloten plaatsen, en geen links', () => {
+    expect(g.fotos.map((f) => f.id)).toEqual(['c', 'a']);
+  });
+  it('neemt de eigen gebeurtenissen op, op jaar', () => {
+    expect(g.geschiedenis.map((e) => e.jaar)).toEqual([1858, 1964]);
+  });
+});

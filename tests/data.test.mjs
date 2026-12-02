@@ -88,3 +88,31 @@ describe('geen naamgenoten', () => {
     expect(fout.map((i) => i.id)).toEqual([]);
   });
 });
+
+describe('jaar-aanvullingen', () => {
+  const { aanvullingen } = JSON.parse(readFileSync('src/data/jaar-aanvullingen.json', 'utf8'));
+  const perId = new Map(alle.map((i) => [i.id.replace(/\.json$/, ''), i]));
+  it.each(Object.entries(aanvullingen))('%s is geldig en vult alleen een ontbrekend jaar aan', (id, a) => {
+    expect(perId.has(id)).toBe(true);
+    expect(perId.get(id).jaar ?? null).toBeNull();
+    expect(Number.isInteger(a.jaar) && a.jaar > 1300 && a.jaar <= new Date().getFullYear()).toBe(true);
+    expect(['exact', 'circa', 'decennium']).toContain(a.precisie);
+    expect(a.reden.length).toBeGreaterThan(15);
+  });
+});
+
+describe('gebeurtenissen en gebouwen', () => {
+  const { gebeurtenissen } = JSON.parse(readFileSync('src/data/gebeurtenissen.json', 'utf8'));
+  const { gebouwen } = JSON.parse(readFileSync('src/data/dorpsgebouwen.json', 'utf8'));
+  it('heeft per jaar één gebeurtenis (het jaar is het anker op de tijdlijn)', () => {
+    const jaren = gebeurtenissen.map((e) => e.jaar);
+    expect(new Set(jaren).size).toBe(jaren.length);
+  });
+  it('koppelt alleen aan bestaande dorpsgebouwen', () => {
+    const ids = new Set(gebouwen.map((g) => g.id));
+    expect(gebeurtenissen.filter((e) => e.gebouw && !ids.has(e.gebouw)).map((e) => e.jaar)).toEqual([]);
+  });
+  it('heeft geldige zoekpatronen', () => {
+    for (const g of gebouwen) { expect(() => new RegExp(g.zoek, 'i')).not.toThrow(); if (g.niet) new RegExp(g.niet, 'i'); }
+  });
+});

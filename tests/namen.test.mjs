@@ -63,3 +63,19 @@ describe('register', () => {
     expect(letterVan('A.J. Nijentap')).toBe('N');
   });
 });
+
+import { register } from '../src/lib/namen.mjs';
+
+describe('register', () => {
+  const items = [{ id: 'a', personen: ['Piet Geurts', 'Ans de Ruiter'] }, { id: 'b', personen: ['Piet Geurts'] }];
+  const gebeurtenissen = [{ jaar: 1968, personen: ['Piet Geurts'] }, { jaar: 1860, personen: ['Albert Fakkert'] }, { jaar: 1937 }];
+  const r = register(items, gebeurtenissen);
+  it('voegt namen uit items en tijdlijn samen', () => {
+    expect([...r.keys()].sort()).toEqual(['Albert Fakkert', 'Ans de Ruiter', 'Piet Geurts']);
+  });
+  it('houdt per naam items en gebeurtenissen bij', () => {
+    expect(r.get('Piet Geurts').items.map((i) => i.id)).toEqual(['a', 'b']);
+    expect(r.get('Piet Geurts').gebeurtenissen.map((e) => e.jaar)).toEqual([1968]);
+    expect(r.get('Albert Fakkert').items).toEqual([]);
+  });
+});

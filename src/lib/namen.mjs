@@ -98,3 +98,12 @@ export function letterVan(naam) {
 }
 
 export { AANSPREEK };
+
+/** Alle namen uit items (veld personen) en uit de tijdlijn (veld personen bij een gebeurtenis). */
+export function register(items, gebeurtenissen = []) {
+  const r = new Map();
+  const bij = (naam) => { if (!r.has(naam)) r.set(naam, { items: [], gebeurtenissen: [] }); return r.get(naam); };
+  for (const i of items) for (const p of i.personen ?? []) bij(p).items.push(i);
+  for (const e of gebeurtenissen) for (const p of e.personen ?? []) bij(p).gebeurtenissen.push(e);
+  return r;
+}

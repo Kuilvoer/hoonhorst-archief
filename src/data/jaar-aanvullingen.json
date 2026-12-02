@@ -1,0 +1,118 @@
+{
+  "_uitleg": "Jaartallen voor items waarbij de bron geen jaar geeft. Een jaar van de bron gaat altijd voor. 'geschat' betekent: op het oog bepaald (kleur, auto's, kleding, bebouwing), niet uit een bron.",
+  "aanvullingen": {
+    "bbd-108074": {
+      "jaar": 1951,
+      "precisie": "exact",
+      "reden": "Uit de beschrijving: de foto is eind 1951 genomen."
+    },
+    "bbd-170205": {
+      "jaar": 1969,
+      "precisie": "exact",
+      "reden": "Uit de titel: leerkrachten in 1969."
+    },
+    "bbd-170053": {
+      "jaar": 2009,
+      "precisie": "exact",
+      "reden": "Uit de titel: het nieuwe Maatpad, 2009."
+    },
+    "bbd-170038": {
+      "jaar": 1998,
+      "precisie": "exact",
+      "reden": "Uit de titel: reünie bij 75 jaar school (1923–1998)."
+    },
+    "bbd-102268": {
+      "jaar": 2001,
+      "precisie": "circa",
+      "reden": "Uit de beschrijving: het bedrijf stond in 2001 op het punt te verdwijnen."
+    },
+    "bbd-102462": {
+      "jaar": 1960,
+      "precisie": "circa",
+      "reden": "Uit de beschrijving: het interieur na de verbouwing van 1960."
+    },
+    "bbd-105830": {
+      "jaar": 1950,
+      "precisie": "circa",
+      "reden": "Uit de beschrijving: Sursum Corda bestond van 1945 tot 1955."
+    },
+    "bbd-108412": {
+      "jaar": 1958,
+      "precisie": "circa",
+      "reden": "Uit het onderschrift in de foto: 'Hoonhorst, toen Oude Vechtsteeg ± 1958'."
+    },
+    "bbd-108417": {
+      "jaar": 1900,
+      "precisie": "circa",
+      "reden": "Uit het onderschrift in de foto: 'dorpsaanzicht nu Kerkstraat ± 1900'."
+    },
+    "bbd-240673": {
+      "jaar": 1900,
+      "precisie": "circa",
+      "reden": "Dezelfde ansichtkaart staat elders in de Beeldbank met het onderschrift '± 1900'."
+    },
+    "bbd-108418": {
+      "jaar": 1925,
+      "precisie": "circa",
+      "reden": "De school (geopend in 1923) staat erop naast de molen met wieken; die verloor de molen in 1930.",
+      "geschat": true
+    },
+    "bbd-240667": {
+      "jaar": 1925,
+      "precisie": "circa",
+      "reden": "De school (geopend in 1923) staat erop naast de molen met wieken; die verloor de molen in 1930.",
+      "geschat": true
+    },
+    "bbd-850309": {
+      "jaar": 1930,
+      "precisie": "circa",
+      "reden": "Krantenknipsel over het ongeluk met de stelling van de molen; dat gebeurde in 1930."
+    },
+    "bbd-127681": {
+      "jaar": 1963,
+      "precisie": "circa",
+      "reden": "De oude kerk staat er nog, met de toren van de nieuwe kerk ernaast: de nieuwe kerk kwam in 1963, de oude ging in 1964 tegen de grond.",
+      "geschat": true
+    },
+    "bbd-850322": {
+      "jaar": 1963,
+      "precisie": "circa",
+      "reden": "De oude kerk staat er nog, met de toren van de nieuwe kerk ernaast: de nieuwe kerk kwam in 1963, de oude ging in 1964 tegen de grond.",
+      "geschat": true
+    },
+    "bbd-851023": {
+      "jaar": 1963,
+      "precisie": "circa",
+      "reden": "Oude en nieuwe kerk stonden alleen in 1963–1964 naast elkaar.",
+      "geschat": true
+    },
+    "bbd-170184": {
+      "jaar": 1982,
+      "precisie": "circa",
+      "reden": "Op de foto: '5 jaar De Hoonhakkers'; de vereniging is in 1977 opgericht."
+    },
+    "bbd-804317": {
+      "jaar": 1982,
+      "precisie": "circa",
+      "reden": "75 jaar christelijk onderwijs in Emmen; de school aan de Emmerweg is van 1907."
+    },
+    "bbd-807711": {
+      "jaar": 1979,
+      "precisie": "circa",
+      "reden": "Spandoek 'Met Hoonhorst naar de eredivisie'; het damesteam van TTV promoveerde in 1979.",
+      "geschat": true
+    },
+    "bbd-170051": {
+      "jaar": 2009,
+      "precisie": "circa",
+      "reden": "Aanleg van het nieuwe Maatpad, dat volgens een andere foto in 2009 klaar was.",
+      "geschat": true
+    },
+    "bbd-170052": {
+      "jaar": 2009,
+      "precisie": "circa",
+      "reden": "Het Maatpad vlak voor de aanpassing van 2009.",
+      "geschat": true
+    }
+  }
+}

@@ -1,11 +1,11 @@
 ---
 import Basis from '../layouts/Basis.astro';
 import { alleItems, url } from '../lib/items';
-import { sorteerNaam, letterVan } from '../lib/namen.mjs';
+import { sorteerNaam, letterVan, register } from '../lib/namen.mjs';
+import tijdlijnData from '../data/gebeurtenissen.json';
 
 const items = await alleItems();
-const perNaam = new Map<string, typeof items>();
-for (const i of items) for (const p of i.personen as string[]) perNaam.set(p, [...(perNaam.get(p) ?? []), i]);
+const perNaam = register(items, tijdlijnData.gebeurtenissen) as Map<string, { items: typeof items; gebeurtenissen: { jaar: number; titel: string }[] }>;
 const namen = [...perNaam.keys()].sort((a, b) => sorteerNaam(a).localeCompare(sorteerNaam(b), 'nl'));
 const perLetter = new Map<string, string[]>();
 for (const n of namen) { const l = letterVan(n); perLetter.set(l, [...(perLetter.get(l) ?? []), n]); }
@@ -18,8 +18,8 @@ const jaren = (lijst: typeof items) => {
   <div class="pagina pagina--breed">
     <h1>Wie staat erop?</h1>
     <p class="inleiding">
-      {namen.length} namen uit de beschrijvingen van foto's en films, op achternaam. Klik op een naam om alles te zien
-      waarin die persoon genoemd wordt.
+      {namen.length} namen uit de beschrijvingen van foto's en films en uit de <a href={url('tijdlijn/')}>tijdlijn</a>, op achternaam.
+      Klik op een naam om alles te zien waarin die persoon genoemd wordt.
     </p>
     <p class="bronregel">
       De namen zijn automatisch uit de beschrijvingen van de bronnen gehaald, vooral van de Beeldbank Dalfsen. Er kan dus
@@ -40,14 +40,19 @@ const jaren = (lijst: typeof items) => {
         <h2>{letter}</h2>
         <ul class="namenlijst">
           {lijst.map((naam) => {
-            const its = perNaam.get(naam)!;
+            const { items: its, gebeurtenissen: feiten } = perNaam.get(naam)!;
             const beeld = its.find((i) => i.route === 'hosten' && i.thumbnail);
+            const doel = its.length ? url(`?persoon=${encodeURIComponent(naam)}`) : url(`tijdlijn/#gebeurtenis-${feiten[0].jaar}`);
+            const regel = [
+              its.length > 0 && `${its.length} ${its.length === 1 ? 'item' : 'items'}${jaren(its) && `, ${jaren(its)}`}`,
+              feiten.length > 0 && `in de tijdlijn: ${feiten.map((e) => e.jaar).join(', ')}`,
+            ].filter(Boolean).join('; ');
             return (
               <li data-naam={naam.toLowerCase()}>
-                <a href={url(`?persoon=${encodeURIComponent(naam)}`)}>
+                <a href={doel}>
                   {beeld ? <img src={url(beeld.thumbnail!)} alt="" width="56" height="56" loading="lazy" decoding="async" /> : <span class="namenlijst__leeg" aria-hidden="true"></span>}
                   <span><strong>{naam}</strong>
-                    <small>{its.length} {its.length === 1 ? 'item' : 'items'}{jaren(its) && `, ${jaren(its)}`}</small></span>
+                    <small>{regel}</small></span>
                 </a>
               </li>
             );

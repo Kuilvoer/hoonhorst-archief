@@ -69,86 +69,112 @@
       "jaar": 1740,
       "titel": "Kerken in het geheim",
       "tekst": "Volgens het parochiearchief komen katholieken hier al bijeen in de tijd dat hun geloof nog verborgen moest blijven.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1770,
       "titel": "Hoonhorst ontstaat: het kerkhuis",
       "tekst": "Bentinck verkoopt de Tempelcamp aan de katholieke gemeente. Daar komt een kerkhuis dat eruit moest zien als een boerenwoning. Dit jaar geldt als het begin van het dorp.",
       "bron": "historie",
-      "item": "yt-hoonhorst-255-jaar"
+      "item": "yt-hoonhorst-255-jaar",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1810,
       "titel": "Het kerkhuis wordt een kerk",
       "tekst": "Het schuurkerkje wordt flink verbouwd: er mogen nu spitse kerkramen in en gemetselde gevels.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1821,
       "titel": "Een eigen kerkhof",
       "tekst": "Antonij Bouwhuis schenkt grond voor een kerkhof bij het kerkhuis.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "kerk",
+      "personen": [
+        "Antonij Bouwhuis"
+      ]
     },
     {
       "jaar": 1855,
       "titel": "Een eigen parochie",
       "tekst": "Hoonhorst wordt officieel een zelfstandige parochie.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1856,
       "titel": "Bouw van de grote kerk",
       "tekst": "Begin van de bouw van een echte, neogotische kerk, gewijd aan de heilige Cyriacus.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1858,
       "titel": "De nieuwe kerk open",
       "tekst": "De neogotische Sint-Cyriacuskerk wordt in gebruik genomen.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1860,
       "titel": "Fakkert bouwt de dorpskern",
       "tekst": "Albert Fakkert, waard van café De Klapmuts, koopt grond bij de kerk voor een café, winkel, boerderij en later een korenmolen. Zo ontstaat het dorp zoals we het kennen; het café aan het Kerkplein (nu Kappers) zit er sindsdien.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "kappers",
+      "personen": [
+        "Albert Fakkert"
+      ]
     },
     {
       "jaar": 1862,
       "titel": "De korenmolen gebouwd",
       "tekst": "Albert Fakkert bouwt de korenmolen naast zijn café en boerderij. In 1868 brandt de molen deels af en wordt hij herbouwd.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "molen",
+      "personen": [
+        "Albert Fakkert"
+      ]
     },
     {
       "jaar": 1883,
       "titel": "Brand in De Klapmuts",
       "tekst": "Café De Klapmuts brandt af, en ook het café en de boerderij tegenover; ze worden herbouwd.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "kappers"
     },
     {
       "jaar": 1893,
       "titel": "Het huidige huis De Hoonhorst",
       "tekst": "Adrianus van Royen laat ten noorden van de Oude Vechtsteeg het huis De Hoonhorst bouwen, met een theekoepel op het hoogste punt.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "de-hoonhorst",
+      "personen": [
+        "Adrianus van Royen"
+      ]
     },
     {
       "jaar": 1923,
       "titel": "De Sint-Cyriacusschool opent",
       "tekst": "Op maandag 2 januari gaat de katholieke Sint-Cyriacusschool open.",
-      "bron": "school"
+      "bron": "school",
+      "gebouw": "school"
     },
     {
       "jaar": 1930,
       "titel": "Storm treft de molen",
       "tekst": "Tijdens een storm stort de stelling van de molen van Fakkert naar beneden, met twee molenmakers erop. De molen kan niet meer op de wind malen en krijgt een elektromotor.",
-      "bron": "jaren2"
+      "bron": "jaren2",
+      "gebouw": "molen"
     },
     {
       "jaar": 1936,
       "titel": "Brand bij Kappers",
       "tekst": "De boerderij van Kappers aan het Kerkplein brandt opnieuw af. Later wordt de boerderij een discozaal.",
-      "bron": "jaren1"
+      "bron": "jaren1",
+      "gebouw": "kappers"
     },
     {
       "jaar": 1937,
@@ -172,31 +198,43 @@
       "jaar": 1950,
       "titel": "Sportpark De Potkamp",
       "tekst": "De voetbalclub krijgt een officieel veld, later De Potkamp genoemd. Pastoor Van Dijk zegent het in.",
-      "bron": "vv"
+      "bron": "vv",
+      "gebouw": "sportpark",
+      "personen": [
+        "pastoor Van Dijk"
+      ]
     },
     {
       "jaar": 1964,
       "titel": "De oude kerk gesloopt",
       "tekst": "De ruim honderd jaar oude neogotische kerk wordt afgebroken. De huidige, moderne kerk was een jaar eerder al in gebruik genomen.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "kerk"
     },
     {
       "jaar": 1968,
       "titel": "Tafeltennisvereniging opgericht",
       "tekst": "Op 28 augustus wordt TTV Hoonhorst opgericht, op initiatief van Piet Geurts. Er wordt gespeeld in het parochiehuis, op tweedehands tafels.",
-      "bron": "ttv"
+      "bron": "ttv",
+      "personen": [
+        "Piet Geurts"
+      ]
     },
     {
       "jaar": 1973,
       "titel": "De Potstal geopend",
       "tekst": "Op 9 juni opent de verbouwde boerderij De Potstal als tafeltenniszaal, tegelijk met het 25-jarig jubileum van de voetbalclub.",
-      "bron": "ttv"
+      "bron": "ttv",
+      "gebouw": "potstal"
     },
     {
       "jaar": 1975,
       "titel": "Nederlands kampioen tafeltennis",
       "tekst": "Ans de Ruiter wordt Nederlands kampioen bij de junioren.",
-      "bron": "ttv"
+      "bron": "ttv",
+      "personen": [
+        "Ans de Ruiter"
+      ]
     },
     {
       "jaar": 1977,
@@ -214,13 +252,15 @@
       "jaar": 1991,
       "titel": "Vernieuwde Potstal",
       "tekst": "Op 17 januari opent de vergrote Potstal, grotendeels door vrijwilligers van voetbal en tafeltennis gebouwd.",
-      "bron": "ttv"
+      "bron": "ttv",
+      "gebouw": "potstal"
     },
     {
       "jaar": 1993,
       "titel": "Het idee voor een dorpsfeest",
       "tekst": "Op een zaterdag in juni spreken een paar mensen in café Kappers af: volgend jaar een zomerfeest in Hoonhorst.",
-      "bron": "sproeifeest"
+      "bron": "sproeifeest",
+      "gebouw": "kappers"
     },
     {
       "jaar": 1994,
@@ -232,13 +272,18 @@
       "jaar": 1995,
       "titel": "Ruud Lubbers koopt De Hoonhorst",
       "tekst": "Oud-premier Ruud Lubbers koopt het huis De Hoonhorst als vakantieverblijf.",
-      "bron": "historie"
+      "bron": "historie",
+      "gebouw": "de-hoonhorst",
+      "personen": [
+        "Ruud Lubbers"
+      ]
     },
     {
       "jaar": 2000,
       "titel": "De molen blijft",
       "tekst": "De werkgroep Behoud Molen Fakkert zorgt dat de molen bewaard blijft. Mengvoederbedrijf Fakkert, dat uit zijn jasje was gegroeid, verhuist dat jaar uit het dorp naar de Ganzepan.",
-      "bron": "jaren2"
+      "bron": "jaren2",
+      "gebouw": "molen"
     },
     {
       "jaar": 2005,
@@ -256,7 +301,8 @@
       "jaar": 2012,
       "titel": "De molen draait weer",
       "tekst": "Na een ingrijpende restauratie, in 2011 opgeleverd, draait de molen van Fakkert weer. Samen met de molenaarswoning is hij rijksmonument.",
-      "bron": "wikipedia"
+      "bron": "wikipedia",
+      "gebouw": "molen"
     },
     {
       "jaar": 2020,
@@ -268,7 +314,8 @@
       "jaar": 2022,
       "titel": "Kappers blijft van het dorp",
       "tekst": "De Dorpscoöperatie koopt café Kappers en verbouwt het, zodat het dorpscafé behouden blijft.",
-      "bron": "wikipedia"
+      "bron": "wikipedia",
+      "gebouw": "kappers"
     },
     {
       "jaar": 2023,

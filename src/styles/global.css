@@ -365,7 +365,12 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .gebouwen { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
 .pagina .gebouwen > li { max-width: none; }
 .gebouw { display: grid; grid-template-columns: minmax(14rem, 22rem) 1fr; gap: 1rem 2rem; padding: 1.2rem; border: 1px solid var(--lijn); border-radius: 10px; background: var(--nacht-2); }
-.gebouw h2 { margin: 0.1rem 0 0.2rem; font-size: var(--maat-2); }
+.gebouw h2, .gebouw h3 { margin: 0.1rem 0 0.2rem; font-size: var(--maat-2); }
+.gebouwen__kop { margin-top: 2.5rem; }
+.gebouw__geschiedenis { list-style: none; padding: 0; margin: 0.8rem 0 0; display: grid; gap: 0.25rem; }
+.gebouw__geschiedenis a { display: grid; grid-template-columns: 3.2em 1fr; gap: 0.4rem; color: var(--tekst); text-decoration: none; }
+.gebouw__geschiedenis a:hover, .gebouw__geschiedenis a:focus-visible { color: var(--vlag-zacht); text-decoration: underline; }
+.gebouw__geschiedenis b { color: var(--groen-licht); font-family: var(--font-kop); }
 .gebouw__jaar { margin: 0; font-family: var(--font-kop); font-weight: 800; font-size: var(--maat-3); color: var(--vlag-zacht); line-height: 1; }
 .gebouw__meta { margin: 0; color: var(--tekst-2); }
 .gebouw__links { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0.6rem 0 0; font-family: var(--font-kop); }
@@ -443,3 +448,6 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .gebeurtenissen p { margin: 0; line-height: 1.5; }
 .gebeurtenissen small { display: block; margin-top: 0.3rem; }
 @media (max-width: 600px) { .gebeurtenissen li { grid-template-columns: 1fr; gap: 0.2rem; } }
+
+/* Waar een aangevuld jaartal vandaan komt */
+.jaar-reden{display:block;color:var(--tekst-2);font-size:.875em;margin-top:.15rem}

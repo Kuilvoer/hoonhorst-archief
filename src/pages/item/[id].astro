@@ -28,7 +28,7 @@ const licentie = item.licentie_tekst || LICENTIE_LABEL[item.licentie];
       <h1>{item.titel}</h1>
       {item.beschrijving && <p>{item.beschrijving}</p>}
       <dl class="meta">
-        <dt>Datum</dt><dd>{jaarTekst(item)}</dd>
+        <dt>Datum</dt><dd>{jaarTekst(item)}{item.jaar_reden && <small class="jaar-reden">{item.jaar_reden}</small>}</dd>
         <dt>Maker</dt><dd>{item.maker}</dd>
         <dt>Bron</dt><dd>{item.bron}</dd>
         <dt>Licentie</dt><dd>{item.licentie_url ? <a href={item.licentie_url} target="_blank" rel="noopener">{licentie}</a> : licentie}</dd>

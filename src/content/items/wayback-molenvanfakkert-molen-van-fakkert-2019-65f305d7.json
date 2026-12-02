@@ -1,0 +1,30 @@
+{
+  "titel": "Molen van Fakkert (3)",
+  "beschrijving": "Molen van Fakkert, uiterlijk 2019. Foto van de oude website molenvanfakkert.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2019,
+  "precisie": "circa",
+  "thema": [
+    "dorp"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website molenvanfakkert.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20190619201820/http://www.molenvanfakkert.nl/images/Large_7_115_L_9aee2f9d-b.jpg",
+  "maker": "Molen van Fakkert",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Molen van Fakkert",
+  "toestemming": {
+    "van": "Molen van Fakkert",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-molenvanfakkert-molen-van-fakkert-2019-65f305d7-1280.jpg",
+  "thumbnail": "media/wayback/wayback-molenvanfakkert-molen-van-fakkert-2019-65f305d7-500.jpg",
+  "breedte": 680,
+  "hoogte": 510,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

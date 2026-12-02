@@ -20,3 +20,18 @@ export function hoortBijGebouw(gebouw, item) {
   const tekst = `${item.titel} ${item.beschrijving ?? ''}`;
   return namen(gebouw.naam).some((n) => new RegExp(`\\b${escape(n)}\\b`, 'i').test(tekst));
 }
+
+/**
+ * Een gebouw in de dorpskern (src/data/dorpsgebouwen.json) met de foto's die erbij horen
+ * (zoekwoord in de titel; de beschrijving noemt gebouwen vaak terloops; oud naar nieuw) en zijn eigen gebeurtenissen uit de tijdlijn.
+ */
+export function dorpsgebouw(gebouw, items, gebeurtenissen) {
+  const zoek = new RegExp(gebouw.zoek, 'i');
+  const niet = gebouw.niet ? new RegExp(gebouw.niet, 'i') : null;
+  const fotos = items
+    .filter((i) => i.route !== 'linken')
+    .filter((i) => zoek.test(i.titel) && !(niet && niet.test(i.titel)))
+    .sort((a, b) => (a.jaar ?? 9999) - (b.jaar ?? 9999));
+  const geschiedenis = gebeurtenissen.filter((e) => e.gebouw === gebouw.id).sort((a, b) => a.jaar - b.jaar);
+  return { ...gebouw, fotos, geschiedenis };
+}

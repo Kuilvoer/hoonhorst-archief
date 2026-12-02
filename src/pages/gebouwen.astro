@@ -1,18 +1,55 @@
 ---
 import Basis from '../layouts/Basis.astro';
 import { alleItems, url, kaartUrl, jaarTekst } from '../lib/items';
-import { hoortBijGebouw } from '../lib/gebouwen.mjs';
+import { hoortBijGebouw, dorpsgebouw } from '../lib/gebouwen.mjs';
 import register from '../data/gebouwen.json';
+import dorp from '../data/dorpsgebouwen.json';
+import tijdlijnData from '../data/gebeurtenissen.json';
 
 const items = await alleItems();
 const gebouwen = register.gebouwen.map((g) => ({
   ...g,
   fotos: items.filter((i) => i.route !== 'linken' && hoortBijGebouw(g, i)),
 }));
+const dorpskern = dorp.gebouwen.map((g) => dorpsgebouw(g, items, tijdlijnData.gebeurtenissen));
+const fotoRij = (fotos: typeof items, q?: string | null) => ({ fotos: fotos.slice(0, 6), meer: fotos.length > 6 ? fotos.length - 6 : 0, q });
 ---
-<Basis titel="Oude gebouwen" beschrijving={`${gebouwen.length} historische boerderijen en huizen rond Hoonhorst, met bouwjaar en foto's.`}>
+<Basis titel="Gebouwen" beschrijving={`De kerk, de molen, Kappers en ${gebouwen.length} historische boerderijen rond Hoonhorst, met geschiedenis en foto's.`}>
   <div class="pagina pagina--breed">
-    <h1>Oude boerderijen en huizen</h1>
+    <h1>Gebouwen</h1>
+
+    <h2 class="gebouwen__kop">In het dorp</h2>
+    <p class="inleiding">De gebouwen waar het dorp om draait, met hun geschiedenis uit de <a href={url('tijdlijn/')}>tijdlijn</a> en de foto's die erbij horen.</p>
+    <ol class="gebouwen">
+      {dorpskern.map((g) => {
+        const r = fotoRij(g.fotos, g.q);
+        return (
+        <li class="gebouw" id={`gebouw-${g.id}`}>
+          <div class="gebouw__kop">
+            <p class="gebouw__jaar">{g.bouwjaar ?? 'Bouwjaar onbekend'}</p>
+            <h3>{g.naam}</h3>
+            <p class="gebouw__meta">{g.tekst}</p>
+            {g.geschiedenis.length > 0 && (
+              <ol class="gebouw__geschiedenis">
+                {g.geschiedenis.map((e) => <li><a href={url(`tijdlijn/#gebeurtenis-${e.jaar}`)}><b>{e.jaar}</b> {e.titel}</a></li>)}
+              </ol>
+            )}
+          </div>
+          {r.fotos.length > 0 ? (
+            <ul class="gebouw__fotos">
+              {r.fotos.map((f) => (
+                <li><a href={url(`item/${f.id}/`)}>
+                  {f.thumbnail ? <img src={url(f.thumbnail)} alt={`${f.titel}, ${jaarTekst(f)}`} loading="lazy" decoding="async" width="160" height="120" /> : <span>{f.titel}</span>}
+                </a></li>
+              ))}
+              {r.meer > 0 && r.q && <li class="gebouw__meer"><a href={url(`?q=${encodeURIComponent(r.q)}`)}>Meer in de galerij</a></li>}
+            </ul>
+          ) : <p class="gebouw__geen">Nog geen foto's van dit gebouw in de galerij.</p>}
+        </li>
+      );})}
+    </ol>
+
+    <h2 class="gebouwen__kop">Oude boerderijen en huizen</h2>
     <p class="inleiding">
       {gebouwen.length} gebouwen rond Hoonhorst uit het gebouwenregister van de Historische Kring Dalfsen, van oud naar
       nieuw. Bij elk gebouw staan de foto's uit deze galerij die erbij horen.
@@ -22,7 +59,7 @@ const gebouwen = register.gebouwen.map((g) => ({
         <li class="gebouw">
           <div class="gebouw__kop">
             <p class="gebouw__jaar">{g.bouwjaar ?? 'Bouwjaar onbekend'}</p>
-            <h2>{g.naam.replace(/\s+ook:\s+/, ', ook ')}</h2>
+            <h3>{g.naam.replace(/\s+ook:\s+/, ', ook ')}</h3>
             <p class="gebouw__meta">{[g.soort, g.adres].filter(Boolean).join(', ')}</p>
             <p class="gebouw__links">
               <a href={g.bron_url} target="_blank" rel="noopener">In het gebouwenregister</a>
