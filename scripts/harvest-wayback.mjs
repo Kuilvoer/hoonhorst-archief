@@ -34,7 +34,7 @@ const ALBUMS = [
   [/Algemeen\/Foto\/(levend-ganzebord|kinderspelen)-koninginnedag/i, 'Koninginnedag', ['feest'], null],
   [/hoonhorst\/carnavaljeugdsoos\/imm/i, 'Carnaval bij de Jeugdsoos', ['feest'], 2002],
   [/hoonhorst\/Fotos\/paasvuur/i, 'Paasvuur', ['feest'], 2002],
-  [/Hoonhorst\/foto\/sloopmolen\//i, 'Sloopwerk in het dorp', ['dorp'], null],
+  [/Hoonhorst\/foto\/sloopmolen\//i, 'Sloopwerk bij de molen', ['dorp'], null],
   [/Hoonhorst\/foto\/basketball\/basketbal(3|bord\.|bord2)/i, 'Basketbalveld', ['sport'], null],
   [/Hoonhorst\/foto\/jeugdzeskamp/i, 'Jeugdzeskamp', ['feest'], null],
   [/fotos2003\/ballon/i, 'Ballonvaart op het Sproeifeest', ['feest'], 2003],
@@ -43,14 +43,28 @@ const ALBUMS = [
   [/fotos2004\/zaterdaginternet\/\d/i, 'Sproeifeest, zaterdag', ['feest'], 2004],
   [/fotos2004\/zondagmiddag\/\d/i, 'Sproeifeest, zondagmiddag', ['feest'], 2004],
   [/sproeifeest\.nl\/images\/Large_/i, 'Sproeifeest', ['feest'], null],
+  [/hoonhakkers\.nl(:80)?\/images\/Carnaval2022/i, 'Carnaval bij de Hoonhakkers', ['feest'], 2022],
+  [/hoonhakkers\.nl(:80)?\/images\/jeugdprinsen2016/i, 'Jeugdprinsen van de Hoonhakkers', ['feest'], 2016],
+  [/hoonhakkers\.nl(:80)?\/images\/Foto2016\/Verbouwing/i, 'Verbouwing van de residentie van de Hoonhakkers', ['feest'], 2016],
+  [/hoonhakkers\.nl(:80)?\/images\/Foto2016\/image/i, 'Carnaval bij de Hoonhakkers', ['feest'], 2016],
+  [/hoonhakkers\.nl(:80)?\/images\/IMG_8282/i, 'Carnaval bij de Hoonhakkers', ['feest'], 2018],
+  [/hoonhakkers\.nl(:80)?\/images\/stories\/(foto\/)?img_/i, 'Carnaval bij de Hoonhakkers', ['feest'], null],
+  [/kachelfm\.nl(:80)?\/Buitenbar/i, 'Kachel FM', ['feest'], 2013],
+  [/kachelfm\.nl(:80)?\/kachelcountdown\/images\/HvE-2016/i, 'Kachel FM', ['feest'], 2016],
+  [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2018\/09\/(IMG_4924|cropped-foto3)/i, 'Kachel FM', ['feest'], 2018],
+  [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2021\/06\/kfm20-eindfoto/i, 'Kachel FM', ['feest'], 2021],
+  [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2022\/0[89]\/DSC\d+(-scaled)?\.jpg/i, 'Kachel FM', ['feest'], 2022],
+  [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2023\/08\/DSC00028_2048px\.jpg/i, 'Kachel FM', ['feest'], 2023],
+  [/kachelfm\.nl(:80)?\/wp-content\/uploads\/2023\/09\/.*Still/i, 'Kachel FM', ['feest'], 2023],
   [/ttvhoonhorst\.nl(:80)?\/(Afbeeldingen\/)?(\d{3}-\d{4}_IMG|DSC\d+|heren1)\.JPG/i, 'TTV Hoonhorst', ['sport'], null],
 ];
-// Na controle met het oog uitgesloten (begin van de sha1): ansichtkaart uit Einbeck, flyer, sponsorshirt.
-const UITSLUITEN = ['4f90c64c', 'f929720d', '299b6ee1'];
+// Na controle met het oog uitgesloten (begin van de sha1): ansichtkaart uit Einbeck, flyers en posters,
+// sponsorshirt, een tekening en twee bosfoto's zonder duidelijke relatie met het album.
+const UITSLUITEN = ['4f90c64c', 'f929720d', '299b6ee1', '2f00e109','30ffe566','684561b3','01fb1d2f','6312d0e8'];
 const SITES = process.env.SITES ? process.env.SITES.split(',') : ['hoonhorst.nl', 'sproeifeest.nl', 'ttvhoonhorst.nl'];
 
 async function cdx(site) {
-  const u = `https://web.archive.org/cdx/search/cdx?url=${site}*&collapse=urlkey&fl=timestamp,original,length&filter=mimetype:image/jpeg&filter=statuscode:200&limit=5000&to=2016`;
+  const u = `https://web.archive.org/cdx/search/cdx?url=${site}*&collapse=urlkey&fl=timestamp,original,length&filter=mimetype:image/jpeg&filter=statuscode:200&limit=5000${site === 'hoonhakkers.nl' || site === 'kachelfm.nl' ? '' : '&to=2016'}`;
   for (let poging = 1; poging <= 4; poging++) {
     try {
       const t = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(240000) }).then((r) => r.text());

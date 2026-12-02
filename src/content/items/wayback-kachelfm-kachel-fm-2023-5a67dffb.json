@@ -1,0 +1,30 @@
+{
+  "titel": "Kachel FM (1)",
+  "beschrijving": "Kachel FM, 2023. Foto van de oude website kachelfm.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2023,
+  "precisie": "exact",
+  "thema": [
+    "feest"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website kachelfm.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20240527162542/https://www.kachelfm.nl/wp-content/uploads/2023/08/DSC00028_2048px.jpg",
+  "maker": "Kachel FM",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Kachel FM",
+  "toestemming": {
+    "van": "Kachel FM",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-kachelfm-kachel-fm-2023-5a67dffb-1280.jpg",
+  "thumbnail": "media/wayback/wayback-kachelfm-kachel-fm-2023-5a67dffb-500.jpg",
+  "breedte": 1280,
+  "hoogte": 855,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

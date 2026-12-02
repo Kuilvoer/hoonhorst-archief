@@ -1,0 +1,30 @@
+{
+  "titel": "Kachel FM (1)",
+  "beschrijving": "Kachel FM, 2013. Foto van de oude website kachelfm.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2013,
+  "precisie": "exact",
+  "thema": [
+    "feest"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website kachelfm.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20140525100734/http://kachelfm.nl/Buitenbar%202013.jpg",
+  "maker": "Kachel FM",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Kachel FM",
+  "toestemming": {
+    "van": "Kachel FM",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-kachelfm-kachel-fm-2013-fbe1c4f6-1280.jpg",
+  "thumbnail": "media/wayback/wayback-kachelfm-kachel-fm-2013-fbe1c4f6-500.jpg",
+  "breedte": 1280,
+  "hoogte": 960,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

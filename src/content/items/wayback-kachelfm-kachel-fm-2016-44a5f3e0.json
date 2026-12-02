@@ -1,0 +1,30 @@
+{
+  "titel": "Kachel FM (1)",
+  "beschrijving": "Kachel FM, 2016. Foto van de oude website kachelfm.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2016,
+  "precisie": "exact",
+  "thema": [
+    "feest"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website kachelfm.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20181124052029/https://kachelfm.nl/kachelcountdown/images/HvE-20160916-0003.jpg",
+  "maker": "Kachel FM",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Kachel FM",
+  "toestemming": {
+    "van": "Kachel FM",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-kachelfm-kachel-fm-2016-44a5f3e0-1280.jpg",
+  "thumbnail": "media/wayback/wayback-kachelfm-kachel-fm-2016-44a5f3e0-500.jpg",
+  "breedte": 1280,
+  "hoogte": 853,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}
