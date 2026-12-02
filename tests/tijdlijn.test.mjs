@@ -26,3 +26,23 @@ describe('tijdlijn', () => {
     expect(t.flatMap((p) => p.fotos).some((f) => f.id === 'c')).toBe(false);
   });
 });
+
+describe('tijdlijn met gebeurtenissen', () => {
+  const gebeurtenissen = [
+    { jaar: 1968, titel: 'TTV opgericht' },
+    { jaar: 1382, titel: 'Eerste vermelding' },
+    { jaar: 1964, titel: 'Kerk gesloopt' },
+  ];
+  const t = tijdlijn({ items, gebouwen, koppen, gebeurtenissen });
+  it('maakt ook een periode voor een decennium met alleen een gebeurtenis', () => {
+    expect(t[0].sleutel).toBe('1380');
+    expect(t[0].gebeurtenissen.map((g) => g.titel)).toEqual(['Eerste vermelding']);
+    expect(t[0].aantalItems).toBe(0);
+  });
+  it('sorteert gebeurtenissen binnen een decennium op jaar', () => {
+    expect(t.find((p) => p.sleutel === '1960').gebeurtenissen.map((g) => g.jaar)).toEqual([1964, 1968]);
+  });
+  it('heeft zonder gebeurtenissen een lege lijst', () => {
+    expect(tijdlijn({ items }).every((p) => Array.isArray(p.gebeurtenissen))).toBe(true);
+  });
+});

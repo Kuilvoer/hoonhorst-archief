@@ -1,0 +1,30 @@
+{
+  "titel": "TTV Hoonhorst (8)",
+  "beschrijving": "TTV Hoonhorst, uiterlijk 2006. Foto van de oude website ttvhoonhorst.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2006,
+  "precisie": "circa",
+  "thema": [
+    "sport"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website ttvhoonhorst.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20060215173341/http://ttvhoonhorst.nl:80/Afbeeldingen/116-1700_IMG.JPG",
+  "maker": "TTV Hoonhorst",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van TTV Hoonhorst",
+  "toestemming": {
+    "van": "TTV Hoonhorst",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-ttvhoonhorst-ttv-hoonhorst-2006-3dd49c0f-1280.jpg",
+  "thumbnail": "media/wayback/wayback-ttvhoonhorst-ttv-hoonhorst-2006-3dd49c0f-500.jpg",
+  "breedte": 1024,
+  "hoogte": 768,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

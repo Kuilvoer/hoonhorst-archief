@@ -381,3 +381,82 @@
   maker: Kadaster
   licentie: onbekend
   route: linken
+
+# ---------- Dorpsbronnen (alleen link) ----------
+- id: dorpsblad-hoonhorst
+  titel: Dorpsblad Hoonhorst
+  beschrijving: Het maandelijkse dorpsblad, met nieuws van verenigingen, school en kerk. De nummers sinds 2023 staan online als pdf.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [dorp, verhalen]
+  bron: Plaatselijk Belang Hoonhorst
+  bron_url: https://www.hoonhorst.nl/dorpsblad/
+  maker: Plaatselijk Belang Hoonhorst
+  licentie: onbekend
+  route: linken
+
+- id: pb-historie-hoonhorst
+  titel: Historie van Hoonhorst, van spieker tot dorp
+  beschrijving: Uitgebreide geschiedenis van de buitenplaats en het dorp, van de eerste vermelding in 1382 tot nu, geschreven door de werkgroep Hoonhorst van de Historische Kring Dalfsen.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [verhalen, landgoed]
+  bron: Plaatselijk Belang Hoonhorst
+  bron_url: https://www.hoonhorst.nl/historie/
+  maker: Werkgroep Hoonhorst (Historische Kring Dalfsen)
+  licentie: onbekend
+  route: linken
+
+- id: ttv-geschiedenis-2001
+  titel: Geschiedenis van TTV Hoonhorst (1968–2001)
+  beschrijving: De oprichting in het parochiehuis, De Potstal, de landelijke titels en de eredivisie, zoals de club het in 2001 zelf opschreef. Bewaard door het Internet Archive.
+  mediatype: artikel
+  jaar: 2001
+  precisie: exact
+  thema: [sport, verhalen]
+  bron: Oude website ttvhoonhorst.nl (Internet Archive)
+  bron_url: https://web.archive.org/web/20010605124333/http://www.ttvhoonhorst.nl/geschiedenis.htm
+  maker: TTV Hoonhorst
+  licentie: onbekend
+  route: linken
+
+- id: sproeifeest-geschiedenis
+  titel: Hoe het Sproeifeest ontstond
+  beschrijving: In juni 1993 spraken een paar mensen in café Kappers af om een dorpsfeest te houden; in 1994 was het eerste Sproeifeest. Het verhaal van de organisatie zelf, bewaard door het Internet Archive.
+  mediatype: artikel
+  jaar: 2012
+  precisie: circa
+  thema: [feest, verhalen]
+  bron: Oude website sproeifeest.nl (Internet Archive)
+  bron_url: https://web.archive.org/web/2012/http://www.sproeifeest.nl/Geschiedenis.aspx
+  maker: Stichting Sproeifeest Hoonhorst
+  licentie: onbekend
+  route: linken
+
+- id: vv-hoonhorst-historie
+  titel: Historie van VV Hoonhorst
+  beschrijving: Van een kalverlandje in 1948 naar sportpark De Potkamp en clubgebouw De Potstal.
+  mediatype: artikel
+  jaar: null
+  precisie: onbekend
+  thema: [sport, verhalen]
+  bron: VV Hoonhorst
+  bron_url: https://www.vvhoonhorst.nl/318/historie/
+  maker: VV Hoonhorst
+  licentie: onbekend
+  route: linken
+
+- id: oranjevereniging-fotos
+  titel: Fotoalbums van de Oranjevereniging
+  beschrijving: Foto's van de Oranjefeesten 2023 tot en met 2025.
+  mediatype: collectie
+  jaar: null
+  precisie: onbekend
+  thema: [feest]
+  bron: Oranjevereniging Hoonhorst
+  bron_url: https://www.oranjevereniginghoonhorst.nl/fotos/
+  maker: Oranjevereniging Hoonhorst
+  licentie: onbekend
+  route: linken

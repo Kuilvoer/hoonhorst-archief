@@ -1,11 +1,12 @@
-// Tijdlijn per decennium, opgebouwd uit wat er al in het archief zit (geen losse beweringen).
+// Tijdlijn per decennium, opgebouwd uit wat er in het archief zit plus gebeurtenissen met een bron
+// (src/data/gebeurtenissen.json).
 
 const decVan = (jaar) => String(Math.floor(jaar / 10) * 10);
 
-export function tijdlijn({ items, gebouwen = [], koppen = [] }) {
+export function tijdlijn({ items, gebouwen = [], koppen = [], gebeurtenissen = [] }) {
   const p = new Map();
   const periode = (sleutel) => {
-    if (!p.has(sleutel)) p.set(sleutel, { sleutel, films: [], fotos: [], gebouwen: [], koppen: [], aantalKoppen: 0, aantalItems: 0 });
+    if (!p.has(sleutel)) p.set(sleutel, { sleutel, gebeurtenissen: [], films: [], fotos: [], gebouwen: [], koppen: [], aantalKoppen: 0, aantalItems: 0 });
     return p.get(sleutel);
   };
   for (const i of items) {
@@ -23,5 +24,6 @@ export function tijdlijn({ items, gebouwen = [], koppen = [] }) {
     d.aantalKoppen++;
     d.koppen.push(k);
   }
+  for (const g of [...gebeurtenissen].sort((a, b) => a.jaar - b.jaar)) periode(decVan(g.jaar)).gebeurtenissen.push(g);
   return [...p.values()].sort((a, b) => Number(a.sleutel) - Number(b.sleutel));
 }

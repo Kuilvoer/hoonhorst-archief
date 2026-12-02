@@ -1,0 +1,30 @@
+{
+  "titel": "Basketbalveld (3)",
+  "beschrijving": "Basketbalveld, uiterlijk 2005. Foto van de oude website hoonhorst.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2005,
+  "precisie": "circa",
+  "thema": [
+    "sport"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website hoonhorst.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20050410112215/http://www.hoonhorst.nl/Hoonhorst/foto/basketball/basketbalbord2.jpg",
+  "maker": "Plaatselijk Belang Hoonhorst",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van Plaatselijk Belang Hoonhorst",
+  "toestemming": {
+    "van": "Plaatselijk Belang Hoonhorst",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-hoonhorst-basketbalveld-2005-5be0094d-1280.jpg",
+  "thumbnail": "media/wayback/wayback-hoonhorst-basketbalveld-2005-5be0094d-500.jpg",
+  "breedte": 640,
+  "hoogte": 480,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

@@ -434,3 +434,12 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .toestemming__beeld, .venster__media .toestemming__beeld { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; z-index: -2; }
 .toestemming--beeld::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(11 22 34 / 0.35), rgb(11 22 34 / 0.85)); }
 .toestemming--beeld p { color: var(--tekst); max-width: 32rem; text-shadow: 0 1px 3px rgb(0 0 0 / 0.6); }
+
+/* Gebeurtenissen in de tijdlijn */
+.gebeurtenissen { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.9rem; }
+.gebeurtenissen li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0.8rem; padding: 0.8rem 1rem; background: var(--nacht-2); border-left: 3px solid var(--groen-licht); border-radius: 0 6px 6px 0; }
+.gebeurtenis__jaar { font-family: var(--font-kop); font-weight: 800; color: var(--groen-licht); font-variant-numeric: tabular-nums; }
+.tijdvak .gebeurtenis__titel { font-size: 1.1rem; margin: 0 0 0.2rem; }
+.gebeurtenissen p { margin: 0; line-height: 1.5; }
+.gebeurtenissen small { display: block; margin-top: 0.3rem; }
+@media (max-width: 600px) { .gebeurtenissen li { grid-template-columns: 1fr; gap: 0.2rem; } }

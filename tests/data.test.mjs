@@ -72,3 +72,19 @@ describe('voorbeeldbeelden', () => {
     expect(existsSync(`public/${p.poster}`)).toBe(true);
   });
 });
+
+describe('gebeurtenissen in de tijdlijn', () => {
+  const g = JSON.parse(readFileSync('src/data/gebeurtenissen.json', 'utf8'));
+  it.each(g.gebeurtenissen.map((e) => [e.jaar, e.titel, e]))('%s %s heeft een bestaande bron', (_j, _t, e) => {
+    expect(Number.isInteger(e.jaar)).toBe(true);
+    expect(g.bronnen[e.bron]?.url).toMatch(/^https:\/\//);
+    expect(e.tekst.length).toBeGreaterThan(10);
+  });
+});
+
+describe('geen naamgenoten', () => {
+  it('geen items over Hoonhorst in Lattrop (Dinkelland)', () => {
+    const fout = alle.filter((i) => /lattrop|dinkelland/i.test(`${i.titel} ${i.beschrijving ?? ''}`));
+    expect(fout.map((i) => i.id)).toEqual([]);
+  });
+});

@@ -1,0 +1,30 @@
+{
+  "titel": "TTV Hoonhorst (1)",
+  "beschrijving": "TTV Hoonhorst, uiterlijk 2014. Foto van de oude website ttvhoonhorst.nl, bewaard door het Internet Archive.",
+  "mediatype": "foto",
+  "jaar": 2014,
+  "precisie": "circa",
+  "thema": [
+    "sport"
+  ],
+  "plaats": [
+    "Hoonhorst"
+  ],
+  "bron": "Oude website ttvhoonhorst.nl (Internet Archive)",
+  "bron_url": "https://web.archive.org/web/20140223201300/http://ttvhoonhorst.nl/142-4250_IMG.JPG",
+  "maker": "TTV Hoonhorst",
+  "licentie": "toestemming",
+  "licentie_tekst": "Met toestemming van TTV Hoonhorst",
+  "toestemming": {
+    "van": "TTV Hoonhorst",
+    "datum": "2026-12-02"
+  },
+  "route": "hosten",
+  "bestand": "media/wayback/wayback-ttvhoonhorst-ttv-hoonhorst-2014-0c4732ed-1280.jpg",
+  "thumbnail": "media/wayback/wayback-ttvhoonhorst-ttv-hoonhorst-2014-0c4732ed-500.jpg",
+  "breedte": 1280,
+  "hoogte": 960,
+  "gevoelig": false,
+  "gecontroleerd": "automatisch",
+  "gecontroleerd_op": "2026-12-02"
+}

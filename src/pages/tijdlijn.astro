@@ -4,40 +4,44 @@ import { alleItems, url, jaarTekst } from '../lib/items';
 import { tijdlijn } from '../lib/tijdlijn.mjs';
 import { alleKoppen, dalfserPerDecennium } from '../lib/koppen';
 import register from '../data/gebouwen.json';
+import gebeurtenisData from '../data/gebeurtenissen.json';
 
 const items = await alleItems();
 const koppen = alleKoppen();
-const perioden = tijdlijn({ items, gebouwen: register.gebouwen, koppen });
+const bronnen = gebeurtenisData.bronnen as Record<string, { naam: string; url: string }>;
+const perioden = tijdlijn({ items, gebouwen: register.gebouwen, koppen, gebeurtenissen: gebeurtenisData.gebeurtenissen });
+const itemIds = new Set(items.map((i) => i.id));
 const dalfser = dalfserPerDecennium();
-const jubileum = items.find((i) => i.id === 'yt-hoonhorst-255-jaar');
 const meervoud = (n: number, een: string, meer: string) => `${n} ${n === 1 ? een : meer}`;
-// De mijlpaal 1770 komt vóór het eerste decennium vanaf 1770
-const mijlpaalVoor = perioden.findIndex((p) => Number(p.sleutel) >= 1770);
 const filterLink = (d: string) => url(`?decennium=${Number(d) < 1900 ? 'voor-1900' : d}`);
 ---
 <Basis titel="Tijdlijn" beschrijving="De geschiedenis van Hoonhorst per decennium, in foto's, films, gebouwen en krantenkoppen.">
   <div class="pagina pagina--breed">
     <h1>Hoonhorst door de tijd</h1>
     <p class="inleiding">
-      Per decennium wat er in dit archief te zien en te lezen is: de oudste boerderijen, de eerste krantenberichten,
-      foto's en films. Klik door naar alles uit die jaren.
+      Van de eerste vermelding in 1382 tot nu: de belangrijkste gebeurtenissen, elk met de bron erbij, en per decennium
+      wat er in dit archief te zien en te lezen is. Klik door naar alles uit die jaren.
     </p>
 
     <ol class="tijdlijn">
       {perioden.map((p, i) => (
         <>
-        {i === mijlpaalVoor && jubileum && (
-          <li class="tijdvak tijdvak--mijlpaal">
-            <p class="tijdvak__jaar">1770</p>
-            <div>
-              <h2>Hoonhorst ontstaat</h2>
-              <p>In 2020 vierde het dorp zijn 250-jarig bestaan, in 2025 het 255-jarig. <a href={url(`item/${jubileum.id}/`)}>Bekijk de film van het jubileum</a>.</p>
-            </div>
-          </li>
-        )}
         <li class="tijdvak" id={`jaren-${p.sleutel}`}>
           <p class="tijdvak__jaar">{p.sleutel}<span>–{Number(p.sleutel) + 9}</span></p>
           <div>
+            {p.gebeurtenissen.length > 0 && (
+              <ol class="gebeurtenissen">
+                {p.gebeurtenissen.map((g) => (
+                  <li>
+                    <span class="gebeurtenis__jaar">{g.jaar}</span>
+                    <div>
+                      <h2 class="gebeurtenis__titel">{g.titel}</h2>
+                      <p>{g.tekst}{g.item && itemIds.has(g.item) && <> <a href={url(`item/${g.item}/`)}>Bekijk de film</a>.</>} <small>Bron: <a href={bronnen[g.bron].url} target="_blank" rel="noopener">{bronnen[g.bron].naam}</a></small></p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            )}
             <p class="tijdvak__samenvatting">{[
               p.aantalItems && meervoud(p.aantalItems, 'item', 'items'),
               p.gebouwen.length && meervoud(p.gebouwen.length, 'gebouw gebouwd', 'gebouwen gebouwd'),

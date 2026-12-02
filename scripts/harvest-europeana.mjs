@@ -43,6 +43,9 @@ for (const r of gezien.values()) {
   const licentie = licentieUitCommons('', eerste(r.rights));
   const beeld = eerste(r.edmIsShownBy);
   if (!AANBIEDERS.includes(aanbieder) || !OPEN.includes(licentie) || !beeld) { console.log(`  overgeslagen: ${aanbieder} | ${taal(r.dcTitleLangAware) || eerste(r.title)}`); continue; }
+  // Naamgenoten: in Lattrop (Dinkelland) ligt een buurtschap/adres Hoonhorst met een eigen molen (Ten Bruggencate 02682).
+  const alleLabels = (r.edmPlaceLabel ?? []).map((p) => p.def).join(' ');
+  if (/lattrop|dinkelland|tubbergen|ootmarsum/i.test(alleLabels + JSON.stringify(r.dctermsSpatial ?? ''))) { console.log(`  naamgenoot overgeslagen: ${eerste(r.title)}`); continue; }
   const kaal = (taal(r.dcTitleLangAware) || eerste(r.title)).replace(/\s+/g, ' ').trim()
     .replace(/^Achtkantige stelling korenmolen de molen van Fakkert te Hoonhorst\.\s*/i, 'Molen van Fakkert: ');
   // RCE-titels zijn kaal ("voorgevel"); zet straat en plaats ervoor.
