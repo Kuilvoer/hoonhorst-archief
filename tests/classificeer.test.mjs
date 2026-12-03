@@ -5,6 +5,11 @@ describe('classificeer', () => {
   it('herkent de molen', () => {
     expect(classificeer({ titel: 'Molen Fakkert, Hoonhorst kap bovenwiel' }).thema).toContain('molen');
   });
+  it('Molenhoekweg en de molen in Vilsteren zijn niet Molen De Fakkert', () => {
+    expect(classificeer({ titel: 'Boerderij Lankhorst', beschrijving: 'Boerderij van Lankhorst gelegen aan de Molenhoekweg.' }).thema).not.toContain('molen');
+    expect(classificeer({ titel: 'Stellingmolen Vilsteren', beschrijving: 'Molen afkomstig van de Molenhoekweg van Hoonhorst.', rubriek: 'Monumenten' }).thema).not.toContain('molen');
+    expect(classificeer({ titel: 'Optocht', beschrijving: 'Carnaval met o.a. molen Fakkert en zaal Kappers.' }).thema).toContain('molen');
+  });
   it('herkent Den Aalshorst als landgoed én plaats', () => {
     const r = classificeer({ titel: 'Dalfsen, Den Aalshorst hoofdgebouw RM528701', plaats: ['Hoonhorst'], bron: 'Wikimedia Commons' });
     expect(r.thema).toContain('landgoed');

@@ -27,13 +27,13 @@ const RUBRIEK_REGELS = [
   ['feest', /feest|festivit|vereniging|evenement|folklore|kermis|optocht|muziek|kunst en cultuur|recreatie/i],
   ['school', /onderwijs|school/i],
   ['mensen', /portret|person|familie|groep|mensen/i],
-  ['molen', /molen/i],
+  ['molen', /molen(?!hoek)/i],
   ['dorp', /dorpsgezicht|winkel|bedrijf|horeca|woning|straat|middenstand|bibliotheek|verkeer/i],
   ['landschap', /luchtfoto|landschap|infrastructuur|kaart|natuur|water|vecht/i],
 ];
 
 const REGELS = [
-  ['molen', /molen|fakkert|wiek|maalkoppel|roede|bovenas|bovenwiel|kruiwerk|\bbuil\b|\bbint|luitafel|molenstenen|stenenromp|vangketting|mengvoer|\bweeg\b/i],
+  ['molen', /molen(?!hoek)|fakkert|wiek|maalkoppel|roede|bovenas|bovenwiel|kruiwerk|\bbuil\b|\bbint|luitafel|molenstenen|stenenromp|vangketting|mengvoer|\bweeg\b/i],
   ['landgoed', /aalshorst|aalhorst|kuile|alerdinck|havezate|landhuis|bouwhuis|koetshuis|parkaanleg|tuinornament|toegangshek|toegangsbrug|secretarishuisje|steltenberg/i],
   ['boerderij', /boerderij|kapberg|veeschuur|\bstal\b|schuur|houtloods|loonbedrijf|koeien|landbouw|slendebroek|veldink|de hof\b|streekwinkel/i],
   ['kerk', /\bkerk|cyriacus|parochie|schuilkerk/i],
@@ -90,7 +90,9 @@ export function straatVan(adres) {
 export function classificeer(item) {
   const tekst = [item.titel, item.beschrijving, item.rubriek, ...(item.commons_categorieen ?? [])].join(' ');
   const uitRubriek = item.rubriek ? RUBRIEK_REGELS.filter(([, r]) => r.test(item.rubriek)).map(([t]) => t) : [];
-  const thema = item.thema?.length ? item.thema : [...new Set([...uitRubriek, ...REGELS.filter(([, r]) => r.test(tekst)).map(([t]) => t)])];
+  let thema = item.thema?.length ? item.thema : [...new Set([...uitRubriek, ...REGELS.filter(([, r]) => r.test(tekst)).map(([t]) => t)])];
+  // De molen van de Molenhoekweg staat sinds de verhuizing in Vilsteren: een andere molen dan De Fakkert.
+  if (!item.thema?.length && /vilsteren/i.test(tekst) && !/fakkert/i.test(tekst)) thema = thema.filter((t) => t !== 'molen');
   let plaats = item.plaats?.length && !(item.plaats.length === 1 && item.plaats[0] === 'Hoonhorst' && item.bron === 'Wikimedia Commons')
     ? item.plaats
     : PLAATS_REGELS.filter(([, r]) => r.test(tekst)).map(([p]) => p);

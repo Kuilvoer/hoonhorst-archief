@@ -73,7 +73,7 @@ async function bestaat(p) { try { await access(p); return true; } catch { return
 const wacht = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Bestanden die via de zoekfunctie meekomen maar niet over Hoonhorst (Dalfsen) gaan.
-const UITSLUITEN = [/ - Voorst - /, / - Lattrop - /];
+const UITSLUITEN = [/ - Voorst - /, / - Lattrop - /, / - Putten - /];
 
 /** Thumbnail-URL in een standaardbreedte; het origineel als dat al smaller is. */
 function thumbUrl(info, breedte) {

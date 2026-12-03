@@ -10,6 +10,12 @@ describe('parseBbdVelden', () => {
     expect(v.Datering).toBe('1985-05-31');
     expect(v.Omschrijving).toBe('Vanuit het één & ander');
   });
+  it('label met of zonder dubbele punt geeft dezelfde sleutel', () => {
+    const met = parseBbdVelden('<table><tr><td>Hier is/zijn te zien:</td><td>de kerk</td></tr></table>');
+    const zonder = parseBbdVelden('<table><tr><td>Hier is/zijn te zien</td><td>de kerk</td></tr></table>');
+    expect(met['Hier is/zijn te zien']).toBe('de kerk');
+    expect(zonder['Hier is/zijn te zien']).toBe('de kerk');
+  });
 });
 
 describe('jaarUitDatering', () => {

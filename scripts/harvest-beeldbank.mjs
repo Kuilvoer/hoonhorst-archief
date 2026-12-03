@@ -50,6 +50,20 @@ async function fotoIdents() {
     console.log(`  lijst vanaf ${start}: ${ids.size} foto's`);
     if (ids.size === voor || start > 5000) break;
   }
+  // Ook foto's die elders staan (bijv. 'Dalfsen') maar Hoonhorst noemen: paasvoetbal, derby's, TTV,
+  // ruilverkaveling. Wat alleen een persoon uit Hoonhorst noemt, staat in beeldbank-uitsluiten.json.
+  const { uitsluiten } = JSON.parse(await readFile(new URL('../src/data/beeldbank-uitsluiten.json', import.meta.url), 'utf8'));
+  const voorZoeken = ids.size;
+  const gezien = new Set();
+  for (let start = 1; start <= 5000; start += 30) {
+    const html = await haal(`${BASIS}/cgi-bin/fotos.pl?search=hoonhorst&veld=all&inword=1&bool=and&display=list&istart=${start}`);
+    if (!html) break;
+    const voor = gezien.size;
+    for (const [, n] of html.matchAll(/fotos\.pl\?ident=(\d+)/g)) gezien.add(n);
+    if (gezien.size === voor) break; // voorbij de laatste pagina
+  }
+  for (const n of gezien) if (!(n in uitsluiten)) ids.add(n);
+  console.log(`  zoeken op 'hoonhorst': ${ids.size - voorZoeken} extra`);
   return [...ids];
 }
 
@@ -160,7 +174,7 @@ async function films() {
       kanaal = o.author_name; embed = { type: 'youtube', id: yt[0] };
     }
     const { jaar, precisie } = jaarUitDatering(v['Jaartal'] ?? '');
-    const teZien = v['Hier is/zijn te zien:'];
+    const teZien = v['Hier is/zijn te zien'];
     if (!embed && /screenshot/i.test(v['Subbeeldbank'] ?? '') && teZien) {
       // Still uit een oude film: als foto tonen (zelfde CC BY-NC-SA-licentie).
       await mkdir(MEDIA, { recursive: true });

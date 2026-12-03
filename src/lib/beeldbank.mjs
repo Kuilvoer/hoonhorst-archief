@@ -18,9 +18,10 @@ export function parseBbdVelden(html) {
   const velden = {};
   for (const [, rij] of schoon.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
     const cellen = [...rij.matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi)].map((m) => tekst(m[1])).filter((c) => c && c !== ':');
-    if (cellen.length >= 2 && cellen.length <= 3 && cellen[0].length < 40 && !(cellen[0] in velden)) {
+    const label = (cellen[0] ?? '').replace(/\s*:\s*$/, ''); // de Beeldbank schrijft labels soms met, soms zonder ':'
+    if (cellen.length >= 2 && cellen.length <= 3 && label && label.length < 40 && !(label in velden)) {
       const waarde = cellen.slice(1).join(' ').trim();
-      if (waarde && waarde.length < 2000) velden[cellen[0]] = waarde;
+      if (waarde && waarde.length < 2000) velden[label] = waarde;
     }
   }
   return velden;
