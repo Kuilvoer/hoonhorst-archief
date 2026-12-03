@@ -123,7 +123,10 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
     <button class="venster__nav venster__nav--vorige" type="button" data-stap="-1" aria-label="Vorige"><Icoon naam="links" maat={24} /></button>
     <button class="venster__nav venster__nav--volgende" type="button" data-stap="1" aria-label="Volgende"><Icoon naam="rechts" maat={24} /></button>
     <div class="venster__binnen">
-      <div class="venster__media" id="venster-media"></div>
+      <div class="venster__beeld">
+        <div class="venster__media" id="venster-media"></div>
+        <p class="namen-onder" data-personen><span class="namen-onder__label" id="venster-namenlabel">Namen bij deze foto</span> <span id="venster-personen" class="namen"></span></p>
+      </div>
       <div class="venster__info">
         <p class="kaartje__soort" id="venster-soort"></p>
         <h2 id="venster-titel"></h2>
@@ -136,7 +139,6 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
           <dt>Licentie</dt><dd id="venster-licentie"></dd>
           <dt>Thema</dt><dd id="venster-thema"></dd>
           <dt>Plaats</dt><dd id="venster-plaats"></dd>
-          <dt data-personen>Personen</dt><dd id="venster-personen" class="namen" data-personen></dd>
         </dl>
         <div class="knoppen">
           <a class="knop" id="venster-origineel" target="_blank" rel="noopener">Bekijk het origineel</a>
@@ -310,6 +312,7 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
       $('plaats').textContent = it.plaats;
       const namen = $('personen');
       namen.replaceChildren();
+      $('namenlabel').textContent = it.soort === 'Foto' ? 'Namen bij deze foto' : it.soort === 'Video' ? 'Namen bij deze film' : 'Namen';
       (it.personen as string[]).forEach((p, i) => {
         if (i) namen.append(', ');
         const knop = document.createElement('button');

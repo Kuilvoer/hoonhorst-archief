@@ -470,3 +470,10 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 .zoom__balk output { min-width: 3.5em; text-align: center; font-family: var(--font-kop); font-variant-numeric: tabular-nums; }
 .zoom__hint { position: absolute; top: max(0.8rem, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); margin: 0; padding: 0.3rem 0.8rem; border-radius: 999px; background: rgb(20 30 45 / 0.8); font-size: 0.9rem; white-space: nowrap; }
 @media (max-width: 600px) { .zoom__hint { display: none; } }
+
+/* Namen direct onder de foto, als een bijschrift */
+.detail__figuur { margin: 0; min-width: 0; }
+.venster__beeld { min-width: 0; background: #000; display: flex; flex-direction: column; }
+.venster__beeld .venster__media { flex: 1; }
+.namen-onder { margin: 0; padding: 0.7rem 0.9rem; background: var(--nacht-2); border-top: 1px solid var(--lijn); line-height: 1.5; }
+.namen-onder__label { display: block; color: var(--tekst-2); font-family: var(--font-kop); font-size: 0.85rem; margin-bottom: 0.15rem; }
