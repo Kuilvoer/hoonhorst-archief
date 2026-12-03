@@ -79,3 +79,31 @@ describe('register', () => {
     expect(r.get('Albert Fakkert').items).toEqual([]);
   });
 });
+
+describe('namen in een lijst (v.l.n.r., staand, genummerd)', () => {
+  it('herkent onbekende voornamen in een genummerde lijst', () => {
+    expect(namenUit('1. Piet Geurts; 2. Igna Rosenboom; 3. Andre Oosterwijk; 4. Leny Hagedoorn; 5. juffrouw Goossens; 6. Theo Mutter'))
+      .toEqual(['Piet Geurts', 'Igna Rosenboom', 'Andre Oosterwijk', 'Leny Hagedoorn', 'juffrouw Goossens', 'Theo Mutter']);
+  });
+  it('herkent dubbele achternamen en stopt aan het eind van de lijst', () => {
+    expect(namenUit('Vlnr bakker Schuurman, A. Roddenhof, Derk Ekkelenkamp, Margje Ekklenkamp-van Lenthe. Foto genomen bij de gebroeders Mars in Millingen'))
+      .toEqual(['bakker Schuurman', 'A. Roddenhof', 'Derk Ekkelenkamp', 'Margje Ekklenkamp-van Lenthe', 'gebroeders Mars']);
+  });
+  it('neemt aanspreekvormen zonder voornaam mee binnen een lijst', () => {
+    expect(namenUit('V.l.n.r. mevr. Pazie, mevr. De Ruiter, dhr. De Ruiter en dhr. Pazie.'))
+      .toEqual(['mevr. Pazie', 'mevr. De Ruiter', 'dhr. De Ruiter', 'dhr. Pazie']);
+  });
+  it('haalt rollen en toelichtingen tussen haakjes weg', () => {
+    expect(namenUit('v.l.n.r. Fons Diepman(springen), Dennis Vreeswijk(springen), Anita Kogelman(dressuur) en trainer Piet Geurts.'))
+      .toEqual(['Fons Diepman', 'Dennis Vreeswijk', 'Anita Kogelman', 'Piet Geurts']);
+    expect(namenUit('Staand v.l.n.r. Mw. Renckens, dhr. J. Overmars- schoolhoofd, gehurkt dhr. A.M. Oosterwijk'))
+      .toEqual(['mw. Renckens', 'J. Overmars', 'A.M. Oosterwijk']);
+  });
+  it('slaat vage lijstjes zonder voornaam of aanspreekvorm over', () => {
+    expect(namenUit('V.l.n.r. de dames Hulsman, Bosch en Kampman.')).toEqual([]);
+    expect(namenUit('vlnr Jaap de Boer, Klaarenbeek (secr)')).toEqual(['Jaap de Boer']);
+  });
+  it('doet buiten een lijst niets anders dan voorheen', () => {
+    expect(namenUit('Igna Rosenboom bezoekt Hoonhorst')).toEqual([]);
+  });
+});

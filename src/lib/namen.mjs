@@ -37,6 +37,52 @@ const titelPatroon = (t) => `[${t[0]}${t[0].toUpperCase()}]${t.slice(1)}${AFKORT
 const MET_AANSPREEK = new RegExp(`(?<![A-Za-z])(${TITELS.map(titelPatroon).join('|')})\\s(${TUSSEN}*)(${ACHTER})`, 'g');
 
 const netjes = (s) => s.replace(/\s+/g, ' ').trim();
+
+// Binnen een namenlijst ("v.l.n.r. ...", "staand: ...", "1. ...; 2. ...") is elk stuk tussen komma's of
+// puntkomma's een persoon. Daar zijn ook onbekende voornamen en "mevr. Pazie" betrouwbaar genoeg.
+const LIJST_START = /(?:\bv\.?\s?l\.?\s?n\.?\s?r\.?|\bvan links naar rechts:?|\bstaand|\bzittend|\bgehurkt|\bop de voorgrond|\b(?:voorste|achterste|middelste|bovenste|onderste) rij:?)\s*/gi;
+const LIJST_PREFIX = /^\s*(?:(?:\d+[.)]|v\.?\s?l\.?\s?n\.?\s?r\.?|van links naar rechts:?|(?:staand|zittend|gehurkt|op de voorgrond|trainer|coach|leider|en)\b)\s*)*/i;
+const LIJST_TITELS = ['mej', 'mevr', 'mevrouw', 'mw', 'dhr', 'heer', 'pastoor', 'kapelaan', 'pater', 'broeder', 'zuster', 'meester', 'juffrouw', 'juf',
+  'burgemeester', 'burg', 'wethouder', 'dokter', 'notaris', 'bakker', 'familie', 'fam', 'gebroeders', 'gezusters'];
+const ZWAK = /^(mej|mevr|mevrouw|mw|dhr|heer)$/;
+const LIJSTNAAM = new RegExp(
+  `^(?:(${LIJST_TITELS.map((t) => `[${t[0]}${t[0].toUpperCase()}]${t.slice(1)}`).join('|')})\\.?\\s+)?` +
+  `(?:((?:[A-Z]\\.\\s?){1,5})\\s?|([A-Z][a-zà-ÿ]+(?:-[A-Z][a-zà-ÿ]+)?)\\s+)?` +
+  `(${TUSSEN}*)(${ACHTER}(?:-${TUSSEN}*${ACHTER})?)(?=\\s*(?:\\(|-\\s|$|\\.(?:\\s|$)))`);
+
+function lijstNamen(tekst) {
+  const uit = [];
+  const starts = [...tekst.matchAll(LIJST_START)].map((m) => m.index + m[0].length);
+  if (/(?:^|[\s;:])2[.)]\s/.test(tekst)) for (const m of tekst.matchAll(/(?:^|[\s;:])(?=1[.)]\s)/g)) starts.push(m.index + m[0].length);
+  for (const start of starts) {
+    let pos = start;
+    while (pos < tekst.length) {
+      const sep = /[;,]|\s+en\s+/g;
+      sep.lastIndex = pos;
+      const s = sep.exec(tekst);
+      const eind = s ? s.index : tekst.length;
+      const pre = tekst.slice(pos, eind).match(LIJST_PREFIX)?.[0] ?? '';
+      const begin = pos + pre.length;
+      const stuk = tekst.slice(begin, eind);
+      const m = stuk.match(LIJSTNAAM);
+      if (!m) break;
+      let [heel, titelRuw, letters, voor, tussen, achter] = m;
+      // "mevr. De Ruiter": "De" is een tussenvoegsel, geen voornaam.
+      if (voor && /^(Van|De|Der|Den|Ter|Ten|Te|Het|Op)$/.test(voor)) { tussen = `${voor} ${tussen}`; voor = undefined; }
+      const titel = titelRuw?.toLowerCase().replace(/^fam$/, 'familie').replace(/^burg$/, 'burgemeester');
+      if (!titel && !letters && !voor) break;
+      if (GEEN_ACHTERNAAM.has(achter) || (voor && GEEN_ACHTERNAAM.has(voor))) break;
+      const naamDeel = `${letters ? `${letters.replace(/\s/g, '')} ` : voor ? `${voor} ` : ''}${tussen}${achter}`;
+      const toonTitel = titel && !((letters || voor) && ZWAK.test(titel));
+      const naam = toonTitel ? `${titel}${/^(mej|mevr|mw|dhr)$/.test(titel) ? '.' : ''} ${naamDeel}` : naamDeel;
+      uit.push([begin, begin + heel.length, naam]);
+      if (/^\s*\.\s+\S/.test(stuk.slice(heel.length))) break; // de zin loopt door: einde van de lijst
+      pos = s ? s.index + s[0].length : tekst.length;
+    }
+  }
+  return uit;
+}
+
 // Bekende niet-voorletters: R.K., T.T.V., St.
 const GEEN_VOORLETTERS = /^(R\.\s?K\.|T\.\s?T\.\s?V\.|S\.\s?V\.|V\.\s?V\.|S\.|N\.\s?V\.|B\.\s?V\.)\s?$/;
 
@@ -49,6 +95,8 @@ export function namenUit(tekst = '') {
     bezet.push([start, eind]);
     gevonden.push([start, netjes(naam)]);
   };
+
+  for (const [start, eind, naam] of lijstNamen(tekst)) voegToe(start, eind, naam);
 
   for (const m of tekst.matchAll(VOORLETTERS)) {
     const [heel, letters, tussen, achter] = m;
