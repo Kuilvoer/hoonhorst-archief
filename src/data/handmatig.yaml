@@ -181,6 +181,96 @@
   embed: { type: spotify, id: 6fFnXEZLFn1wxFE7sHfl0j }
   uitgelicht: true
 
+# ---------- Geluid ----------
+- id: rtv-oost-groot-onderhoud-antje-kingma
+  titel: Groot Onderhoud met Antje Kingma uit Hoonhorst
+  beschrijving: Radio-uitzending van RTV Oost. Antje Kingma, een moderne boerin uit Hoonhorst met zoogkoeien, varkens, kippen en een camping, vertelt hoe je het als kleine boer financieel kunt redden.
+  mediatype: audio
+  jaar: 2021
+  precisie: exact
+  thema: [boerderij, mensen]
+  bron: RTV Oost
+  bron_url: https://www.rtvoost.nl/radio/aflevering/groot-onderhoud/596288
+  maker: RTV Oost
+  licentie: alle-rechten
+  route: linken
+
+- id: lomp-podcast-kachel-fm
+  titel: "Podcast Lomp #33: Stefan en Kris van Kachel FM"
+  beschrijving: Twee leden van Kachel FM uit Hoonhorst vertellen over het ontstaan van de piratenzender in 2005, de feesten en de inbeslagnames door het Agentschap Telecom.
+  mediatype: audio
+  jaar: 2020
+  precisie: exact
+  thema: [feest, verhalen]
+  bron: Lomp (podcast)
+  bron_url: https://lomp.nl/033-2/
+  maker: Lomp
+  licentie: alle-rechten
+  route: linken
+
+- id: dialect-dalfsen-taal-van-overijssel
+  titel: Zo klinkt het Dalfsers
+  beschrijving: Twee geluidsfragmenten in het dialect van Dalfsen, de streektaal van ook Hoonhorst. Een opname van het Meertens Instituut en een stuk uit de theatertour Uutspreken! van Erwin Nyhoff (2009). Een opname uit Hoonhorst zelf ontbreekt nog.
+  mediatype: audio
+  jaar: null
+  precisie: onbekend
+  thema: [verhalen]
+  plaats: [Dalfsen]
+  bron: De Taal van Overijssel
+  bron_url: https://www.detaalvanoverijssel.nl/plaats/geluidsfragment/id:21
+  maker: IJsselacademie
+  licentie: alle-rechten
+  route: linken
+
+# ---------- Kachel FM (eigen YouTube-kanaal) ----------
+- id: yt-kachel-fm-2026-zondag
+  titel: Kachel FM 2026, zondag
+  beschrijving: Aftermovie van de zondag van het muziekweekend Kachel FM aan de Tibbensteeg in Hoonhorst, 18 tot en met 20 september 2026.
+  mediatype: video
+  jaar: 2026
+  precisie: exact
+  thema: [feest]
+  bron: YouTube (Kachel FM)
+  bron_url: https://www.youtube.com/watch?v=uHH1Nzcy0_Y
+  maker: Kachel FM
+  kanaal: Kachel FM
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: uHH1Nzcy0_Y }
+
+- id: yt-kachel-fm-2026-zaterdag
+  titel: Kachel FM 2026, zaterdag
+  beschrijving: Aftermovie van de zaterdag van het muziekweekend Kachel FM aan de Tibbensteeg in Hoonhorst, 18 tot en met 20 september 2026.
+  mediatype: video
+  jaar: 2026
+  precisie: exact
+  thema: [feest]
+  bron: YouTube (Kachel FM)
+  bron_url: https://www.youtube.com/watch?v=z2CTax4npiI
+  maker: Kachel FM
+  kanaal: Kachel FM
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: z2CTax4npiI }
+
+- id: yt-kachel-fm-2026-vrijdag
+  titel: Kachel FM 2026, vrijdag
+  beschrijving: Aftermovie van de vrijdag van het muziekweekend Kachel FM aan de Tibbensteeg in Hoonhorst, 18 tot en met 20 september 2026.
+  mediatype: video
+  jaar: 2026
+  precisie: exact
+  thema: [feest]
+  bron: YouTube (Kachel FM)
+  bron_url: https://www.youtube.com/watch?v=DY4qeUnL2-M
+  maker: Kachel FM
+  kanaal: Kachel FM
+  uploader_is_rechthebbende: true
+  licentie: alle-rechten
+  route: embedden
+  embed: { type: youtube, id: DY4qeUnL2-M }
+
 # ---------- Films bij Beeldbank Dalfsen (alleen link) ----------
 - id: bbd-films-hoonhorst
   titel: Alle films over Hoonhorst bij Beeldbank Dalfsen

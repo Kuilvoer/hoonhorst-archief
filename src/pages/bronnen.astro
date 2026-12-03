@@ -4,7 +4,13 @@ import { alleItems } from '../lib/items';
 
 const items = await alleItems();
 const perBron = new Map<string, number>();
-for (const i of items) { const b = i.bron.split(' (')[0]; perBron.set(b, (perBron.get(b) ?? 0) + 1); }
+const routes = new Map<string, Set<string>>();
+for (const i of items) {
+  const b = i.bron.split(' (')[0];
+  perBron.set(b, (perBron.get(b) ?? 0) + 1);
+  routes.set(b, (routes.get(b) ?? new Set()).add(i.route));
+}
+const alleenLinks = (b: string) => [...routes.get(b)!].every((r) => r === 'linken');
 
 const verkennen = [
   { naam: 'Collectie Overijssel', url: 'https://collecties.collectieoverijssel.nl/', wat: "Archief van de provincie: parochiearchief St. Cyriacus, kaarten, akten. Zoek op Hoonhorst of Hogenhorst.", route: 'Zelf zoeken' },
@@ -35,7 +41,7 @@ const verkennen = [
           bron.startsWith('Oude website') ? "Verdwenen website, bewaard door het Internet Archive; foto's staan hier zelf met toestemming" :
           bron === 'VV Hoonhorst' ? "Selectie uit de clubalbums, staat hier zelf met toestemming; het hele album op Flickr" :
           bron === 'Beeldbank Dalfsen' ? "Foto's staan hier zelf (CC BY-NC-SA of met toestemming), films spelen af" :
-          bron.startsWith('YouTube') || ['Vechtdal TV', 'RTV Oost', 'Provincie Overijssel', 'DNA van Dalfsen'].includes(bron) ? 'Speelt af via officiële speler' : 'Link naar het origineel'
+          !alleenLinks(bron) && (bron.startsWith('YouTube') || ['Vechtdal TV', 'RTV Oost', 'Provincie Overijssel', 'DNA van Dalfsen'].includes(bron)) ? 'Speelt af via officiële speler' : 'Link naar het origineel'
         }</span></li>
       ))}
     </ul>

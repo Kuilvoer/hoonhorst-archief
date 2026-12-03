@@ -59,6 +59,24 @@
     "breedte": 300,
     "hoogte": 300
   },
+  "yt-kachel-fm-2026-zondag": {
+    "poster": "media/posters/yt-kachel-fm-2026-zondag.jpg",
+    "poster_bron": "Voorbeeldbeeld van het YouTube-kanaal Kachel FM",
+    "breedte": 1280,
+    "hoogte": 720
+  },
+  "yt-kachel-fm-2026-zaterdag": {
+    "poster": "media/posters/yt-kachel-fm-2026-zaterdag.jpg",
+    "poster_bron": "Voorbeeldbeeld van het YouTube-kanaal Kachel FM",
+    "breedte": 1280,
+    "hoogte": 720
+  },
+  "yt-kachel-fm-2026-vrijdag": {
+    "poster": "media/posters/yt-kachel-fm-2026-vrijdag.jpg",
+    "poster_bron": "Voorbeeldbeeld van het YouTube-kanaal Kachel FM",
+    "breedte": 1280,
+    "hoogte": 720
+  },
   "bbd-film-00010": {
     "poster": "media/posters/bbd-film-00010.jpg",
     "poster_bron": "Voorbeeldbeeld van het YouTube-kanaal Historische Kring Dalfsen",
