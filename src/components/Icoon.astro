@@ -1,6 +1,6 @@
 ---
 // Kleine set lijn-iconen (eigen SVG), altijd decoratief: de tekst ernaast draagt de betekenis.
-interface Props { naam: 'speel' | 'geluid' | 'verhaal' | 'collectie' | 'kaart' | 'extern' | 'sluit' | 'links' | 'rechts' | 'film'; maat?: number }
+interface Props { naam: 'speel' | 'geluid' | 'verhaal' | 'collectie' | 'kaart' | 'extern' | 'sluit' | 'links' | 'rechts' | 'film' | 'plus' | 'min' | 'zoom'; maat?: number }
 const { naam, maat = 20 } = Astro.props;
 const paden: Record<string, string> = {
   speel: '<path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/>',
@@ -13,6 +13,9 @@ const paden: Record<string, string> = {
   sluit: '<path d="M6 6l12 12M18 6L6 18"/>',
   links: '<path d="M15 5l-7 7 7 7"/>',
   rechts: '<path d="M9 5l7 7-7 7"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  min: '<path d="M5 12h14"/>',
+  zoom: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 7.5v6M7.5 10.5h6"/>',
 };
 ---
 <svg width={maat} height={maat} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" set:html={paden[naam]} />

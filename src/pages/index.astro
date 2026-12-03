@@ -327,9 +327,13 @@ const straten = [...items.reduce((m, i) => (i.straat ? m.set(i.straat, (m.get(i.
 
       if (it.route === 'hosten') {
         media.innerHTML = '';
+        const knop = document.createElement('button');
+        knop.type = 'button'; knop.className = 'zoomknop'; knop.dataset.zoom = '';
+        knop.setAttribute('aria-label', `Vergroot de foto: ${it.titel}`);
         const img = new Image();
         img.src = it.beeld; img.alt = it.titel + (it.beschrijving ? `. ${it.beschrijving}` : '');
-        media.append(img);
+        knop.append(img);
+        media.append(knop);
       } else {
         media.innerHTML = toestemmingHtml(it);
         media.querySelector('button')?.addEventListener('click', () => {

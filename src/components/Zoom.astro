@@ -1,0 +1,112 @@
+---
+// Zoomvenster voor foto's. Elk element met data-zoom (een knop om een <img>, ook later toegevoegd zoals in het
+// galerijvenster) opent het bij een klik of met Enter/spatie.
+// Bediening: scrollwiel of knijpen om te zoomen, slepen om te schuiven, dubbelklik of dubbeltik, toetsen + − 0 en pijlen.
+import Icoon from './Icoon.astro';
+---
+<dialog class="zoom" id="zoom" aria-label="Foto vergroot">
+  <div class="zoom__vak" id="zoom-vak"><img id="zoom-beeld" alt="" draggable="false" /></div>
+  <div class="zoom__balk" role="toolbar" aria-label="Zoomen">
+    <button type="button" data-zoom-stap="0.6667" aria-label="Uitzoomen"><Icoon naam="min" maat={22} /></button>
+    <output id="zoom-stand" aria-live="polite">100%</output>
+    <button type="button" data-zoom-stap="1.5" aria-label="Inzoomen"><Icoon naam="plus" maat={22} /></button>
+    <button type="button" data-zoom-sluit aria-label="Sluiten"><Icoon naam="sluit" maat={22} /></button>
+  </div>
+  <p class="zoom__hint">Scroll of knijp om te zoomen, sleep om te schuiven. Esc sluit.</p>
+</dialog>
+<script>
+  import { zoomRond, begrens } from '../lib/zoom.mjs';
+  const dlg = document.getElementById('zoom') as HTMLDialogElement;
+  const vakEl = document.getElementById('zoom-vak')!;
+  const img = document.getElementById('zoom-beeld') as HTMLImageElement;
+  const stand = document.getElementById('zoom-stand')!;
+  let t = { s: 1, x: 0, y: 0 };
+  let terug: HTMLElement | null = null;
+
+  const vak = () => ({ w: vakEl.clientWidth, h: vakEl.clientHeight });
+  const beeld = () => {
+    const v = vak(), r = (img.naturalWidth || 4) / (img.naturalHeight || 3);
+    return v.w / v.h > r ? { w: v.h * r, h: v.h } : { w: v.w, h: v.w / r };
+  };
+  const midden = (cx: number, cy: number) => { const b = vakEl.getBoundingClientRect(); return { x: cx - b.left - b.width / 2, y: cy - b.top - b.height / 2 }; };
+  const zet = (n: typeof t) => {
+    t = n;
+    const b = beeld();
+    img.style.width = `${b.w}px`; img.style.height = `${b.h}px`;
+    img.style.transform = `translate(${t.x}px, ${t.y}px) scale(${t.s})`;
+    stand.textContent = `${Math.round(t.s * 100)}%`;
+    vakEl.classList.toggle('zoom__vak--in', t.s > 1);
+  };
+  const zoom = (f: number, p = { x: 0, y: 0 }) => zet(zoomRond(t, f, p, vak(), beeld()));
+
+  function open(bron: HTMLImageElement) {
+    terug = bron;
+    img.src = bron.currentSrc || bron.src; img.alt = bron.alt;
+    dlg.showModal();
+    const start = () => zet({ s: 1, x: 0, y: 0 });
+    img.complete ? start() : img.addEventListener('load', start, { once: true });
+  }
+  let knop: HTMLElement | null = null;
+  document.addEventListener('click', (e) => {
+    const el = (e.target as HTMLElement).closest('[data-zoom]') as HTMLElement | null;
+    const bron = el && (el.tagName === 'IMG' ? el : el.querySelector('img')) as HTMLImageElement | null;
+    if (el && bron) { knop = el; open(bron); }
+  });
+  dlg.addEventListener('close', () => (knop ?? terug)?.focus());
+  dlg.querySelector('[data-zoom-sluit]')!.addEventListener('click', () => dlg.close());
+  dlg.querySelectorAll<HTMLButtonElement>('[data-zoom-stap]').forEach((b) => b.addEventListener('click', () => zoom(Number(b.dataset.zoomStap))));
+  vakEl.addEventListener('click', (e) => { if (e.target === vakEl && t.s === 1) dlg.close(); });
+
+  vakEl.addEventListener('wheel', (e) => { e.preventDefault(); zoom(Math.exp(-e.deltaY * 0.0015), midden(e.clientX, e.clientY)); }, { passive: false });
+  let soort = 'mouse';
+  vakEl.addEventListener('dblclick', (e) => { if (soort !== 'touch') zoom(t.s > 1 ? 0 : 2.5, midden(e.clientX, e.clientY)); });
+
+  // Slepen en knijpen met pointer events (muis, pen en aanraking).
+  const punten = new Map<number, { x: number; y: number }>();
+  let vorige: { afstand: number; m: { x: number; y: number } } | null = null;
+  let laatsteTik = 0;
+  const knijp = () => {
+    const [a, b] = [...punten.values()];
+    return { afstand: Math.hypot(a.x - b.x, a.y - b.y), m: midden((a.x + b.x) / 2, (a.y + b.y) / 2) };
+  };
+  vakEl.addEventListener('pointerdown', (e) => {
+    soort = e.pointerType;
+    vakEl.setPointerCapture(e.pointerId);
+    punten.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (punten.size === 2) vorige = knijp();
+    if (e.pointerType === 'touch' && punten.size === 1) {
+      const nu = Date.now();
+      if (nu - laatsteTik < 300) zoom(t.s > 1 ? 0 : 2.5, midden(e.clientX, e.clientY));
+      laatsteTik = nu;
+    }
+  });
+  vakEl.addEventListener('pointermove', (e) => {
+    const oud = punten.get(e.pointerId);
+    if (!oud) return;
+    punten.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (punten.size === 2 && vorige) {
+      const k = knijp();
+      zet(zoomRond(t, k.afstand / vorige.afstand, k.m, vak(), beeld()));
+      zet(begrens({ ...t, x: t.x + k.m.x - vorige.m.x, y: t.y + k.m.y - vorige.m.y }, vak(), beeld()));
+      vorige = k;
+    } else if (punten.size === 1 && t.s > 1) {
+      zet(begrens({ ...t, x: t.x + e.clientX - oud.x, y: t.y + e.clientY - oud.y }, vak(), beeld()));
+    }
+  });
+  const los = (e: PointerEvent) => { punten.delete(e.pointerId); if (punten.size < 2) vorige = null; };
+  vakEl.addEventListener('pointerup', los);
+  vakEl.addEventListener('pointercancel', los);
+
+  dlg.addEventListener('keydown', (e) => {
+    const stap = 60;
+    const acties: Record<string, () => void> = {
+      '+': () => zoom(1.5), '=': () => zoom(1.5), '-': () => zoom(0.6667), '0': () => zoom(0),
+      ArrowLeft: () => zet(begrens({ ...t, x: t.x + stap }, vak(), beeld())),
+      ArrowRight: () => zet(begrens({ ...t, x: t.x - stap }, vak(), beeld())),
+      ArrowUp: () => zet(begrens({ ...t, y: t.y + stap }, vak(), beeld())),
+      ArrowDown: () => zet(begrens({ ...t, y: t.y - stap }, vak(), beeld())),
+    };
+    if (acties[e.key]) { e.preventDefault(); acties[e.key](); }
+  });
+  addEventListener('resize', () => dlg.open && zet(begrens(t, vak(), beeld())));
+</script>

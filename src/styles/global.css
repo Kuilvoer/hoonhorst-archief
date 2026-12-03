@@ -451,3 +451,22 @@ dialog.venster::backdrop { background: rgb(5 8 6 / 0.88); }
 
 /* Waar een aangevuld jaartal vandaan komt */
 .jaar-reden{display:block;color:var(--tekst-2);font-size:.875em;margin-top:.15rem}
+
+/* Foto vergroten: knop om de foto en het zoomvenster */
+.zoomknop { position: relative; display: block; padding: 0; margin: 0; border: 0; background: none; color: inherit; cursor: zoom-in; max-width: 100%; }
+.zoomknop img { display: block; }
+.zoomknop:focus-visible { outline: 3px solid var(--vlag-zacht); outline-offset: 3px; }
+.zoomknop__label { position: absolute; right: 0.6rem; bottom: 0.6rem; display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border-radius: 999px; background: rgb(0 0 0 / 0.7); color: #fff; font-family: var(--font-kop); font-size: 0.9rem; }
+.zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
+.zoom::backdrop { background: #000; }
+.zoom__vak { position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden; touch-action: none; cursor: zoom-in; }
+.zoom__vak--in { cursor: grab; }
+.zoom__vak--in:active { cursor: grabbing; }
+.zoom__vak img { max-width: none; transform-origin: center; user-select: none; -webkit-user-drag: none; will-change: transform; }
+.zoom__balk { position: absolute; left: 50%; bottom: max(1rem, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 0.4rem; padding: 0.4rem; border-radius: 999px; background: rgb(20 30 45 / 0.9); }
+.zoom__balk button { display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 50%; background: transparent; color: #fff; cursor: pointer; }
+.zoom__balk button:hover { background: rgb(255 255 255 / 0.12); }
+.zoom__balk button:focus-visible { outline: 3px solid var(--vlag-zacht); outline-offset: 1px; }
+.zoom__balk output { min-width: 3.5em; text-align: center; font-family: var(--font-kop); font-variant-numeric: tabular-nums; }
+.zoom__hint { position: absolute; top: max(0.8rem, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); margin: 0; padding: 0.3rem 0.8rem; border-radius: 999px; background: rgb(20 30 45 / 0.8); font-size: 0.9rem; white-space: nowrap; }
+@media (max-width: 600px) { .zoom__hint { display: none; } }

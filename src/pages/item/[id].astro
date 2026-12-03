@@ -5,6 +5,7 @@ import { THEMAS } from '../../lib/classificeer.mjs';
 import { LICENTIE_LABEL } from '../../lib/licentie.mjs';
 import { toestemmingHtml } from '../../lib/embed';
 import { jsonVoorScript } from '../../lib/beeldbank.mjs';
+import Icoon from '../../components/Icoon.astro';
 
 export async function getStaticPaths() {
   const items = await alleItems();
@@ -17,7 +18,10 @@ const licentie = item.licentie_tekst || LICENTIE_LABEL[item.licentie];
   <article class="detail">
     <div class="detail__media" id="media">
       {item.route === 'hosten' && item.bestand ? (
-        <img src={url(item.bestand)} alt={item.titel + (item.beschrijving ? `. ${item.beschrijving}` : '')} width={item.breedte} height={item.hoogte} />
+        <button type="button" class="zoomknop" data-zoom aria-label={`Vergroot de foto: ${item.titel}`}>
+          <img src={url(item.bestand)} alt={item.titel + (item.beschrijving ? `. ${item.beschrijving}` : '')} width={item.breedte} height={item.hoogte} />
+          <span class="zoomknop__label" aria-hidden="true"><Icoon naam="zoom" maat={18} /> Vergroten</span>
+        </button>
       ) : item.embed ? (
         <Fragment set:html={toestemmingHtml({ embed: item.embed, titel: item.titel, bron: item.bron, poster: item.poster ? url(item.poster) : null, poster_bron: item.poster_bron })} />
       ) : null}
